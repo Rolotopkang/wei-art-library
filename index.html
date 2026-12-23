@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark light">
+<title>唯的美术灵感库 · 馆藏总览</title>
+<style>
+:root,
+html[data-theme="dark"] {
+  --bg-canvas: #141416;
+  --bg-surface: #1B1B1F;
+  --bg-elevated: #242429;
+  --bg-inset: #101012;
+  --bg-glass: rgba(20, 20, 22, 0.88);
+  --bg-scrim: rgba(10, 10, 12, 0.82);
+  --border-subtle: rgba(245, 240, 232, 0.08);
+  --border-strong: rgba(245, 240, 232, 0.17);
+  --text-primary: #F3EFE8;
+  --text-secondary: #BDB6AA;
+  --text-muted: #938C80;
+  --accent: #D96B43;
+  --accent-hover: #E77E58;
+  --accent-fg: #141210;
+  --accent-soft: rgba(217, 107, 67, 0.15);
+  --gold: #C89B54;
+  --gold-soft: rgba(200, 155, 84, 0.16);
+  --sage: #6FA88B;
+  --sage-soft: rgba(111, 168, 139, 0.16);
+  --focus-ring: #E8926F;
+  --shadow-card: 0 10px 32px rgba(0, 0, 0, 0.34);
+  --shadow-modal: 0 24px 64px rgba(0, 0, 0, 0.65);
+}
+
+html[data-theme="light"] {
+  --bg-canvas: #F6F3EC;
+  --bg-surface: #FDFBF7;
+  --bg-elevated: #EFEAE0;
+  --bg-inset: #EAE4D8;
+  --bg-glass: rgba(246, 243, 236, 0.90);
+  --bg-scrim: rgba(24, 21, 17, 0.72);
+  --border-subtle: rgba(34, 29, 22, 0.10);
+  --border-strong: rgba(34, 29, 22, 0.22);
+  --text-primary: #1D1B18;
+  --text-secondary: #524B42;
+  --text-muted: #6C6459;
+  --accent: #B84C28;
+  --accent-hover: #9B3C1D;
+  --accent-fg: #FDFBF7;
+  --accent-soft: rgba(184, 76, 40, 0.11);
+  --gold: #8F6526;
+  --gold-soft: rgba(143, 101, 38, 0.12);
+  --sage: #2D6E4F;
+  --sage-soft: rgba(45, 110, 79, 0.11);
+  --focus-ring: #B84C28;
+  --shadow-card: 0 8px 28px rgba(34, 29, 22, 0.08);
+  --shadow-modal: 0 24px 64px rgba(20, 17, 13, 0.30);
+}
+
+:root {
+  --font-editorial: "Songti SC", "Source Han Serif CN", "Noto Serif SC", "STSong", "SimSun", Georgia, serif;
+  --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+  --font-mono: "Cascadia Mono", "JetBrains Mono", "SFMono-Regular", Consolas, ui-monospace, monospace;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 140ms;
+  --dur-mid: 220ms;
+  --max-width: 1380px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { font-size: 16px; -webkit-font-smoothing: antialiased; }
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  transition: background-color var(--dur-mid) var(--ease-out), color var(--dur-mid) var(--ease-out);
+}
+:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; touch-action: manipulation; }
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg-glass);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.topbar-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 13px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand-mark {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-seal {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--accent-fg);
+  font-family: var(--font-editorial);
+  font-weight: 700;
+  font-size: 1.05rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.brand-text-title {
+  font-family: var(--font-editorial);
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+}
+
+.brand-text-sub {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.topbar-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-width: 240px;
+  max-width: 340px;
+}
+.search-box svg {
+  position: absolute;
+  left: 11px;
+  width: 15px;
+  height: 15px;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+.search-input {
+  width: 100%;
+  min-height: 36px;
+  padding: 6px 14px 6px 34px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: 0.84rem;
+}
+.search-input::placeholder { color: var(--text-muted); }
+.search-input:focus { border-color: var(--accent); outline: none; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: 0.84rem;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color var(--dur-fast) ease, border-color var(--dur-fast) ease, transform var(--dur-fast) ease;
+}
+.btn:hover { background: var(--bg-elevated); border-color: var(--border-strong); }
+.btn:active { transform: scale(0.98); }
+.btn svg { width: 15px; height: 15px; flex-shrink: 0; }
+
+.btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-fg);
+  font-weight: 600;
+}
+.btn-primary:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+  color: var(--accent-fg);
+}
+
+.main-shell {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 36px 24px 72px;
+}
+
+/* Editorial Hero Masthead */
+.hub-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(300px, 1fr);
+  gap: 28px;
+  padding-bottom: 32px;
+  margin-bottom: 36px;
+  border-bottom: 1px solid var(--border-subtle);
+  align-items: end;
+}
+
+.hub-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+.hub-title {
+  margin: 0 0 10px;
+  font-family: var(--font-editorial);
+  font-size: clamp(2rem, 3.6vw, 3rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.18;
+}
+
+.hub-subtitle {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--text-secondary);
+  max-width: 60ch;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.stat-card {
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.stat-value {
+  font-family: var(--font-mono);
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+
+.stat-label {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+/* Section Header */
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 22px;
+  flex-wrap: wrap;
+}
+
+.section-title {
+  margin: 0;
+  font-family: var(--font-editorial);
+  font-size: 1.45rem;
+  font-weight: 700;
+}
+
+.section-meta {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+/* Magazine Issue Cards */
+.issues-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(540px, 1fr));
+  gap: 28px;
+}
+
+.issue-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  transition: transform var(--dur-mid) var(--ease-out), border-color var(--dur-fast) ease;
+}
+.issue-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-strong);
+}
+
+.cover-mosaic {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 3px;
+  height: 310px;
+  background: var(--bg-inset);
+  border-bottom: 1px solid var(--border-subtle);
+  text-decoration: none;
+  position: relative;
+}
+
+.cover-mosaic.single-tile {
+  grid-template-columns: 1fr;
+}
+
+.mosaic-hero {
+  position: relative;
+  overflow: hidden;
+  background: var(--bg-inset);
+}
+
+.mosaic-side {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 3px;
+  min-height: 0;
+}
+
+.mosaic-tile {
+  position: relative;
+  overflow: hidden;
+  background: var(--bg-elevated);
+}
+
+.cover-mosaic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  display: block;
+  transition: transform 420ms var(--ease-out);
+}
+.issue-card:hover .cover-mosaic img {
+  transform: scale(1.03);
+}
+
+.cover-vol-stamp {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: rgba(16, 16, 19, 0.80);
+  color: #F6F2EA;
+  border: 1px solid rgba(255, 250, 242, 0.18);
+  backdrop-filter: blur(8px);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  z-index: 2;
+}
+
+.issue-card-body {
+  padding: 20px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex: 1 1 auto;
+}
+
+.issue-card-title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.issue-card-title {
+  margin: 0 0 4px;
+  font-family: var(--font-editorial);
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.28;
+}
+
+.issue-card-subtitle {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.issue-card-summary {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+}
+
+.track-pills {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  font-size: 0.76rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.pill-gold {
+  background: var(--gold-soft);
+  border-color: rgba(200, 155, 84, 0.30);
+  color: var(--gold);
+}
+
+.share-bundles-box {
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.share-bundles-heading {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.bundle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 0.8rem;
+}
+
+.bundle-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-secondary);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.bundle-size {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  padding: 1px 7px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.bundle-mini-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mini-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.mini-btn:hover {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.issue-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 4px;
+  margin-top: auto;
+  flex-wrap: wrap;
+}
+
+.palette-dots {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.palette-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 1px solid rgba(128, 128, 128, 0.28);
+}
+
+/* Share Guide Strip */
+.share-guide-section {
+  margin-top: 52px;
+  padding: 24px 26px;
+  border-radius: var(--radius-lg);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.guide-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  margin-top: 16px;
+}
+
+.guide-step {
+  padding: 16px;
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.guide-step-num {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+.guide-step h3 {
+  margin: 0 0 6px;
+  font-size: 0.96rem;
+}
+
+.guide-step p {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 64px 24px;
+  background: var(--bg-surface);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-lg);
+}
+
+.toast-region {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 900;
+  pointer-events: none;
+}
+.toast {
+  padding: 10px 18px;
+  border-radius: var(--radius-pill);
+  background: var(--text-primary);
+  color: var(--bg-canvas);
+  font-size: 0.84rem;
+  font-weight: 600;
+  box-shadow: var(--shadow-modal);
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+.toast.show { opacity: 1; transform: translateY(0); }
+
+.site-footer {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 24px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 960px) {
+  .hub-hero { grid-template-columns: 1fr; }
+  .issues-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .topbar-inner { padding: 10px 14px; }
+  .main-shell { padding: 22px 14px 56px; }
+  .cover-mosaic { height: 220px; }
+  .stats-grid { grid-template-columns: 1fr 1fr 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; }
+}
+</style>
+</head>
+<body>
+<header class="topbar" role="banner">
+  <div class="topbar-inner">
+    <div class="brand-mark">
+      <span class="brand-seal" aria-hidden="true">唯</span>
+      <div>
+        <div class="brand-text-title" id="nav-lib-title"></div>
+        <div class="brand-text-sub">WEI'S ART ATELIER ARCHIVE</div>
+      </div>
+    </div>
+
+    <div class="topbar-controls">
+      <label class="search-box" aria-label="跨期检索画作与画师">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+        </svg>
+        <input id="hub-search" class="search-input" type="search" placeholder="跨期检索日期、标题、画师或风格标签…" autocomplete="off">
+      </label>
+
+      <span id="hub-extra-actions" style="display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;"></span>
+
+      <a class="btn" href="#share-guide">分享指南</a>
+
+      <button id="theme-toggle" class="btn" type="button" aria-label="切换暗室画廊与纸张模式">
+        <span id="theme-icon" aria-hidden="true"></span>
+        <span id="theme-label">纸张模式</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="main-shell">
+  <section class="hub-hero">
+    <div>
+      <div class="hub-kicker">CURATED ART STUDY ARCHIVE · 离线美术灵感画册</div>
+      <h1 class="hub-title" id="hub-title"></h1>
+      <p class="hub-subtitle" id="hub-subtitle"></p>
+    </div>
+
+    <div class="stats-grid" aria-label="馆藏统计">
+      <div class="stat-card">
+        <div class="stat-value" id="stat-issues">0</div>
+        <div class="stat-label">馆藏总期数</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="stat-artworks">0</div>
+        <div class="stat-label">精选画作数</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="stat-favorites">0</div>
+        <div class="stat-label">本机收藏夹</div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="archive-heading">
+    <div class="section-head">
+      <h2 id="archive-heading" class="section-title">期刊画册目录</h2>
+      <span id="archive-count-meta" class="section-meta"></span>
+    </div>
+    <div id="issues-root"></div>
+  </section>
+
+  <section id="share-guide" class="share-guide-section" aria-labelledby="guide-heading">
+    <h2 id="guide-heading" class="section-title" style="font-size:1.25rem;">如何一键分享给画友</h2>
+    <div id="guide-grid" class="guide-grid"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <span id="footer-updated"></span>
+  <span id="footer-mode-label">唯的美术灵感库 · 云盘与本地通用画册引擎</span>
+</footer>
+
+<div class="toast-region" aria-live="polite" aria-atomic="true">
+  <div id="toast" class="toast"></div>
+</div>
+
+<script>
+window.__LIBRARY_MANIFEST__ = {"libraryTitle":"唯的美术灵感库","librarySubtitle":"每日精选高讨论度、高人气值与独特风格画作 · 二次元为主兼顾多元审美的美术生拉片馆藏","updatedAt":"2026-12-23T20:08:54.586Z","issues":[{"issueDate":"2026-12-24","issueNumber":1,"title":"唯的美术灵感日报","subtitle":"冬夜微光与线条之诗：从透明伞下的初雪、冰晶圣堂到古书店斜阳的十五堂拉片课","curatorSummary":"创刊号正值冬至与平安夜交汇之时，本期围绕「高讨论度、高人气值、独特风格」三条策展动线，精选 12 幅当代二次元/日系插画佳作与 3 幅拓展审美视野的欧美概念与绘本插画。从出水ぽすか的微缩童话、torino 的高完成度冰晶折射，到吉田诚治的昭和光影建筑与 Nathan Fowkes 的古典废墟色阶，帮你在一日之内横向打通「叙事构图、极端曝光、虚实边缘与色温节奏」四大核心基本功。","generatedAt":"2026-12-23T18:42:00.000Z","issueRelativePath":"issues/2026-12-24/index.html","artworkCount":15,"counts":{"discussion":5,"popularity":5,"unique_style":5,"anime":12,"broadening":3},"coverArtworks":[{"id":"pixiv-153300321","title":"叛逆","artistName":"torino","category":"popularity","relativeImagePath":"issues/2026-12-24/assets/06_pixiv-153300321.jpg","width":1200,"height":954,"palette":["#486391","#5778AA","#638EC2","#839FCA","#87BBEA"],"driveFileId":"1x3M61di45YsxkfoossqMkFIUwXyExgJB","driveUrl":"https://lh3.googleusercontent.com/d/1x3M61di45YsxkfoossqMkFIUwXyExgJB=w2400","driveThumbUrl":"https://lh3.googleusercontent.com/d/1x3M61di45YsxkfoossqMkFIUwXyExgJB=w900","driveFallbackUrl":"https://drive.google.com/thumbnail?id=1x3M61di45YsxkfoossqMkFIUwXyExgJB\u0026sz=w2000","driveViewUrl":"https://drive.google.com/file/d/1x3M61di45YsxkfoossqMkFIUwXyExgJB/view"},{"id":"pixiv-153500324","title":"え！シュトレンにバターを！？","artistName":"ポ～ン（出水ぽすか）","category":"discussion","relativeImagePath":"issues/2026-12-24/assets/01_pixiv-153500324.jpg","width":1200,"height":875,"palette":["#4A3C28","#765D38","#8A7A61","#C8B790","#DCCFAF"],"driveFileId":"1ucPfjqIWXlZDlLP6Z5m5OtDl6WjEpsn3","driveUrl":"https://lh3.googleusercontent.com/d/1ucPfjqIWXlZDlLP6Z5m5OtDl6WjEpsn3=w2400","driveThumbUrl":"https://lh3.googleusercontent.com/d/1ucPfjqIWXlZDlLP6Z5m5OtDl6WjEpsn3=w900","driveFallbackUrl":"https://drive.google.com/thumbnail?id=1ucPfjqIWXlZDlLP6Z5m5OtDl6WjEpsn3\u0026sz=w2000","driveViewUrl":"https://drive.google.com/file/d/1ucPfjqIWXlZDlLP6Z5m5OtDl6WjEpsn3/view"},{"id":"bsky-ysdbskysocial-3kmd6o555sr2j","title":"階段堂書店 (2019)","artistName":"吉田誠治","category":"unique_style","relativeImagePath":"issues/2026-12-24/assets/11_bsky-ysdbskysocial-3kmd6o555sr2j.jpg","width":1200,"height":1200,"palette":["#4E524F","#676D6D","#9A8569","#CCCBC0","#EAEADE"],"driveFileId":"19Oess3VsYxoeT1RPpuSVQzg0BkZKyMg5","driveUrl":"https://lh3.googleusercontent.com/d/19Oess3VsYxoeT1RPpuSVQzg0BkZKyMg5=w2400","driveThumbUrl":"https://lh3.googleusercontent.com/d/19Oess3VsYxoeT1RPpuSVQzg0BkZKyMg5=w900","driveFallbackUrl":"https://drive.google.com/thumbnail?id=19Oess3VsYxoeT1RPpuSVQzg0BkZKyMg5\u0026sz=w2000","driveViewUrl":"https://drive.google.com/file/d/19Oess3VsYxoeT1RPpuSVQzg0BkZKyMg5/view"},{"id":"pixiv-153400048","title":"Vow Buried in Snow","artistName":"純白可憐(Pale)","category":"discussion","relativeImagePath":"issues/2026-12-24/assets/02_pixiv-153400048.jpg","width":613,"height":1200,"palette":["#141521","#232535","#33394E","#454E69","#5A6684"],"driveFileId":"1IQ00jAkeYD3quC3_ETQFdJ6IqrLQ7sNF","driveUrl":"https://lh3.googleusercontent.com/d/1IQ00jAkeYD3quC3_ETQFdJ6IqrLQ7sNF=w2400","driveThumbUrl":"https://lh3.googleusercontent.com/d/1IQ00jAkeYD3quC3_ETQFdJ6IqrLQ7sNF=w900","driveFallbackUrl":"https://drive.google.com/thumbnail?id=1IQ00jAkeYD3quC3_ETQFdJ6IqrLQ7sNF\u0026sz=w2000","driveViewUrl":"https://drive.google.com/file/d/1IQ00jAkeYD3quC3_ETQFdJ6IqrLQ7sNF/view"},{"id":"bsky-abigaillarsoncom-3n5atf5c7pk24","title":"The Yellow Wallpaper (SILA 65 入选作)","artistName":"Abigail Larson","category":"discussion","relativeImagePath":"issues/2026-12-24/assets/03_bsky-abigaillarsoncom-3n5atf5c7pk24.jpg","width":798,"height":1200,"palette":["#151B12","#3B3D25","#656216","#65603C","#9B9031"],"driveFileId":"1hgJtYTwb-o03EX4s6oJxCYFOLKQu-gWz","driveUrl":"https://lh3.googleusercontent.com/d/1hgJtYTwb-o03EX4s6oJxCYFOLKQu-gWz=w2400","driveThumbUrl":"https://lh3.googleusercontent.com/d/1hgJtYTwb-o03EX4s6oJxCYFOLKQu-gWz=w900","driveFallbackUrl":"https://drive.google.com/thumbnail?id=1hgJtYTwb-o03EX4s6oJxCYFOLKQu-gWz\u0026sz=w2000","driveViewUrl":"https://drive.google.com/file/d/1hgJtYTwb-o03EX4s6oJxCYFOLKQu-gWz/view"}],"searchIndex":"え！シュトレンにバターを！？ ポ～ン（出水ぽすか） Pixiv 童话微缩叙事 美食质感 松弛钢笔淡彩 圣诞氛围 Vow Buried in Snow 純白可憐(Pale) Pixiv 暗黑奇幻叙事 前景遮挡纵深 冷蓝红玫瑰对比 厚涂氛围 The Yellow Wallpaper (SILA 65 入选作) Abigail Larson Bluesky 哥特文学插画 斜向切光构图 单色病态黄绿 装饰线描 とある女王の決断 ミナミ Pixiv 纯白同色阶控制 巴洛克珠宝蕾丝 对称破衡构图 精细刻画 ちぎりパン チャイ Pixiv 视觉双关创意 极简负空间 轮廓语言 治愈系插画 叛逆 torino Pixiv 冰晶折射材质 放射状圣堂构图 高完成度商业插画 通透冷光 Snow⋆⁺₊⋆ TOKKYU Pixiv 透明塑料伞材质 高明度冬季逆光 空气透视 甜美氛围人像 ティンズリー Saclia Pixiv 大俯角鸟瞰透视 室内夜景点光源 色散镜头炫光 场景角色融合 ⚓ ezu Pixiv 大S型动态韵律 黑白极化分割 水彩肌理赛璐璐 平面构成感 ⚔️ 夢ノ内 Pixiv 潮牌杂志平面构成 荧光黄钴蓝撞色 利落男性角色线稿 赛璐璐阴影 階段堂書店 (2019) 吉田誠治 Bluesky 日系背景建筑 树影斑驳光影 一点透视空间 生活感叙事 Ruins! Nathan Fowkes Art Bluesky 框中框透视纵深 色块概括与倒影 冷绿暖金光照 大师级环境厚涂 26022 LOWRISE Pixiv 克莱因蓝强对比 过曝逆光剪影 电影宽银幕构图 极简色盘 狩人 sonech Bluesky 硬派墨线轻重变化 破框漫画构图 写实奇幻装备 低饱和森林色盘 環 Say HANa Pixiv 无描边空气感 高明度低对比 印象派珠光色彩 柔和虚实笔触","shareBundles":{"singleFile":{"filename":"唯的美术灵感日报_2026-12-24.html","relativePath":"分享包体/唯的美术灵感日报_2026-12-24.html","portablePath":"分享包体/唯的美术灵感日报_2026-12-24.html","sizeBytes":3938960,"sizeLabel":"3.76 MB","driveFileId":"1va9BlsGQJlL2rdF2dbaxhnBBbtQT6a1R","driveUrl":"https://drive.google.com/uc?export=download\u0026id=1va9BlsGQJlL2rdF2dbaxhnBBbtQT6a1R","driveViewUrl":"https://drive.google.com/file/d/1va9BlsGQJlL2rdF2dbaxhnBBbtQT6a1R/view"},"zipArchive":{"filename":"唯的美术灵感日报_2026-12-24_完整原图包.zip","relativePath":"分享包体/唯的美术灵感日报_2026-12-24_完整原图包.zip","portablePath":"分享包体/唯的美术灵感日报_2026-12-24_完整原图包.zip","sizeBytes":14480983,"sizeLabel":"13.81 MB","driveFileId":"11bwz68SEnaYetcxP6kfLj5e37AF3dDPj","driveUrl":"https://drive.google.com/uc?export=download\u0026id=11bwz68SEnaYetcxP6kfLj5e37AF3dDPj","driveViewUrl":"https://drive.google.com/file/d/11bwz68SEnaYetcxP6kfLj5e37AF3dDPj/view"}},"coverThumbUrls":["https://lh3.googleusercontent.com/d/1x3M61di45YsxkfoossqMkFIUwXyExgJB=w900","https://lh3.googleusercontent.com/d/1ucPfjqIWXlZDlLP6Z5m5OtDl6WjEpsn3=w900","https://lh3.googleusercontent.com/d/19Oess3VsYxoeT1RPpuSVQzg0BkZKyMg5=w900","https://lh3.googleusercontent.com/d/1IQ00jAkeYD3quC3_ETQFdJ6IqrLQ7sNF=w900","https://lh3.googleusercontent.com/d/1hgJtYTwb-o03EX4s6oJxCYFOLKQu-gWz=w900"],"shareLinks":{"webBaseUrl":"https://rolotopkang.github.io/wei-art-library","issueWebUrl":"https://rolotopkang.github.io/wei-art-library/issues/2026-12-24/","driveFolderUrl":"https://drive.google.com/drive/folders/1gxgQewYMcXbHgW3L7vS53-BvBxxXaDBi","singleFileDriveId":"1va9BlsGQJlL2rdF2dbaxhnBBbtQT6a1R","singleFileDriveUrl":"https://drive.google.com/uc?export=download\u0026id=1va9BlsGQJlL2rdF2dbaxhnBBbtQT6a1R","singleFileDriveViewUrl":"https://drive.google.com/file/d/1va9BlsGQJlL2rdF2dbaxhnBBbtQT6a1R/view","zipDriveId":"11bwz68SEnaYetcxP6kfLj5e37AF3dDPj","zipDriveUrl":"https://drive.google.com/uc?export=download\u0026id=11bwz68SEnaYetcxP6kfLj5e37AF3dDPj","zipDriveViewUrl":"https://drive.google.com/file/d/11bwz68SEnaYetcxP6kfLj5e37AF3dDPj/view","issueDriveFolderUrl":"https://drive.google.com/drive/folders/1f83NUEstczbZMPkCI17TN4WUiw929Nxh"}}]};
+window.__HUB_META__ = {"mode":"web","isWebMode":true,"webBaseUrl":"https://rolotopkang.github.io/wei-art-library/","driveFolderUrl":"https://drive.google.com/drive/folders/1tMDjQp8ehgohB1hMhQPha8z1hkDbZ0lm"};
+</script>
+<script>
+(function () {
+  'use strict';
+
+  const MANIFEST = window.__LIBRARY_MANIFEST__ || { issues: [] };
+  const HUB_META = window.__HUB_META__ || { mode: 'local', isWebMode: false };
+  const ISSUES = Array.isArray(MANIFEST.issues) ? MANIFEST.issues : [];
+  const STORAGE_THEME = 'wei_art_theme';
+  const STORAGE_FAVS = 'wei_art_favorites_v1';
+
+  function esc(val) {
+    return String(val ?? '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function safeExternalUrl(url) {
+    if (!url || typeof url !== 'string') return '';
+    const trimmed = url.trim();
+    const low = trimmed.toLowerCase();
+    if (low.startsWith('https://') || low.startsWith('http://')) return trimmed;
+    return '';
+  }
+
+  function encodeRelPath(relPath) {
+    if (!relPath) return '';
+    if (/^(data:|https?:|blob:)/i.test(relPath)) return relPath;
+    return relPath.replace(/\\/g, '/').split('/').map((seg) => {
+      if (seg === '.' || seg === '..') return seg;
+      return encodeURIComponent(seg);
+    }).join('/');
+  }
+
+  function resolveCoverSources(cover, issue, idx) {
+    if (!cover) return { src: '', fallback: '' };
+    if (HUB_META.isWebMode) {
+      const id = cover.driveFileId || '';
+      const thumbFromArray = Array.isArray(issue.coverThumbUrls) ? issue.coverThumbUrls[idx] : '';
+      const thumb = cover.driveThumbUrl || thumbFromArray || (id ? 'https://lh3.googleusercontent.com/d/' + encodeURIComponent(id) + '=w900' : '');
+      const full = cover.driveUrl || (id ? 'https://lh3.googleusercontent.com/d/' + encodeURIComponent(id) + '=w2400' : '');
+      const fallback = cover.driveFallbackUrl || (id ? 'https://drive.google.com/thumbnail?id=' + encodeURIComponent(id) + '&sz=w2000' : '');
+      const src = thumb || full || fallback || encodeRelPath(cover.relativeImagePath);
+      const fb = (fallback && fallback !== src) ? fallback : ((full && full !== src) ? full : '');
+      return { src, fallback: fb };
+    }
+    return { src: encodeRelPath(cover.relativeImagePath), fallback: '' };
+  }
+
+  function renderCoverImgTag(cover, issue, idx) {
+    const pair = resolveCoverSources(cover, issue, idx);
+    return '<img src="' + esc(pair.src) + '"' +
+      (pair.fallback ? ' data-fallback-src="' + esc(pair.fallback) + '"' : '') +
+      ' referrerpolicy="no-referrer" alt="' + esc(cover.title || '') + '" loading="lazy">';
+  }
+
+  let toastTimer = null;
+  function showToast(msg) {
+    const el = document.getElementById('toast');
+    if (!el) return;
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
+  }
+
+  async function copyText(text, successMsg) {
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(text);
+        showToast(successMsg);
+        return;
+      }
+    } catch (_) {}
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast(successMsg);
+    } catch (_) {
+      showToast('复制失败，请手动复制');
+    }
+  }
+
+  function applyTheme(theme) {
+    const normalized = theme === 'light' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', normalized);
+    try { localStorage.setItem(STORAGE_THEME, normalized); } catch (_) {}
+
+    const iconEl = document.getElementById('theme-icon');
+    const labelEl = document.getElementById('theme-label');
+    if (normalized === 'dark') {
+      iconEl.innerHTML = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>';
+      labelEl.textContent = '纸张模式';
+    } else {
+      iconEl.innerHTML = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>';
+      labelEl.textContent = '暗室画廊';
+    }
+  }
+
+  function countFavorites() {
+    try {
+      const favs = JSON.parse(localStorage.getItem(STORAGE_FAVS) || '{}');
+      return Object.keys(favs).filter((k) => favs[k]).length;
+    } catch (_) {
+      return 0;
+    }
+  }
+
+  function renderIssues(query) {
+    const q = (query || '').trim().toLowerCase();
+    const filtered = ISSUES.filter((issue) => {
+      if (!q) return true;
+      const hay = [
+        issue.issueDate,
+        'vol.' + String(issue.issueNumber).padStart(2, '0'),
+        issue.title,
+        issue.subtitle,
+        issue.curatorSummary,
+        issue.searchIndex || ''
+      ].join(' ').toLowerCase();
+      return hay.includes(q);
+    });
+
+    document.getElementById('archive-count-meta').textContent =
+      '显示 ' + filtered.length + ' / ' + ISSUES.length + ' 期';
+
+    const root = document.getElementById('issues-root');
+    if (filtered.length === 0) {
+      root.innerHTML =
+        '<div class="empty-state">' +
+          '<h3>' + (ISSUES.length === 0 ? '灵感库尚无已生成期刊' : '未找到匹配的期刊或画作') + '</h3>' +
+          '<p>' + (ISSUES.length === 0 ? '运行 build-issue.mjs 生成第一期灵感日报后，这里将自动呈现杂志画册封面。' : '换一个日期、画师名或风格关键词试试。') + '</p>' +
+        '</div>';
+      return;
+    }
+
+    root.innerHTML = '<div class="issues-grid">' + filtered.map((issue) => {
+      const vol = 'Vol.' + String(issue.issueNumber ?? 1).padStart(2, '0');
+      const issueHref = encodeRelPath(issue.issueRelativePath || ('issues/' + issue.issueDate + '/index.html'));
+      const covers = Array.isArray(issue.coverArtworks) ? issue.coverArtworks.slice(0, 5) : [];
+      const heroCover = covers[0];
+      const sideCovers = covers.slice(1, 5);
+      const counts = issue.counts || {};
+      const sb = issue.shareBundles || {};
+
+      const mosaicHtml = covers.length <= 1
+        ? '<a class="cover-mosaic single-tile" href="' + esc(issueHref) + '" aria-label="打开 ' + esc(vol + ' ' + issue.issueDate) + '">' +
+            '<span class="cover-vol-stamp">' + esc(vol) + ' · ' + esc(issue.issueDate) + '</span>' +
+            (heroCover ? '<div class="mosaic-hero">' + renderCoverImgTag(heroCover, issue, 0) + '</div>' : '') +
+          '</a>'
+        : '<a class="cover-mosaic" href="' + esc(issueHref) + '" aria-label="打开 ' + esc(vol + ' ' + issue.issueDate) + '">' +
+            '<span class="cover-vol-stamp">' + esc(vol) + ' · ' + esc(issue.issueDate) + '</span>' +
+            '<div class="mosaic-hero">' + renderCoverImgTag(heroCover, issue, 0) + '</div>' +
+            '<div class="mosaic-side">' +
+              sideCovers.map((c, sIdx) =>
+                '<div class="mosaic-tile">' + renderCoverImgTag(c, issue, sIdx + 1) + '</div>'
+              ).join('') +
+            '</div>' +
+          '</a>';
+
+      const swatchColors = [];
+      covers.forEach((c) => {
+        if (Array.isArray(c.palette) && c.palette[0] && swatchColors.length < 6) {
+          swatchColors.push(c.palette[0]);
+        }
+      });
+
+      const links = issue.shareLinks || {};
+      const bundleRows = [];
+      if (HUB_META.isWebMode) {
+        const singleDriveHref = safeExternalUrl(links.singleFileDriveViewUrl || links.singleFileDriveUrl);
+        const zipDriveHref = safeExternalUrl(links.zipDriveViewUrl || links.zipDriveUrl);
+        const singleName = (sb.singleFile && sb.singleFile.filename) || ('唯的美术灵感日报_' + issue.issueDate + '.html');
+        const zipName = (sb.zipArchive && sb.zipArchive.filename) || ('唯的美术灵感日报_' + issue.issueDate + '_完整原图包.zip');
+        if (singleDriveHref) {
+          bundleRows.push(
+            '<div class="bundle-row">' +
+              '<span class="bundle-name"><span>独立单文件：' + esc(singleName) + '</span>' +
+                (sb.singleFile && sb.singleFile.sizeLabel ? '<span class="bundle-size">' + esc(sb.singleFile.sizeLabel) + '</span>' : '') +
+              '</span>' +
+              '<span class="bundle-mini-actions">' +
+                '<a class="mini-btn" href="' + esc(singleDriveHref) + '" target="_blank" rel="noopener noreferrer">Drive 下载 ↗</a>' +
+                '<button type="button" class="mini-btn" data-copy-path="' + esc(singleDriveHref) + '">复制链接</button>' +
+              '</span>' +
+            '</div>'
+          );
+        }
+        if (zipDriveHref) {
+          bundleRows.push(
+            '<div class="bundle-row">' +
+              '<span class="bundle-name"><span>完整原图包：' + esc(zipName) + '</span>' +
+                (sb.zipArchive && sb.zipArchive.sizeLabel ? '<span class="bundle-size">' + esc(sb.zipArchive.sizeLabel) + '</span>' : '') +
+              '</span>' +
+              '<span class="bundle-mini-actions">' +
+                '<a class="mini-btn" href="' + esc(zipDriveHref) + '" target="_blank" rel="noopener noreferrer">Drive 下载 ↗</a>' +
+                '<button type="button" class="mini-btn" data-copy-path="' + esc(zipDriveHref) + '">复制链接</button>' +
+              '</span>' +
+            '</div>'
+          );
+        }
+      } else {
+        if (sb.singleFile) {
+          const copyTarget = sb.singleFile.portablePath || sb.singleFile.filename;
+          bundleRows.push(
+            '<div class="bundle-row">' +
+              '<span class="bundle-name"><span>独立单文件：' + esc(sb.singleFile.filename) + '</span><span class="bundle-size">' + esc(sb.singleFile.sizeLabel) + '</span></span>' +
+              '<span class="bundle-mini-actions">' +
+                '<a class="mini-btn" href="' + esc(encodeRelPath(sb.singleFile.relativePath)) + '" target="_blank">打开</a>' +
+                '<button type="button" class="mini-btn" data-copy-path="' + esc(copyTarget) + '">复制路径</button>' +
+              '</span>' +
+            '</div>'
+          );
+        }
+        if (sb.zipArchive) {
+          const copyTarget = sb.zipArchive.portablePath || sb.zipArchive.filename;
+          bundleRows.push(
+            '<div class="bundle-row">' +
+              '<span class="bundle-name"><span>完整原图包：' + esc(sb.zipArchive.filename) + '</span><span class="bundle-size">' + esc(sb.zipArchive.sizeLabel) + '</span></span>' +
+              '<span class="bundle-mini-actions">' +
+                '<a class="mini-btn" href="' + esc(encodeRelPath(sb.zipArchive.relativePath)) + '" download="' + esc(sb.zipArchive.filename) + '">获取</a>' +
+                '<button type="button" class="mini-btn" data-copy-path="' + esc(copyTarget) + '">复制路径</button>' +
+              '</span>' +
+            '</div>'
+          );
+        }
+      }
+
+      return (
+        '<article class="issue-card">' +
+          mosaicHtml +
+          '<div class="issue-card-body">' +
+            '<div class="issue-card-title-row">' +
+              '<div>' +
+                '<h3 class="issue-card-title">' + esc(issue.title || '唯的美术灵感日报') + ' · ' + esc(vol) + '</h3>' +
+                '<p class="issue-card-subtitle">' + esc(issue.subtitle || '') + '</p>' +
+              '</div>' +
+            '</div>' +
+            (issue.curatorSummary ? '<p class="issue-card-summary">' + esc(issue.curatorSummary) + '</p>' : '') +
+            '<div class="track-pills">' +
+              '<span class="pill">高讨论度 ' + (counts.discussion ?? 0) + '</span>' +
+              '<span class="pill">高人气值 ' + (counts.popularity ?? 0) + '</span>' +
+              '<span class="pill">独特风格 ' + (counts.unique_style ?? 0) + '</span>' +
+              (counts.broadening ? '<span class="pill pill-gold">拓展视野 ' + counts.broadening + '</span>' : '') +
+            '</div>' +
+            (bundleRows.length
+              ? '<div class="share-bundles-box"><div class="share-bundles-heading">READY SHARE PACKAGES · 分享包体/</div>' + bundleRows.join('') + '</div>'
+              : '') +
+            '<div class="issue-card-footer">' +
+              '<div class="palette-dots" aria-label="本期代表色">' +
+                swatchColors.map((hex) => '<span class="palette-dot" style="background:' + esc(hex) + ';" title="' + esc(hex) + '"></span>').join('') +
+              '</div>' +
+              '<a class="btn btn-primary" href="' + esc(issueHref) + '">进入本期画廊 →</a>' +
+            '</div>' +
+          '</div>' +
+        '</article>'
+      );
+    }).join('') + '</div>';
+  }
+
+  function init() {
+    applyTheme((() => {
+      try { return localStorage.getItem(STORAGE_THEME) || 'dark'; } catch (_) { return 'dark'; }
+    })());
+
+    document.getElementById('nav-lib-title').textContent = MANIFEST.libraryTitle || '唯的美术灵感库';
+    document.getElementById('hub-title').textContent = MANIFEST.libraryTitle || '唯的美术灵感库';
+    document.getElementById('hub-subtitle').textContent = MANIFEST.librarySubtitle || '';
+
+    const totalArtworks = ISSUES.reduce((sum, item) => sum + (item.artworkCount || 0), 0);
+    document.getElementById('stat-issues').textContent = String(ISSUES.length);
+    document.getElementById('stat-artworks').textContent = String(totalArtworks);
+    document.getElementById('stat-favorites').textContent = String(countFavorites());
+    document.getElementById('footer-updated').textContent =
+      '最近更新：' + (MANIFEST.updatedAt ? MANIFEST.updatedAt.slice(0, 16).replace('T', ' ') : '');
+
+    const guideEl = document.getElementById('guide-grid');
+    if (HUB_META.isWebMode) {
+      guideEl.innerHTML =
+        '<div class="guide-step"><div class="guide-step-num">OPTION 01 · 直接分享在线画廊链接</div><h3>网页版免下载即点即看</h3><p>直接复制顶部总库网址或任意一期的链接发送给画友，手机与电脑浏览器均可直接查阅全画幅高清作品、构图辅助线灯箱与美术生拉片拆解。</p></div>' +
+        '<div class="guide-step"><div class="guide-step-num">OPTION 02 · 微信 / QQ 离线直传</div><h3>独立单文件版（唯的美术灵感日报_日期.html）</h3><p>每期卡片均附有 Google Drive 下载入口，可将全部 15 幅作品内嵌于单个 HTML 文件（约 3–6 MB），发给好友后双击离线即看。</p></div>' +
+        '<div class="guide-step"><div class="guide-step-num">OPTION 03 · 无损原图临摹归档</div><h3>完整原图包（_完整原图包.zip）</h3><p>点击每期卡片的完整原图包 Drive 链接，即可获取未压缩原始高清画作 <code>assets/</code> 目录，方便导入 Procreate / CSP / Photoshop 临摹参考。</p></div>';
+
+      const extraSlot = document.getElementById('hub-extra-actions');
+      const liveBase = HUB_META.webBaseUrl || (window.location && /^https?:/i.test(window.location.href) ? window.location.href : '');
+      const driveUrl = safeExternalUrl(HUB_META.driveFolderUrl);
+      extraSlot.innerHTML =
+        (liveBase ? '<button type="button" class="btn btn-primary" id="btn-copy-hub-url">复制总库网址</button>' : '') +
+        (driveUrl ? '<a class="btn" href="' + esc(driveUrl) + '" target="_blank" rel="noopener noreferrer">Google Drive 馆藏 ↗</a>' : '');
+      const copyHubBtn = document.getElementById('btn-copy-hub-url');
+      if (copyHubBtn) {
+        copyHubBtn.addEventListener('click', () => copyText(liveBase, '已复制灵感库在线总览网址'));
+      }
+      document.getElementById('footer-mode-label').textContent = '唯的美术灵感库 · 在线画册 + Google Drive 原图馆藏';
+    } else {
+      guideEl.innerHTML =
+        '<div class="guide-step"><div class="guide-step-num">OPTION 01 · 微信 / QQ 极速直传</div><h3>独立单文件版（唯的美术灵感日报_日期.html）</h3><p>位于灵感库（Google Drive 云盘或本地同步目录）的 <code>分享包体/</code> 中。已将本期 15 幅作品优化压缩并 Base64 完整内嵌进单个 HTML 文件（约 2.5–6 MB）。下载或直接拖入聊天窗口发送，好友双击即可完整浏览画廊、拉片笔记与构图灯箱，无需解压、无需代理。</p></div>' +
+        '<div class="guide-step"><div class="guide-step-num">OPTION 02 · 无损高清临摹归档</div><h3>完整原图包（_完整原图包.zip）</h3><p>同样自动归档于 <code>分享包体/</code> 目录。包含独立离线网页 + 未压缩高分辨率 <code>assets/</code> 原图目录 + 打开说明，适合云盘长期保存或交给需要导入绘画软件高清临摹的画友。</p></div>' +
+        '<div class="guide-step"><div class="guide-step-num">OPTION 03 · 期刊内自带导语卡片</div><h3>复制策展分享文案</h3><p>进入任意一期日报后点击右上角「分享本期」，可一键复制排版好的微信/QQ分享导语，搭配单文件 HTML 一起发送，阅读仪式感拉满。</p></div>';
+    }
+
+    document.addEventListener('error', (e) => {
+      const target = e.target;
+      if (!target || target.tagName !== 'IMG') return;
+      const fallback = target.dataset && target.dataset.fallbackSrc;
+      if (fallback && target.dataset.fallbackApplied !== '1' && target.src !== fallback) {
+        target.dataset.fallbackApplied = '1';
+        target.src = fallback;
+      }
+    }, true);
+
+    renderIssues('');
+
+    document.getElementById('theme-toggle').addEventListener('click', () => {
+      const curr = document.documentElement.getAttribute('data-theme');
+      applyTheme(curr === 'dark' ? 'light' : 'dark');
+    });
+
+    const searchInput = document.getElementById('hub-search');
+    let timer = null;
+    searchInput.addEventListener('input', () => {
+      clearTimeout(timer);
+      timer = setTimeout(() => renderIssues(searchInput.value), 120);
+    });
+
+    document.getElementById('issues-root').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-copy-path]');
+      if (!btn) return;
+      copyText(btn.getAttribute('data-copy-path'), HUB_META.isWebMode ? '已复制 Google Drive 链接' : '已复制分享包路径');
+    });
+  }
+
+  init();
+})();
+</script>
+</body>
+</html>
