@@ -1144,17 +1144,17 @@ a {
 
 .lb-loading-pill {
   position: absolute;
-  top: 50%;
+  top: 14px;
   left: 50%;
-  transform: translate(-50%, -50%);
+  transform: translateX(-50%);
   z-index: 7;
   display: none;
   align-items: center;
   gap: 8px;
-  padding: 8px 14px;
+  padding: 7px 14px;
   border-radius: var(--radius-pill);
-  background: rgba(16, 16, 19, 0.86);
-  border: 1px solid rgba(255, 250, 242, 0.18);
+  background: rgba(16, 16, 19, 0.88);
+  border: 1px solid rgba(255, 250, 242, 0.20);
   color: #F3EFE8;
   font-family: var(--font-mono);
   font-size: 0.76rem;
@@ -1181,6 +1181,23 @@ a {
   color: var(--sage);
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
+  border: 1px solid transparent;
+}
+.pill-res-fast {
+  background: var(--bg-elevated);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-subtle);
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+button.pill-res,
+button.pill-res-fast {
+  cursor: pointer;
+  transition: border-color var(--dur-fast) ease, color var(--dur-fast) ease, background-color var(--dur-fast) ease;
+}
+button.pill-res-fast:hover {
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 .lb-artwork-wrap.grayscale img {
@@ -1896,6 +1913,16 @@ a {
             </svg>
             <span>水平镜像</span>
           </button>
+
+          <button id="lb-original" class="lb-tool-btn" type="button" aria-pressed="false" title="开启/关闭无损原画（默认关闭以快速加载，快捷键 O）" style="display:none;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <polyline points="9 21 3 21 3 15"></polyline>
+              <line x1="21" y1="3" x2="14" y2="10"></line>
+              <line x1="3" y1="21" x2="10" y2="14"></line>
+            </svg>
+            <span>原画</span>
+          </button>
         </div>
       </div>
 
@@ -2011,6 +2038,8 @@ window.__ISSUE_META__ = {"mode":"web","isStandaloneBundle":false,"isWebMode":tru
     gridType: 'none',
     grayscale: false,
     flipH: false,
+    lbOriginal: false,
+    origLoadToken: 0,
     lastOpener: null
   };
 
@@ -2068,13 +2097,14 @@ window.__ISSUE_META__ = {"mode":"web","isStandaloneBundle":false,"isWebMode":tru
 
   function resolveImageSrc(art, opts) {
     const forLightbox = Boolean(opts && opts.forLightbox);
+    const preferOriginal = Boolean(opts && opts.original);
     if (!art || !art.image) return '';
     if (META.mode === 'single-file') {
       return art.image.dataUri || encodeRelativePath(art.image.localPath || '');
     }
     if (META.mode === 'web') {
       const d = getDriveImageUrls(art.image);
-      if (forLightbox) {
+      if (forLightbox && preferOriginal) {
         return d.driveUrl || d.driveFallbackUrl || d.driveThumbUrl || encodeRelativePath(art.image.localPath || '');
       }
       return d.driveThumbUrl || d.driveUrl || d.driveFallbackUrl || encodeRelativePath(art.image.localPath || '');
@@ -2494,6 +2524,17 @@ window.__ISSUE_META__ = {"mode":"web","isStandaloneBundle":false,"isWebMode":tru
     const flipBtn = document.getElementById('lb-flip');
     flipBtn.setAttribute('aria-pressed', String(state.flipH));
 
+    const origBtn = document.getElementById('lb-original');
+    if (origBtn) {
+      if (META.mode === 'web') {
+        origBtn.style.display = '';
+        origBtn.setAttribute('aria-pressed', String(state.lbOriginal));
+        origBtn.classList.toggle('active', state.lbOriginal);
+      } else {
+        origBtn.style.display = 'none';
+      }
+    }
+
     document.querySelectorAll('#lb-grid-group [data-grid]').forEach((btn) => {
       btn.setAttribute('aria-pressed', String(btn.getAttribute('data-grid') === state.gridType));
     });
@@ -2502,45 +2543,151 @@ window.__ISSUE_META__ = {"mode":"web","isStandaloneBundle":false,"isWebMode":tru
     applyCanvasTransform();
   }
 
+  function getArtDimText(art) {
+    return (art && art.image && art.image.width && art.image.height)
+      ? (art.image.width + ' × ' + art.image.height + ' px')
+      : '';
+  }
+
+  function updateLightboxResBadge(art, qualityState) {
+    const badge = document.getElementById('lb-res-badge');
+    if (!badge || !art) return;
+    const dimText = getArtDimText(art);
+    if (META.mode !== 'web') {
+      badge.className = 'pill pill-res';
+      badge.textContent = dimText ? (META.mode === 'single-file' ? dimText : (dimText + ' · 原图')) : '';
+      return;
+    }
+    if (qualityState === 'original') {
+      badge.className = 'pill pill-res';
+      badge.textContent = dimText ? (dimText + ' · 原画') : '无损原画';
+      badge.title = '当前为无损原画，点击切回快速版';
+    } else if (qualityState === 'loading') {
+      badge.className = 'pill pill-res-fast';
+      badge.textContent = dimText ? ('正在加载原画 · ' + dimText) : '正在加载原画…';
+      badge.title = '正在后台加载无损原画，点击取消并切回快速版';
+    } else {
+      badge.className = 'pill pill-res-fast';
+      badge.textContent = dimText ? ('快速版 · 原图 ' + dimText) : '快速版';
+      badge.title = '当前为快速预览版，点击切换无损原画';
+    }
+  }
+
+  function hideLightboxLoadingPill() {
+    const loadPill = document.getElementById('lb-loading-pill');
+    const wrapEl = document.getElementById('lb-artwork-wrap');
+    if (loadPill) loadPill.classList.remove('visible');
+    if (wrapEl) wrapEl.classList.remove('loading');
+  }
+
+  function applyLightboxImageQuality(art, opts) {
+    if (!art) return;
+    const resetToFastFirst = Boolean(opts && opts.resetToFastFirst);
+    const imgEl = document.getElementById('lb-image');
+    const loadPill = document.getElementById('lb-loading-pill');
+    const loadText = document.getElementById('lb-loading-text');
+    const dimText = getArtDimText(art);
+    const token = ++state.origLoadToken;
+
+    if (META.mode !== 'web') {
+      hideLightboxLoadingPill();
+      imgEl.dataset.fallbackApplied = '';
+      delete imgEl.dataset.fallbackSrc;
+      imgEl.src = resolveImageSrc(art, { forLightbox: true });
+      updateLightboxResBadge(art, 'original');
+      return;
+    }
+
+    const fastSrc = resolveImageSrc(art, { forLightbox: true, original: false });
+    const origSrc = resolveImageSrc(art, { forLightbox: true, original: true });
+    const fastFallback = resolveImageFallbackSrc(art, { forLightbox: true, original: false });
+    const origFallback = resolveImageFallbackSrc(art, { forLightbox: true, original: true });
+
+    // Fast mode (default OFF): instant cached =w1200 image, cancel any pending original preload
+    if (!state.lbOriginal) {
+      hideLightboxLoadingPill();
+      imgEl.dataset.fallbackApplied = '';
+      if (fastFallback) imgEl.dataset.fallbackSrc = fastFallback;
+      else delete imgEl.dataset.fallbackSrc;
+      if (imgEl.src !== fastSrc) imgEl.src = fastSrc;
+      updateLightboxResBadge(art, 'fast');
+      return;
+    }
+
+    // Original mode ON: show cached fast version immediately on slide switch so canvas is never blank
+    if (resetToFastFirst && fastSrc && imgEl.src !== origSrc) {
+      imgEl.dataset.fallbackApplied = '';
+      if (fastFallback) imgEl.dataset.fallbackSrc = fastFallback;
+      else delete imgEl.dataset.fallbackSrc;
+      if (imgEl.src !== fastSrc) imgEl.src = fastSrc;
+    }
+
+    // Already displaying exact original
+    if (imgEl.src === origSrc && imgEl.complete && imgEl.naturalWidth > 0) {
+      hideLightboxLoadingPill();
+      updateLightboxResBadge(art, 'original');
+      return;
+    }
+
+    // Seamless zero-flash background preload of lossless =s0 original
+    if (loadText) loadText.textContent = dimText ? ('正在加载原画 ' + dimText + '…') : '正在加载原画…';
+    if (loadPill) loadPill.classList.add('visible');
+    updateLightboxResBadge(art, 'loading');
+
+    const swapInOriginal = (loadedUrl) => {
+      if (token !== state.origLoadToken) return;
+      const curArt = state.filtered[state.lightboxIndex];
+      if (!curArt || curArt.id !== art.id || !state.lbOriginal) return;
+      imgEl.dataset.fallbackApplied = '';
+      if (origFallback && origFallback !== loadedUrl) imgEl.dataset.fallbackSrc = origFallback;
+      else delete imgEl.dataset.fallbackSrc;
+      imgEl.src = loadedUrl;
+      hideLightboxLoadingPill();
+      updateLightboxResBadge(art, 'original');
+    };
+
+    const preloader = new Image();
+    preloader.referrerPolicy = 'no-referrer';
+    preloader.onload = () => swapInOriginal(origSrc);
+    preloader.onerror = () => {
+      if (token !== state.origLoadToken) return;
+      if (origFallback && origFallback !== origSrc) {
+        const fbLoader = new Image();
+        fbLoader.referrerPolicy = 'no-referrer';
+        fbLoader.onload = () => swapInOriginal(origFallback);
+        fbLoader.onerror = () => {
+          if (token !== state.origLoadToken) return;
+          hideLightboxLoadingPill();
+          updateLightboxResBadge(art, 'fast');
+          showToast('原画加载失败，已保持快速预览版');
+        };
+        fbLoader.src = origFallback;
+      } else {
+        hideLightboxLoadingPill();
+        updateLightboxResBadge(art, 'fast');
+        showToast('原画加载失败，已保持快速预览版');
+      }
+    };
+    preloader.src = origSrc;
+  }
+
+  function toggleLightboxOriginal() {
+    if (META.mode !== 'web') return;
+    state.lbOriginal = !state.lbOriginal;
+    syncToolbarControls();
+    const art = state.filtered[state.lightboxIndex];
+    if (art) {
+      applyLightboxImageQuality(art, { resetToFastFirst: false });
+    }
+  }
+
   function renderLightboxContent() {
     const art = state.filtered[state.lightboxIndex];
     if (!art) return;
 
     const imgEl = document.getElementById('lb-image');
-    const wrapEl = document.getElementById('lb-artwork-wrap');
-    const loadPill = document.getElementById('lb-loading-pill');
-    const loadText = document.getElementById('lb-loading-text');
-    const targetSrc = resolveImageSrc(art, { forLightbox: true });
-    const dimText = (art.image && art.image.width && art.image.height)
-      ? (art.image.width + ' × ' + art.image.height + ' px')
-      : '';
-
-    imgEl.dataset.fallbackApplied = '';
-    const lbFallback = resolveImageFallbackSrc(art, { forLightbox: true });
-    if (lbFallback) imgEl.dataset.fallbackSrc = lbFallback;
-    else delete imgEl.dataset.fallbackSrc;
-
-    const finishLoad = () => {
-      wrapEl.classList.remove('loading');
-      if (loadPill) loadPill.classList.remove('visible');
-    };
-    imgEl.onload = finishLoad;
-    imgEl.onerror = () => {
-      if (imgEl.dataset.fallbackSrc && imgEl.dataset.fallbackApplied !== '1') return;
-      finishLoad();
-    };
-
-    if (META.mode === 'web' && imgEl.src !== targetSrc) {
-      wrapEl.classList.add('loading');
-      if (loadText) loadText.textContent = dimText ? ('正在加载原图 ' + dimText + '…') : '正在加载原图…';
-      if (loadPill) loadPill.classList.add('visible');
-    } else {
-      finishLoad();
-    }
-
-    imgEl.src = targetSrc;
+    const dimText = getArtDimText(art);
     imgEl.alt = art.title + ' — ' + ((art.artist && art.artist.name) || '');
-    if (imgEl.complete && imgEl.naturalWidth > 0) finishLoad();
 
     document.getElementById('lb-counter').textContent =
       String(state.lightboxIndex + 1).padStart(2, '0') + ' / ' + String(state.filtered.length).padStart(2, '0');
@@ -2565,9 +2712,9 @@ window.__ISSUE_META__ = {"mode":"web","isStandaloneBundle":false,"isWebMode":tru
 
     const palette = Array.isArray(art.palette) ? art.palette.slice(0, 5) : [];
     const notes = art.studyNotes || {};
-    const resBadgeText = dimText
-      ? (META.mode === 'single-file' ? dimText : (dimText + ' · 原图'))
-      : '';
+    const resBadgeHtml = META.mode === 'web'
+      ? '<button type="button" id="lb-res-badge" class="pill pill-res-fast" data-toggle-original="1"></button>'
+      : (dimText ? '<span id="lb-res-badge" class="pill pill-res">' + esc(META.mode === 'single-file' ? dimText : (dimText + ' · 原图')) + '</span>' : '');
 
     const artistUrl = safeExternalUrl(art.artist && art.artist.profileUrl);
     const sourceUrl = safeExternalUrl(art.sourceUrl);
@@ -2589,7 +2736,7 @@ window.__ISSUE_META__ = {"mode":"web","isStandaloneBundle":false,"isWebMode":tru
           '<span class="pill pill-cat">' + esc(catName) + ' · No.' + String(art.rankInCategory || 1).padStart(2, '0') + '</span>' +
           '<span class="pill ' + scopeClass + '">' + scopeLabel + '</span>' +
           '<span class="pill pill-platform">' + esc(art.platform || '') + '</span>' +
-          (resBadgeText ? '<span class="pill pill-res">' + esc(resBadgeText) + '</span>' : '') +
+          resBadgeHtml +
         '</div>' +
         '<h2 id="lb-title" class="lb-title">' + esc(art.title) + '</h2>' +
       '</div>' +
@@ -2683,6 +2830,7 @@ window.__ISSUE_META__ = {"mode":"web","isStandaloneBundle":false,"isWebMode":tru
 
     resetCanvasView();
     syncToolbarControls();
+    applyLightboxImageQuality(art, { resetToFastFirst: true });
   }
 
   function openLightboxById(artId, openerEl) {
@@ -2701,6 +2849,8 @@ window.__ISSUE_META__ = {"mode":"web","isStandaloneBundle":false,"isWebMode":tru
   function closeLightbox() {
     const modal = document.getElementById('lightbox');
     if (!modal.classList.contains('open')) return;
+    state.origLoadToken++;
+    hideLightboxLoadingPill();
     modal.classList.remove('open');
     modal.setAttribute('aria-hidden', 'true');
     document.body.classList.remove('modal-open');
@@ -3136,6 +3286,11 @@ window.__ISSUE_META__ = {"mode":"web","isStandaloneBundle":false,"isWebMode":tru
     });
 
     document.getElementById('lb-info-scroll').addEventListener('click', (e) => {
+      const origBadge = e.target.closest('[data-toggle-original]');
+      if (origBadge) {
+        toggleLightboxOriginal();
+        return;
+      }
       const hexBtn = e.target.closest('[data-copy-hex]');
       if (hexBtn) {
         const hex = hexBtn.getAttribute('data-copy-hex');
@@ -3179,6 +3334,10 @@ window.__ISSUE_META__ = {"mode":"web","isStandaloneBundle":false,"isWebMode":tru
       state.flipH = !state.flipH;
       syncToolbarControls();
     });
+    const origBtn = document.getElementById('lb-original');
+    if (origBtn) {
+      origBtn.addEventListener('click', toggleLightboxOriginal);
+    }
 
     const stage = document.getElementById('lb-stage');
     stage.addEventListener('wheel', (e) => {
@@ -3260,6 +3419,8 @@ window.__ISSUE_META__ = {"mode":"web","isStandaloneBundle":false,"isWebMode":tru
       } else if (e.key === 'h' || e.key === 'H') {
         state.flipH = !state.flipH;
         syncToolbarControls();
+      } else if (e.key === 'o' || e.key === 'O') {
+        toggleLightboxOriginal();
       }
     });
 
