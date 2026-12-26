@@ -3,12 +3,13 @@
 每日精选高讨论度、高人气值与独特风格画作 · 二次元为主兼顾多元审美的美术生拉片馆藏
 
 - **在线画廊入口**: https://rolotopkang.github.io/wei-art-library/
-- **更新日期**: 2026-12-25
+- **更新日期**: 2026-12-26
 
 ## 已发布期刊
 
 | 期号 | 日期 | 专题导语 | 作品数 |
 | --- | --- | --- | --- |
+| Vol.04 | 2026-12-26 | [压路机圣诞狂想、维多利亚逆光更衣室到丙烯倒吊人与黑夜水粉小鼠：十五堂视角与媒介实验拉片课](https://rolotopkang.github.io/wei-art-library/issues/2026-12-26/) | 15 幅 |
 | Vol.03 | 2026-12-25 | [圣诞特辑：从破墙肌肉圣诞老人、至冬棱镜棋局到威尔士马头骨与水彩月下大采购的十五堂拉片课](https://rolotopkang.github.io/wei-art-library/issues/2026-12-25/) | 15 幅 |
 | Vol.02 | 2026-12-24 | [从极彩光坡、血月荆棘到鱼眼导播室与巨构猫城：十五堂构图、限色与氛围光影拉片课](https://rolotopkang.github.io/wei-art-library/issues/2026-12-24/) | 15 幅 |
 | Vol.01 | 2026-12-23 | [冬夜微光与线条之诗：从透明伞下的初雪、冰晶圣堂到古书店斜阳的十五堂拉片课](https://rolotopkang.github.io/wei-art-library/issues/2026-12-23/) | 15 幅 |

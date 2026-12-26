@@ -1,0 +1,837 @@
+{
+  "issueDate": "2026-12-26",
+  "issueNumber": 4,
+  "title": "唯的美术灵感日报",
+  "subtitle": "压路机圣诞狂想、维多利亚逆光更衣室到丙烯倒吊人与黑夜水粉小鼠：十五堂视角与媒介实验拉片课",
+  "generatedAt": "2026-12-26T09:09:56.744Z",
+  "curatorSummary": "第四期精选 15 位全新画师（与前三期 45 位历史画师零重复）的全年龄人类手绘佳作，严格保持「12 幅二次元/日系插画核心 + 3 幅跨界拓展审美视野」黄金配比，覆盖 Pixiv 8 幅与 Bluesky 7 幅。高讨论度线从爆笑尖刺压路机狂飙、维多利亚晨光逆光更衣室与雪花掌心红茶妖精，延伸到彩铅虹彩时钟镇大仰角与哥特灯塔飞蛾巨物；高人气值线汇聚黄金街景逆光 vlog、至冬女皇三重尺度宽银幕、港式茶餐厅反差大乱斗、宝可梦移动矿石摊与极地红发剑士皮甲人设；独特风格线则串联丙烯刮刀拼贴倒吊人、透明水彩猫头鹰花环、跨 IP 换装松石厚刷、新艺术紫金缎带海报与纯黑负空间水粉小鼠，带你一站式打通「极端视角畸变、混合媒介质感、喜剧反差叙事与限色海报排版」四大进阶基本功。",
+  "categories": [
+    {
+      "id": "discussion",
+      "name": "高讨论度",
+      "enName": "HOT DISCUSSION",
+      "description": "社区热议、爆笑喜剧与惊艳透视引发高密度互动，兼顾逆光质感与奇幻巨物叙事的焦点佳作"
+    },
+    {
+      "id": "popularity",
+      "name": "高人气值",
+      "enName": "TOP POPULARITY",
+      "description": "高收藏高赞标杆，覆盖日常逆光群像、宽幅电影蒙太奇、港片反差场景、道具世界观与概念人设"
+    },
+    {
+      "id": "unique_style",
+      "name": "独特风格",
+      "enName": "UNIQUE STYLE",
+      "description": "个人画风与媒介辨识度极强，横跨丙烯拼贴、透明水彩、厚刷混搭、新艺术装饰框与纯黑负空间水粉"
+    }
+  ],
+  "artworks": [
+    {
+      "id": "pixiv-153687413",
+      "category": "discussion",
+      "rankInCategory": 1,
+      "scope": "anime",
+      "title": "メリークリスマス🎄",
+      "artist": {
+        "name": "からめる",
+        "handle": "@purinharumaki",
+        "profileUrl": "https://www.pixiv.net/users/6382123"
+      },
+      "platform": "Pixiv",
+      "sourceUrl": "https://www.pixiv.net/artworks/153687413",
+      "publishedAt": "2026-12-25",
+      "image": {
+        "localPath": "assets/01_pixiv-153687413.jpg",
+        "width": 2162,
+        "height": 1447,
+        "mimeType": "image/jpeg",
+        "driveFileId": "1KfMpeIh7yDNiAA1Hyt7TVdteNkzlNA8U",
+        "driveUrl": "https://lh3.googleusercontent.com/d/1KfMpeIh7yDNiAA1Hyt7TVdteNkzlNA8U=s0",
+        "driveThumbUrl": "https://lh3.googleusercontent.com/d/1KfMpeIh7yDNiAA1Hyt7TVdteNkzlNA8U=w1200",
+        "driveFallbackUrl": "https://drive.google.com/thumbnail?id=1KfMpeIh7yDNiAA1Hyt7TVdteNkzlNA8U&sz=w2400",
+        "driveViewUrl": "https://drive.google.com/file/d/1KfMpeIh7yDNiAA1Hyt7TVdteNkzlNA8U/view"
+      },
+      "metrics": {
+        "likes": 1985,
+        "bookmarks": 2346,
+        "views": 13920,
+        "comments": 77,
+        "highlightBadge": "Pixiv 日榜 #3 · 77 评论爆笑神作"
+      },
+      "tags": [
+        "极端喜剧张力",
+        "动态速度线",
+        "冷雪撞黄机械",
+        "前后呼应叙事"
+      ],
+      "palette": [
+        "#A16943",
+        "#809471",
+        "#AFAAA5",
+        "#CCD2D3",
+        "#F8F9F9"
+      ],
+      "studyNotes": {
+        "whySelected": "以 77 条热议评论和 2,346 收藏强势冲上 Pixiv 日榜第 3 名！动画师「からめる」用招牌的无厘头狂飙喜剧画风，让圣诞白猫开着带尖刺的亮黄压路机狂奔，评论区笑疯刷屏「タグが相も変わらずやかましい」「压扁的驯鹿太惨了」，是学习夸张动态与漫画节奏的绝佳范例。",
+        "composition": "极具动能的左下至右上「斜向高速追逐」构图：前景左侧奔逃的驯鹿四肢大幅扭曲拉长，右下方另一只已被压成薄饼贴在雪地上的驯鹿形成爆笑前后呼应；亮黄压路机牢牢咬住画面黄金中心，沉重滚筒前排的银白尖刺直指驯鹿方向，形成锋利导向箭头。后方被撞飞翻滚的圣诞树、左上歪斜挂彩的树干以及四处飞溅的拐杖糖与企鹅，全按同一离心抛物线排布，画面混乱却动线无比清晰。",
+        "colorAndLight": "极其清爽的高明度「冷雪灰蓝底 + 亮黄高纯度主体」撞色策略：背景天空与雪地统一压在柔和冷灰白区间，没有任何多余阴影干扰阅读；压路机大胆使用高饱和暖黄搭配红绿蓝彩礼盒，瞬间牢牢抓死眼球。滚筒表面粗犷的垂直干刷灰笔触与明亮金属尖刺的高光条带，用最少的颜色交代出沉重工业体量。",
+        "brushAndStyle": "地道日式网络动画人的「利落等宽黑线 + 简洁赛璐璐平涂」语言：人物与驯鹿外形高度几何化概括，省略复杂解剖却把奔跑扭曲、冷汗飞溅和压扁贴地的物理喜剧感拉到极致；滚筒与雪道上凌厉的黑色速度斜线直接赋予静止插画 60 帧般的狂飙音浪。",
+        "practiceTip": "1. 尝试画一张「追逐/逃跑」一格喜剧速写：让追击方用厚重几何体（如压路机、巨石），被追方大胆夸张四肢弧度并沿同一斜线拉出 6-8 条速度线。\n2. 在画面角落加入一个「已经遭受同一事故」的配角彩蛋（如被压平的第二只驯鹿），笑点和叙事完整度会立刻翻倍。"
+      }
+    },
+    {
+      "id": "pixiv-153630642",
+      "category": "discussion",
+      "rankInCategory": 2,
+      "scope": "anime",
+      "title": "白銀の城",
+      "artist": {
+        "name": "少女人",
+        "handle": "@twice12314",
+        "profileUrl": "https://www.pixiv.net/users/16826909"
+      },
+      "platform": "Pixiv",
+      "sourceUrl": "https://www.pixiv.net/artworks/153630642",
+      "publishedAt": "2026-12-24",
+      "image": {
+        "localPath": "assets/02_pixiv-153630642.png",
+        "width": 2018,
+        "height": 3000,
+        "mimeType": "image/png",
+        "driveFileId": "1WQWTBO32L0VmrS55Dwvy_Z6LPRREY6vB",
+        "driveUrl": "https://lh3.googleusercontent.com/d/1WQWTBO32L0VmrS55Dwvy_Z6LPRREY6vB=s0",
+        "driveThumbUrl": "https://lh3.googleusercontent.com/d/1WQWTBO32L0VmrS55Dwvy_Z6LPRREY6vB=w1200",
+        "driveFallbackUrl": "https://drive.google.com/thumbnail?id=1WQWTBO32L0VmrS55Dwvy_Z6LPRREY6vB&sz=w2400",
+        "driveViewUrl": "https://drive.google.com/file/d/1WQWTBO32L0VmrS55Dwvy_Z6LPRREY6vB/view"
+      },
+      "metrics": {
+        "likes": 488,
+        "bookmarks": 785,
+        "views": 3596,
+        "comments": 9,
+        "highlightBadge": "Pixiv 日榜 #11 · 逆光古典油画感佳作"
+      },
+      "tags": [
+        "古典室内逆光",
+        "丝绸褶皱刻画",
+        "主次剪影对比",
+        "暖金紫灰配色"
+      ],
+      "palette": [
+        "#311D11",
+        "#623B29",
+        "#895542",
+        "#AB7360",
+        "#ECB292"
+      ],
+      "studyNotes": {
+        "whySelected": "登上 Pixiv 日榜第 11 名、收获 785 收藏与 9 条赞叹评论的《白銀の城》同人精品。画师「少女人」将维多利亚清晨更衣室的戏剧性高光与紫发烟斗贵妇、侍女整理腰带的静谧互动描绘得宛如电影定格，光影温度与笔触松弛度极为高级。",
+        "composition": "经典的「双人黄金垂直对立」室内舞台构图：左侧紫灰长发贵妇直立微侧，抬手轻握烟斗形成的折角线刚好将视线引向对面低头俯身整理衣物的黑裙侍女。背后高耸的深褐雕花床柱、悬垂窗帘与墙上倾斜肖像框构筑出紧凑的古典画中画纵深；底部右下方大胆切出一大块过曝暖白地板留白，恰似强光穿透落地窗倾泻室内，呼吸感极佳。",
+        "colorAndLight": "教科书级的「暖金强逆光 + 藕紫清冷反光」双色温交织：右上窗帘透入的高亮暖橙阳光顺着侍女白围裙边缘、贵妇象牙白丝绸长袍褶皱与床单紫枕一路泼洒下来，将暗部深棕木家具、绯红暗纹壁纸与黑裙衬托得深沉温润；长发内侧与裙摆暗面则刻意透入冷淡薰衣草紫灰，避免暖调房间流于油腻焦黄。",
+        "brushAndStyle": "兼具插画精密感与印象派速涂松弛度的混搭技法：五官、烟斗与蕾丝领口保持细腻精准的彩色线稿勾勒，而地板反光、窗帘流光与背景壁画则果断改用宽扁平涂笔触和硬朗方块色斑快速概括，甚至在右下角留白边沿保留自然闪烁的像素小光点，充满手绘呼吸节奏。",
+        "practiceTip": "1. 临摹此类逆光长裙时，试着把「亮部高光」直接涂成带暖黄的象牙白，把「背光暗面」拉向清透冷紫灰，体会冷暖明暗交界线的空气感。\n2. 练习「前景强光照亮地板 + 局部留白」构图：大胆舍弃右下角地板细节，让眼睛自然顺着光坡回到两位主角身上。"
+      }
+    },
+    {
+      "id": "pixiv-153593018",
+      "category": "discussion",
+      "rankInCategory": 3,
+      "scope": "anime",
+      "title": "聖夜のクリスマス紅茶の妖精🧑‍🎄",
+      "artist": {
+        "name": "こもりひっき🦋初書籍発売中",
+        "handle": "@user_jkpp7882",
+        "profileUrl": "https://www.pixiv.net/users/40464763"
+      },
+      "platform": "Pixiv",
+      "sourceUrl": "https://www.pixiv.net/artworks/153593018",
+      "publishedAt": "2026-12-23",
+      "image": {
+        "localPath": "assets/03_pixiv-153593018.jpg",
+        "width": 1166,
+        "height": 1600,
+        "mimeType": "image/jpeg",
+        "driveFileId": "1t_KEWC4H87cCuOb4iJSHjmQpZePTSVF2",
+        "driveUrl": "https://lh3.googleusercontent.com/d/1t_KEWC4H87cCuOb4iJSHjmQpZePTSVF2=s0",
+        "driveThumbUrl": "https://lh3.googleusercontent.com/d/1t_KEWC4H87cCuOb4iJSHjmQpZePTSVF2=w1200",
+        "driveFallbackUrl": "https://drive.google.com/thumbnail?id=1t_KEWC4H87cCuOb4iJSHjmQpZePTSVF2&sz=w2400",
+        "driveViewUrl": "https://drive.google.com/file/d/1t_KEWC4H87cCuOb4iJSHjmQpZePTSVF2/view"
+      },
+      "metrics": {
+        "likes": 339,
+        "bookmarks": 507,
+        "views": 2730,
+        "comments": 13,
+        "highlightBadge": "Pixiv 原创榜 #42 · 13 评论童话厚涂"
+      },
+      "tags": [
+        "极端手掌前缩",
+        "暖金圣光氛围",
+        "格纹蕾丝精绘",
+        "旋转倾角镜头"
+      ],
+      "palette": [
+        "#31120E",
+        "#512C25",
+        "#845847",
+        "#AA745B",
+        "#C29173"
+      ],
+      "studyNotes": {
+        "whySelected": "位列 Pixiv 原创榜第 42 名并收获 13 条暖心评论，评论区纷纷惊叹「琥珀色的瞳孔太美了」「宛如童话绘本」。画师「こもりひっき」将原创魔女角色「マカロン」打造成红茶圣诞妖精，把复古苏格兰格纹、瓷器茶壶道具与极致眩目的雪花掌心光融为一体。",
+        "composition": "充满失重童话感的「大斜角特写 + 手部前缩爆破」构图：整个人物顺时针倾斜约 35 度，仿佛正从夜空中探身靠近观众；右下角摊开的左手向镜头大幅放大，掌心几乎贴上画面玻璃，形成强力透视前缩与视觉引力焦点；左上方螺旋卷发弧线、大朵米白蕾丝头饰与左下蓬松红格纹裙摆环绕出丰满的 S 型流动圈层，胸前悄然点缀的小白茶壶与草莓彩蛋让角色主题一目了然。",
+        "colorAndLight": "极为考究的「深焙红茶褐 + 琥珀暖金」低明度珠宝色系：背景沉入近黑的焦糖巧克力暗调，使角色受暖金逆光镶边的金发和雪白蕾丝瞬间发光；掌心位置直接作为全场唯一主光源爆发高亮奶油金白，甚至将透光雪花直接投射/融刻在掌心皮肤上，配合裙摆暗酒红与墨绿格纹的经典圣诞对比，华丽却温润不俗气。",
+        "brushAndStyle": "细密厚涂与精致矢量装饰纹样的巧妙融合：脸颊与琥珀瞳孔采用软润通透的厚涂晕染，呈现出玻璃珠般深邃晶莹的高光层次；红绿格纹布料纹理、头饰上印着「winter tea」字样的徽章与层叠钩花蕾丝则精密贴合褶皱透视，华丽密度拉满。",
+        "practiceTip": "1. 尝试「手掌即光源」打光实验：在暗背景中把角色一只手推到前景放大，用柔光刷点亮掌心，并把周围脸颊、发梢和蕾丝边缘统一染上同色温轮廓光。\n2. 收集红酒褐、墨绿、奶油白三色组合，练习绘制一套带格纹变形透视的复古洛丽塔小裙摆。"
+      }
+    },
+    {
+      "id": "bsky-davissocial-3n5kib7m7yc2f",
+      "category": "discussion",
+      "rankInCategory": 4,
+      "scope": "anime",
+      "title": "Majora’s Mask · Clock Town",
+      "artist": {
+        "name": "Davis Bickford",
+        "handle": "@davis.social",
+        "profileUrl": "https://bsky.app/profile/davis.social"
+      },
+      "platform": "Bluesky",
+      "sourceUrl": "https://bsky.app/profile/davis.social/post/3n5kib7m7yc2f",
+      "publishedAt": "2026-12-26",
+      "image": {
+        "localPath": "assets/04_bsky-davissocial-3n5kib7m7yc2f.jpg",
+        "width": 2666,
+        "height": 4000,
+        "mimeType": "image/jpeg",
+        "driveFileId": "1qgYWQamqYatEdSw0Fg6Jwu0sRYIwu4Aq",
+        "driveUrl": "https://lh3.googleusercontent.com/d/1qgYWQamqYatEdSw0Fg6Jwu0sRYIwu4Aq=s0",
+        "driveThumbUrl": "https://lh3.googleusercontent.com/d/1qgYWQamqYatEdSw0Fg6Jwu0sRYIwu4Aq=w1200",
+        "driveFallbackUrl": "https://drive.google.com/thumbnail?id=1qgYWQamqYatEdSw0Fg6Jwu0sRYIwu4Aq&sz=w2400",
+        "driveViewUrl": "https://drive.google.com/file/d/1qgYWQamqYatEdSw0Fg6Jwu0sRYIwu4Aq/view"
+      },
+      "metrics": {
+        "likes": 211,
+        "bookmarks": 36,
+        "views": 0,
+        "comments": 9,
+        "highlightBadge": "Bluesky 热门精选 · 彩铅虹彩仰视神作"
+      },
+      "tags": [
+        "极致仰角畸变",
+        "传统彩铅肌理",
+        "虹彩冷暖光晕",
+        "压迫感尺度对比"
+      ],
+      "palette": [
+        "#515463",
+        "#6E6D7B",
+        "#7F7E8F",
+        "#9B8C93",
+        "#ABA0A3"
+      ],
+      "studyNotes": {
+        "whySelected": "画师 Davis Bickford 自评 2026 年度最受欢迎代表作！以《塞尔达传说：梅祖拉的假面》时钟镇为题材，凭借惊人的极低机位仰视透视与如传统彩铅叠色般细腻的虹彩光晕，在 Bluesky 引爆 211 赞、36 转发与多条深度引用讨论。",
+        "composition": "教科书级的「三层压迫感仰视」垂直构图：左下角林克背对镜头紧握剑柄、背负海利亚之盾，脚底稳稳压住低平石砖；中景黄色石造钟楼向右上角剧烈倾斜收敛，巨大的圆盘彩绘时钟如盾牌般正对镜头形成强烈几何焦点；而真正令人窒息的是占据整个上部三分之一的巨型笑脸月球——它的体量被夸张放大至几乎吞噬整片天空，与下方渺小的林克形成戏剧性尺度反差。",
+        "colorAndLight": "令人着迷的「珠光粉紫 × 淡柠檬黄 × 灰青」梦幻黄昏虹彩配色：完全跳脱传统末日题材死气沉沉的灰黑调，反而以粉紫霞光托底、淡黄石材受光、灰青冷阴影交错过渡；月球双眼燃起诡谲的橙黄放射高光，一道纯白强光束从左上角斜切入画，既平衡了右侧沉重的月球嘴部，又把整幅压迫感画面点亮得如彩色玻璃般通透。",
+        "brushAndStyle": "数码插画模拟传统手工「钢笔交叉排线 + 彩铅干粉平涂」的极致质感：每一块石砖、靴子折痕、盾牌金属边缘乃至月球眼周皮肤都铺满遵循体块弧度的细密排线，保留轻微纸纹颗粒与色相微妙抖动，近看满是匠人手工温度。",
+        "practiceTip": "1. 做一次「巨物恐惧/尺度压迫」草图训练：把主角压在画面左下 1/5 高度，让背后建筑/月亮占据顶部 1/2 且局部裁出画外，体会仰视透视对戏剧张力的放大效果。\n2. 试着把暗部排线从纯灰黑换成「淡紫红 + 灰青」双色彩铅叠排，画面立刻拥有梦幻虹彩质感。"
+      }
+    },
+    {
+      "id": "bsky-hannahartworkbsk-3n5gxzhmxkk2u",
+      "category": "discussion",
+      "rankInCategory": 5,
+      "scope": "broadening",
+      "title": "Lighthouse Moth (2026 Favorite)",
+      "artist": {
+        "name": "Hannah Alexander Artwork",
+        "handle": "@hannahartwork.bsky.social",
+        "profileUrl": "https://bsky.app/profile/hannahartwork.bsky.social"
+      },
+      "platform": "Bluesky",
+      "sourceUrl": "https://bsky.app/profile/hannahartwork.bsky.social/post/3n5gxzhmxkk2u",
+      "publishedAt": "2026-12-24",
+      "image": {
+        "localPath": "assets/05_bsky-hannahartworkbsk-3n5gxzhmxkk2u.jpg",
+        "width": 2829,
+        "height": 3999,
+        "mimeType": "image/jpeg",
+        "driveFileId": "1TjpKUm20PyquvD9_6rrOeBas3r2zmWht",
+        "driveUrl": "https://lh3.googleusercontent.com/d/1TjpKUm20PyquvD9_6rrOeBas3r2zmWht=s0",
+        "driveThumbUrl": "https://lh3.googleusercontent.com/d/1TjpKUm20PyquvD9_6rrOeBas3r2zmWht=w1200",
+        "driveFallbackUrl": "https://drive.google.com/thumbnail?id=1TjpKUm20PyquvD9_6rrOeBas3r2zmWht&sz=w2400",
+        "driveViewUrl": "https://drive.google.com/file/d/1TjpKUm20PyquvD9_6rrOeBas3r2zmWht/view"
+      },
+      "metrics": {
+        "likes": 2862,
+        "bookmarks": 516,
+        "views": 0,
+        "comments": 11,
+        "highlightBadge": "Bluesky 2,862 赞 · 516 转发哥特概念标杆"
+      },
+      "tags": [
+        "奇幻巨物叙事",
+        "孤灯聚光构图",
+        "蛾翼半透明质感",
+        "哥特灰绿氛围"
+      ],
+      "palette": [
+        "#24221A",
+        "#373931",
+        "#535651",
+        "#6B6D6E",
+        "#878891"
+      ],
+      "studyNotes": {
+        "whySelected": "【拓展视野精选】以 2,862 赞、516 转发和 11 条热烈评论登上 Bluesky 概念插画热榜！插画师 Hannah Alexander 将「巨型飞蛾少女」与「孤悬海岩的灯塔」融为一体，以宛如古典暗黑绘本般的神圣与哀愁气质征服社区。",
+        "composition": "庄严对称的「中轴塔形 + 垂翼穹顶」哥特构图：险峻垂直的玄武岩孤岛从底部翻涌海面拔地而起，一条优雅盘旋的石阶把观众视线一路盘引至发光小屋门前剪影般的提灯守塔人；笔直的白色灯塔居于正中脊梁，后方体型遮天蔽日的蛾女双翼顺势垂落如两扇哥特教堂拱窗，双手轻捧塔顶灯笼的动作既像守护又似扑火，瞬间构建出强烈的情感悖论。",
+        "colorAndLight": "极度克制的「低饱和暗橄榄灰绿 + 针尖暖琥珀光」极端对比策略：全画近 92% 面积浸没在暴风雨前夕的幽暗苔绿、岩褐与冷紫海雾中，仅在灯塔顶层灯房、塔身两扇微窗、守塔人提灯以及蛾女发光的金瞳处点入炙热琥珀橙黄，每一粒暖光都如暗夜中的宝石般夺目；底部盘旋的浅灰白浪花线则稳稳托住沉重山体。",
+        "brushAndStyle": "带有欧洲新艺术运动（Art Nouveau）韵味的优雅装饰线条与颗粒感水粉厚涂结合：飞蛾宽大翅膀上的绒毛斑纹过渡自然柔和，海浪波纹则大胆转为富有韵律感的平面曲线纹饰；岩石块面用刚硬转折线配合柔和明暗渐变，兼顾插画写意与建筑体块。",
+        "practiceTip": "1. 挑战「90% 冷暗中性色 + 5% 针尖暖光」配色法：先用大面积低饱和灰绿/蓝灰铺满环境，再把最亮最暖的橙黄严格留给全画 1-2 个叙事光点。\n2. 练习用「螺旋楼梯」或「盘旋道路」连接孤岛底部与主角，天然引导观众视线逐层攀升。"
+      }
+    },
+    {
+      "id": "pixiv-153418373",
+      "category": "popularity",
+      "rankInCategory": 1,
+      "scope": "anime",
+      "title": "带（____）和（____）逛街的vlog",
+      "artist": {
+        "name": "CAISENA",
+        "handle": "@15980769886",
+        "profileUrl": "https://www.pixiv.net/users/15611520"
+      },
+      "platform": "Pixiv",
+      "sourceUrl": "https://www.pixiv.net/artworks/153418373",
+      "publishedAt": "2026-12-19",
+      "image": {
+        "localPath": "assets/06_pixiv-153418373.jpg",
+        "width": 3000,
+        "height": 2000,
+        "mimeType": "image/jpeg",
+        "driveFileId": "1UrB-1rOQXQBtKZTApcsbTWxiDr385FMp",
+        "driveUrl": "https://lh3.googleusercontent.com/d/1UrB-1rOQXQBtKZTApcsbTWxiDr385FMp=s0",
+        "driveThumbUrl": "https://lh3.googleusercontent.com/d/1UrB-1rOQXQBtKZTApcsbTWxiDr385FMp=w1200",
+        "driveFallbackUrl": "https://drive.google.com/thumbnail?id=1UrB-1rOQXQBtKZTApcsbTWxiDr385FMp&sz=w2400",
+        "driveViewUrl": "https://drive.google.com/file/d/1UrB-1rOQXQBtKZTApcsbTWxiDr385FMp/view"
+      },
+      "metrics": {
+        "likes": 1906,
+        "bookmarks": 3065,
+        "views": 13329,
+        "comments": 11,
+        "highlightBadge": "Pixiv 周榜 #18 · 3,065 收藏逆光群像"
+      },
+      "tags": [
+        "日常街景逆光",
+        "景深虚化叙事",
+        "高明度柔和色盘",
+        "互动肢体语言"
+      ],
+      "palette": [
+        "#766663",
+        "#A38988",
+        "#CEAFAF",
+        "#E6D2CF",
+        "#FAF3EF"
+      ],
+      "studyNotes": {
+        "whySelected": "《崩坏：星穹铁道》跨角色联动高人气约稿，强势登上 Pixiv 周榜第 18 名并斩获 3,065 收藏、1,906 赞与 11 条评论。画师「CAISENA」用充满呼吸感的午后黄金街景与「知更鸟摸猫 + 卡芙卡挽手 + 远处星头顶购物袋狂笑」的活灵活现三角故事，赋予商业二创满满生活 vlog 电影感。",
+        "composition": "巧妙的「双人主框 + 远景彩蛋纵深」摄影感构图：右侧卡芙卡与居中知更鸟紧靠挽臂、肩头相依，形成亲密松弛的斜向靠拢姿态，前方右下角俯身轻抚的小黑猫则以深色剪影牢牢压住偏浅的画面下缘并补足视觉重心；左侧大片暖金虚化背景中，特地安排顶着购物袋满载而归的星作为第三重笑点远景，让整幅画读起来像真正拍下的逛街瞬间。",
+        "colorAndLight": "令人心情明媚的「奶油暖杏逆光 + 冰蓝/玫红点缀」高明度通透色盘：左上角斜射进来的强烈阳光把橱窗、雨棚边缘和发梢全部染成微过曝的柔和奶油白，画面暗部极少使用死黑，而是用暖灰褐与淡粉紫轻柔承接阴影；知更鸟的清透天蓝长发与卡芙卡的醇厚树莓玫红发色一冷一暖并列，彼此衬托得分外鲜亮。",
+        "brushAndStyle": "精致清透的现代二次元轻厚涂风格：发丝层次以轻盈飘逸的细亮丝勾勒空气透光感，脸部肌肤保留微红腮晕与柔和明暗转折；背景橱窗砖纹与远处人物特意叠加高斯模糊和浮点光斑（Bokeh），与两位主角锐利的睫毛及金饰形成舒适的镜头虚实层次。",
+        "practiceTip": "1. 在双人合照构图里尝试加入「一个虚化的远景路人/好友彩蛋」（如拎满袋子走来的同伴），瞬间把摆拍立绘变成有故事的摄影抓拍。\n2. 练习「逆光高明度肤色」：减少黑线并把发丝外缘涂出微透背景光的浅暖色半透明晕染，画面会立刻显得清爽昂贵。"
+      }
+    },
+    {
+      "id": "pixiv-153628802",
+      "category": "popularity",
+      "rankInCategory": 2,
+      "scope": "anime",
+      "title": "极星未眠",
+      "artist": {
+        "name": "鱼鹅BABA",
+        "handle": "@muziyu",
+        "profileUrl": "https://www.pixiv.net/users/18478848"
+      },
+      "platform": "Pixiv",
+      "sourceUrl": "https://www.pixiv.net/artworks/153628802",
+      "publishedAt": "2026-12-24",
+      "image": {
+        "localPath": "assets/07_pixiv-153628802.jpg",
+        "width": 2323,
+        "height": 1080,
+        "mimeType": "image/jpeg",
+        "driveFileId": "1VPW_fnKONhWdx9EAEdmt8XlMhBOXQ5dZ",
+        "driveUrl": "https://lh3.googleusercontent.com/d/1VPW_fnKONhWdx9EAEdmt8XlMhBOXQ5dZ=s0",
+        "driveThumbUrl": "https://lh3.googleusercontent.com/d/1VPW_fnKONhWdx9EAEdmt8XlMhBOXQ5dZ=w1200",
+        "driveFallbackUrl": "https://drive.google.com/thumbnail?id=1VPW_fnKONhWdx9EAEdmt8XlMhBOXQ5dZ&sz=w2400",
+        "driveViewUrl": "https://drive.google.com/file/d/1VPW_fnKONhWdx9EAEdmt8XlMhBOXQ5dZ/view"
+      },
+      "metrics": {
+        "likes": 814,
+        "bookmarks": 1252,
+        "views": 4732,
+        "comments": 8,
+        "highlightBadge": "Pixiv 日榜 #22 · 三重尺度电影宽银幕"
+      },
+      "tags": [
+        "三重尺度叠影",
+        "棱镜色散光效",
+        "高饱和冰蓝层次",
+        "对称宫殿画框"
+      ],
+      "palette": [
+        "#0F2854",
+        "#6780BB",
+        "#87A0D5",
+        "#A9C0E9",
+        "#D2E2F7"
+      ],
+      "studyNotes": {
+        "whySelected": "以 1,252 收藏、814 赞与 8 条赞美评论冲上 Pixiv 日榜第 22 名！画师「鱼鹅BABA」在超宽电影画幅中为《原神》至冬女皇构建出如史诗电影开场般宏大的冰晶记忆蒙太奇，高饱和深海蓝底上流转的虹彩棱镜光束极具视觉震撼力。",
+        "composition": "极具大师风范的「三重时空叠影蒙太奇」宽幅构成：全画最外缘以两根淡金青纹古典宫柱和底部炸裂的尖锐暗蓝冰棱拼出天然画框；正中轴线矗立着清晰锐利的正面女皇主角，左掌托起闪耀十字冰星锁定最高焦点；左侧叠加巨大半透明侧脸特写与更左侧发着强光的剪影回忆人像，右侧远方则安排手持长枪背影闪耀的全身女王剪影——过去、现在与神格同时铺开在一张 2.15:1 银幕上。",
+        "colorAndLight": "教科书级的「深宝蓝极暗底 + 冰白高光 + 微量虹彩棱镜色散」控制力：背景夜空深压至 #0F2854 深邃海蓝，使中央白蓝礼服、放射星芒和右侧冰光爆发如钻石般璀璨；极其克制地在两侧立柱边缘与飘浮光斑里点入红绿青黄的光学色散（Chromatic Aberration）细条，仿佛冰雪棱镜在极夜里折射出极光碎屑，华丽而不廉价。",
+        "brushAndStyle": "锋利利落的商业平面美宣与厚涂立绘结合：底部前景的深蓝冰晶剪影故意采用硬朗多边形切面压重底盘，中景角色精细描绘出蕾丝披肩、晶花王冠和冷峻眼神，背景飞舞的四角星与放射速度线则以简洁几何剪影营造节奏，疏密松紧张弛有度。",
+        "practiceTip": "1. 做一张「宽幅角色海报蒙太奇」练习：把同一角色的「正面全身主角 + 半透明巨大侧脸 + 远方逆光剪影」按左大右小节奏叠放在深色背景中，体会电影海报叙事感。\n2. 尝试仅在画面边缘 5% 的反光亮边上叠加细微虹彩棱镜条纹，避免全屏滥用色散造成视觉疲劳。"
+      }
+    },
+    {
+      "id": "pixiv-153530245",
+      "category": "popularity",
+      "rankInCategory": 3,
+      "scope": "anime",
+      "title": "拉面",
+      "artist": {
+        "name": "Homutan",
+        "handle": "@user_syjg2733",
+        "profileUrl": "https://www.pixiv.net/users/58914348"
+      },
+      "platform": "Pixiv",
+      "sourceUrl": "https://www.pixiv.net/artworks/153530245",
+      "publishedAt": "2026-12-21",
+      "image": {
+        "localPath": "assets/08_pixiv-153530245.jpg",
+        "width": 1200,
+        "height": 576,
+        "mimeType": "image/jpeg",
+        "driveFileId": "1KoIlVHs8szLyYvgT0JvEiZY2C5z0cIa0",
+        "driveUrl": "https://lh3.googleusercontent.com/d/1KoIlVHs8szLyYvgT0JvEiZY2C5z0cIa0=s0",
+        "driveThumbUrl": "https://lh3.googleusercontent.com/d/1KoIlVHs8szLyYvgT0JvEiZY2C5z0cIa0=w1200",
+        "driveFallbackUrl": "https://drive.google.com/thumbnail?id=1KoIlVHs8szLyYvgT0JvEiZY2C5z0cIa0&sz=w2400",
+        "driveViewUrl": "https://drive.google.com/file/d/1KoIlVHs8szLyYvgT0JvEiZY2C5z0cIa0/view"
+      },
+      "metrics": {
+        "likes": 819,
+        "bookmarks": 1180,
+        "views": 8886,
+        "comments": 8,
+        "highlightBadge": "Pixiv 原创榜 #28 · 1,180 收藏反差神构图"
+      },
+      "tags": [
+        "极端反差叙事",
+        "茶餐厅门框透视",
+        "动静前后分层",
+        "生活细节考据"
+      ],
+      "palette": [
+        "#222222",
+        "#3D3D3C",
+        "#5A5551",
+        "#706B66",
+        "#877F76"
+      ],
+      "studyNotes": {
+        "whySelected": "强势位列 Pixiv 原创榜第 28 名并收获 1,180 收藏与 819 赞！画师「Homutan」堪称「氛围反差喜剧大师」：前景两位冷面美少女淡定端碗吸溜港式茶餐厅热拉面，身后两步之遥却是折叠椅飞舞、锁喉揪鼻、铁棍混战的港片经典大乱斗，一张画直接演完一部周星驰/吴宇森电影！",
+        "composition": "极具电影导演思维的「门框夹框 + 前静后爆」双层纵深调度：左右两侧贴满绿白马赛克瓷砖的门柱连同「嚴禁吸煙」「Minimum charge per person HK」告示牌构成天然监控/偷拍视角画框；前景水平桌面齐齐坐着黑短发水手服少女与蓝长发战术夹克少女，一个垂眸优雅挑面，一个端起大海碗喝汤，纹丝不动稳如泰山；而中景空间则像爆炸舞台般向右后方炸开三组激烈扭打动态——举椅狂挥的花衬衫阿伯、西装锁喉白背心纹身男、提棍冲锋的上班族，动静反差 强烈到让人拍案叫绝。",
+        "colorAndLight": "极其真实的港式日光灯「低饱和青灰绿调 + 暖橘面汤微光」电影色调：整个茶餐厅沉浸在略带陈旧感的荧光灯青灰白光下，地砖反光、绿砖墙壁、褪色挂历「10」与红色「福」字共同营造浓郁怀旧港味；前景两位女孩的深黑与深蓝外套大幅压住亮度，仅在面部、暖黄热汤面条和右后方花衬衫阿伯身上点入暖红橙色，让视觉焦点层次分明丝毫不乱。",
+        "brushAndStyle": "精密写实背景与利落日系角色造型的无缝融合：前景人物保留清脆柔和的发丝光泽、细致指纹与热气袅袅的诱人面条质感，中背景的打斗配角则适度降低线条对比与细节密度、保留极具力量感的人体动态剪影与飞溅碎纸屑，真正做到「抢戏却绝不喧宾夺主」。",
+        "practiceTip": "1. 策划一张「极致反差同框」创作：让前景主角专心做一件极度平静的小事（喝面、看书、系鞋带），而背景正在发生一场极度荒诞的大场面（打架、怪兽、起飞），靠对比制造爆款记忆点。\n2. 练习用「建筑门柱 + 真实感小招牌文字」包夹画面左右两缘，立刻让普通平视画幅拥有偷拍/电影银幕的临场感。"
+      }
+    },
+    {
+      "id": "pixiv-153446411",
+      "category": "popularity",
+      "rankInCategory": 4,
+      "scope": "anime",
+      "title": "イシズマイ鉱石店",
+      "artist": {
+        "name": "SukeP（すけぴー）",
+        "handle": "@sukepmonster",
+        "profileUrl": "https://www.pixiv.net/users/36428089"
+      },
+      "platform": "Pixiv",
+      "sourceUrl": "https://www.pixiv.net/artworks/153446411",
+      "publishedAt": "2026-12-19",
+      "image": {
+        "localPath": "assets/09_pixiv-153446411.jpg",
+        "width": 1200,
+        "height": 928,
+        "mimeType": "image/jpeg",
+        "driveFileId": "1SZ8xmg4Djqjzdo2kSTscEfa6LHeSsy5Y",
+        "driveUrl": "https://lh3.googleusercontent.com/d/1SZ8xmg4Djqjzdo2kSTscEfa6LHeSsy5Y=s0",
+        "driveThumbUrl": "https://lh3.googleusercontent.com/d/1SZ8xmg4Djqjzdo2kSTscEfa6LHeSsy5Y=w1200",
+        "driveFallbackUrl": "https://drive.google.com/thumbnail?id=1SZ8xmg4Djqjzdo2kSTscEfa6LHeSsy5Y&sz=w2400",
+        "driveViewUrl": "https://drive.google.com/file/d/1SZ8xmg4Djqjzdo2kSTscEfa6LHeSsy5Y/view"
+      },
+      "metrics": {
+        "likes": 552,
+        "bookmarks": 772,
+        "views": 13353,
+        "comments": 6,
+        "highlightBadge": "Pixiv 周榜 #13 · 宝可梦世界观道具设计"
+      },
+      "tags": [
+        "奇幻移动载具",
+        "道具图鉴排版",
+        "温暖手绘厚涂",
+        "生态叙事趣味"
+      ],
+      "palette": [
+        "#32261D",
+        "#5F472D",
+        "#8F5F2F",
+        "#AC7F42",
+        "#9C9788"
+      ],
+      "studyNotes": {
+        "whySelected": "登上 Pixiv 周榜第 13 名并获 772 收藏、13,353 浏览的宝可梦同人佳作！画师「SukeP（すけぴー）」把岩居蟹兄弟改造成推着移动木车售卖进化石的旅行宝石小贩，既有皮卡丘、伊布和天然鸟排排逛摊的可爱生态感，右上角还贴心附上游戏风进化石价目表，堪称概念道具设计范本。",
+        "composition": "巧妙的「主体斜置 + 右上UI图鉴放大」双功能版式：主体木质大篷车从左下向右下微微透视展开，硕大的岩壳车顶与蟹钳造型轮毂挡板构成敦实可爱的几何轮廓；车内岩居蟹店长高举发光叶之石作为全图视觉亮心，车前另一只岩居蟹拼命拉着贴满广告单的货物木箱制造行进感；右上角顺势切出一个干净的浅奶油椭圆弹窗，放大展示月亮石、太阳石、暗之石、叶之石与发光蓝瓶水石及其 ₽ 标价，兼顾绘本故事性与设定集观赏性。",
+        "colorAndLight": "温润舒适的「焦糖橡木暖棕 + 灰蓝晴天底」互补色温：车身木材、麻绳、货箱和金黄蟹壳共享温暖舒心的琥珀褐系，让画面宛如午后奇幻集市般亲切；背景有意简略为低饱和冷灰蓝天空与浅灰石板路，从而把车内珠宝箱五彩原石和右上角几枚晶莹剔透、高对比高光切割的进化石衬得格外诱人闪亮。",
+        "brushAndStyle": "极具亲和力的粗细弹性深褐墨线 + 扎实干刷水粉平涂：所有木板纹理、岩壳切面、绑绳与石板接缝均带有轻松自在的手绘颤抖节奏，舍弃了机械直线感；进化石剖面则叠加锐利白高光和透光折射色块，软硬材质对比清晰明快。",
+        "practiceTip": "1. 做一次「奇幻小摊贩载具」设定练习：选定一种小动物或植物特征（如蜗牛壳、松果、蟹钳）改造成屋顶与轮拱，并摆满 5 件带价格的小道具。\n2. 尝试在插画右上角腾出 25% 浅色空间，用放大镜椭圆框单独精绘 3-5 件关键小道具，作品完成度与分享传播度会大幅飙升。"
+      }
+    },
+    {
+      "id": "bsky-vashperadobskyso-3n5izlbwxyc2s",
+      "category": "popularity",
+      "rankInCategory": 5,
+      "scope": "broadening",
+      "title": "Liliana ❄️",
+      "artist": {
+        "name": "vashíto",
+        "handle": "@vashperado.bsky.social",
+        "profileUrl": "https://bsky.app/profile/vashperado.bsky.social"
+      },
+      "platform": "Bluesky",
+      "sourceUrl": "https://bsky.app/profile/vashperado.bsky.social/post/3n5izlbwxyc2s",
+      "publishedAt": "2026-12-25",
+      "image": {
+        "localPath": "assets/10_bsky-vashperadobskyso-3n5izlbwxyc2s.jpg",
+        "width": 1530,
+        "height": 1980,
+        "mimeType": "image/jpeg",
+        "driveFileId": "1qg9HIbSrXi4936PDPyCqLEd5sR0DAjNU",
+        "driveUrl": "https://lh3.googleusercontent.com/d/1qg9HIbSrXi4936PDPyCqLEd5sR0DAjNU=s0",
+        "driveThumbUrl": "https://lh3.googleusercontent.com/d/1qg9HIbSrXi4936PDPyCqLEd5sR0DAjNU=w1200",
+        "driveFallbackUrl": "https://drive.google.com/thumbnail?id=1qg9HIbSrXi4936PDPyCqLEd5sR0DAjNU&sz=w2400",
+        "driveViewUrl": "https://drive.google.com/file/d/1qg9HIbSrXi4936PDPyCqLEd5sR0DAjNU/view"
+      },
+      "metrics": {
+        "likes": 1676,
+        "bookmarks": 287,
+        "views": 0,
+        "comments": 12,
+        "highlightBadge": "Bluesky 1,676 赞 · 287 转发奇幻人设精选"
+      },
+      "tags": [
+        "欧美概念人设",
+        "皮甲绑带结构",
+        "红蓝极地撞色",
+        "利落硬派墨线"
+      ],
+      "palette": [
+        "#302522",
+        "#4C4542",
+        "#69757A",
+        "#86DEFD",
+        "#E1FAFC"
+      ],
+      "studyNotes": {
+        "whySelected": "【拓展视野精选】在 Bluesky 概念与插画热门榜收获 1,676 赞、287 转发与 12 条热情留言的奇幻原创角色插画！画师 vashíto 为圣诞互赠企划创作的雪山女剑士 Liliana，把繁复考究的皮甲绑带、毛皮斗篷与苍劲雪山结合得干净利落，是角色设计与材质分层的绝佳范本。",
+        "composition": "经典的「微仰角 3/4 英雄半身」概念立绘构图：角色略微向右上仰视远方，飞扬的火焰红发向右后方顺风飘散，与斜背在肩后的银白宽刃大剑形成十字对角交叉支撑；双臂自然一上一下微抓毛领与皮带，引导视线顺着胸前雕花束腰一路下滑至腰间大搭扣和斜挎皮囊，层次错落、重心稳健。底部仅用几道苍劲粗黑墨线概括雪脊山坡，立刻拉开苍茫高原景深。",
+        "colorAndLight": "极为抓眼的高辨识度「绯红/暖棕 × 极地冰青蓝」补色对撞：整片背景用纯净通透的天蓝、雪白与冷灰青铺开极寒氛围，使得角色烈焰般的橘红长发、碧绿双眸以及犄角上的幽绿符文微光跃然纸上；服装主体聪明地选用深青绿内衫衔接厚重暖褐雕刻皮甲，既有冬日厚实感，又用冷灰蓝蓬松毛领柔化了头肩硬朗衔接。",
+        "brushAndStyle": "地道欧美漫画/概念设计风格的「锐利变粗黑线 + 简洁赛璐璐块面」组合：外轮廓线果断有力，护腕和束腰上的凯尔特结纹样、五芒星压印与金属搭扣缝线全部一丝不苟地紧贴圆柱曲面透视描绘；雪花飞点用大小不一的硬边纯白圆斑洒落，干脆利落不显甜腻。",
+        "practiceTip": "1. 拆解角色身上的「绑带与材质层级」：临摹 3 条以上互相交叉的皮带，注意皮带绕过手臂与腰封时造成的软硬压痕及搭扣金属投影。\n2. 练习用「冷调蓬松毛领」作为深色盔甲与暖色脸部肌肤之间的视觉缓冲带，瞬间提升奇幻角色的高级耐看度。"
+      }
+    },
+    {
+      "id": "bsky-mrn0093bskysocia-3n5jsf2c23k26",
+      "category": "unique_style",
+      "rankInCategory": 1,
+      "scope": "anime",
+      "title": "THE HANGED MAN",
+      "artist": {
+        "name": "まのでまりな❤️‍🔥合作展12/19~＆初画集重版",
+        "handle": "@mrn0093.bsky.social",
+        "profileUrl": "https://bsky.app/profile/mrn0093.bsky.social"
+      },
+      "platform": "Bluesky",
+      "sourceUrl": "https://bsky.app/profile/mrn0093.bsky.social/post/3n5jsf2c23k26",
+      "publishedAt": "2026-12-25",
+      "image": {
+        "localPath": "assets/11_bsky-mrn0093bskysocia-3n5jsf2c23k26.jpg",
+        "width": 3000,
+        "height": 3000,
+        "mimeType": "image/jpeg",
+        "driveFileId": "10ldKGAAgPZfrVMHXIbkD5ys3MqVhVi0H",
+        "driveUrl": "https://lh3.googleusercontent.com/d/10ldKGAAgPZfrVMHXIbkD5ys3MqVhVi0H=s0",
+        "driveThumbUrl": "https://lh3.googleusercontent.com/d/10ldKGAAgPZfrVMHXIbkD5ys3MqVhVi0H=w1200",
+        "driveFallbackUrl": "https://drive.google.com/thumbnail?id=10ldKGAAgPZfrVMHXIbkD5ys3MqVhVi0H&sz=w2400",
+        "driveViewUrl": "https://drive.google.com/file/d/10ldKGAAgPZfrVMHXIbkD5ys3MqVhVi0H/view"
+      },
+      "metrics": {
+        "likes": 879,
+        "bookmarks": 179,
+        "views": 0,
+        "comments": 4,
+        "highlightBadge": "Bluesky JP 879 赞 · 混合媒介先锋插画"
+      },
+      "tags": [
+        "丙烯厚涂肌理",
+        "混合媒介实验",
+        "塔罗几何破框",
+        "粉青高级撞色"
+      ],
+      "palette": [
+        "#0F94B3",
+        "#6FACB9",
+        "#BA9DAC",
+        "#CDC0C9",
+        "#F3F3F5"
+      ],
+      "studyNotes": {
+        "whySelected": "在 Bluesky 日系插画热榜收获 879 赞与 179 转发的惊艳混合媒介作品！刚办完合作展并迎来首本画集再版的日本画师「まのでまりな」以塔罗大阿卡那「倒吊人（THE HANGED MAN）」为母题，直接将实体丙烯刮刀厚涂笔触与锐利矢量平面少女叠加，视觉辨识度爆表。",
+        "composition": "充满现代设计馆藏感的「三重叠层几何破框」正方形构成：底层铺满大开大合旋转的实体丙烯刮刀色块；中层嵌入一道干净利落的纯白镂空矩形画框，再以一根贯通上下的绝对垂直纯黑中轴铁杆和数道斜切黑条强行撕裂内外边界，右上角呼应以解构感粗墨笔画出的倾斜字体感线条；前景白色短发少女呈倒悬/后仰腾空姿态紧锁在框架底部，双腿曲折高抬，粉白厚底短靴尖锐踹向左上，极富戏剧失重感。",
+        "colorAndLight": "令人眼前一亮的「湖水松石青 × 樱花烟粉 × 淡丁香紫」马卡龙冲击波色盘：底层丙烯厚涂大胆保持清爽明亮的青蓝中央块面，外围包裹柔和粉紫刮痕弧线，巧妙托出白色线稿少女的轻盈飘逸；全画不画写实环境阴影，而是借高浓度纯黑几何杆体和裙身反白留空拉开最强黑白视觉反差，时髦感满分。",
+        "brushAndStyle": "极具实验精神的「物理厚涂笔触 + 数码扁平锐线」跨媒介拼贴：背景每一道刮刀推动丙烯留下的立体起伏脊线与光泽阴影都被高清保留，与前景干脆如刀裁的黑色粗几何线、少女飘逸飞扬的细干墨发梢形成「重厚立体 vs 轻薄平面」的极致感官碰撞。",
+        "practiceTip": "1. 尝试一次「实体肌理拼贴数码线稿」实验：用手机拍摄一张自己刷出的丙烯厚涂/水彩废纸底色（保持中心色块干净），导入绘图软件作为底层，在上面叠加纯白矩形框与简洁赛璐璐角色。\n2. 练习用 1 根绝对笔直的纯黑线条贯穿人物身体，并在交错处做微妙的色块黑白反转，立刻收获先锋潮牌海报感。"
+      }
+    },
+    {
+      "id": "bsky-comatimiyutabsky-3n5k536jywc25",
+      "category": "unique_style",
+      "rankInCategory": 2,
+      "scope": "anime",
+      "title": "もようがえ",
+      "artist": {
+        "name": "こまちみゆた",
+        "handle": "@comatimiyuta.bsky.social",
+        "profileUrl": "https://bsky.app/profile/comatimiyuta.bsky.social"
+      },
+      "platform": "Bluesky",
+      "sourceUrl": "https://bsky.app/profile/comatimiyuta.bsky.social/post/3n5k536jywc25",
+      "publishedAt": "2026-12-26",
+      "image": {
+        "localPath": "assets/12_bsky-comatimiyutabsky-3n5k536jywc25.jpg",
+        "width": 1000,
+        "height": 1000,
+        "mimeType": "image/jpeg",
+        "driveFileId": "16qZ222xuf8U7sc_hNzjgAMt8_X5AKAXG",
+        "driveUrl": "https://lh3.googleusercontent.com/d/16qZ222xuf8U7sc_hNzjgAMt8_X5AKAXG=s0",
+        "driveThumbUrl": "https://lh3.googleusercontent.com/d/16qZ222xuf8U7sc_hNzjgAMt8_X5AKAXG=w1200",
+        "driveFallbackUrl": "https://drive.google.com/thumbnail?id=16qZ222xuf8U7sc_hNzjgAMt8_X5AKAXG&sz=w2400",
+        "driveViewUrl": "https://drive.google.com/file/d/16qZ222xuf8U7sc_hNzjgAMt8_X5AKAXG/view"
+      },
+      "metrics": {
+        "likes": 456,
+        "bookmarks": 131,
+        "views": 0,
+        "comments": 2,
+        "highlightBadge": "Bluesky JP 456 赞 · 131 转发治愈水彩"
+      },
+      "tags": [
+        "透明水彩花环",
+        "细腻干笔点羽",
+        "对称平衡环构图",
+        "纸白呼吸留白"
+      ],
+      "palette": [
+        "#907B3E",
+        "#898783",
+        "#BFA579",
+        "#D6CDBF",
+        "#FCFBF9"
+      ],
+      "studyNotes": {
+        "whySelected": "在 Bluesky 日系插画热榜收获 456 赞与 131 转发（转赞比近 1:3.5）的精致传统透明水彩小品！画师「こまちみゆた」以饱满圆润的猫头鹰为主角，用一品红、蜜柑橘、菊花、松果、铜铃与两只雪白小老鼠编织出充满日式年节温度的冬日花环。",
+        "composition": "端庄典雅的「圆环花圈 + 中心凝视」正方形徽章式构图：正中蓬松的小猫头鹰微微歪头直视观众，两只硕大的浅柠黄圆瞳牢牢锁定全画重心；外围植物刻意避免死板机械对称，巧妙安排重量配平——右上鲜橙橘子与红果呼应左下松果与冬青果簇，左上柔粉重瓣菊花平衡右下热烈大红一品红，两侧各伏着一只呆萌白小鼠一静一动探出头，正下方稳稳挂着一枚柔和复古金铃收束全环。",
+        "colorAndLight": "柔和温润的「复古植物标本水彩」低饱和色盘：没有刺眼纯白以外的荧光亮色，一品红的暗绯、蜜柑的暖橙、菊花的淡藕紫、松果的焦茶以及墨绿/灰蓝叶片全都在棉浆水彩纸底色上保持清澈透明度；仅靠层层叠染的深浅浓度变化表现球体转折——例如蜜柑表面点洒细微深橘凹点、猫头鹰胸腹柔和留出纸白高光，精致耐看。",
+        "brushAndStyle": "地道的手工「细铅笔淡线 + 干湿交替透明水彩」技艺：小猫头鹰羽冠与脸颊边缘采用极细毛绒干笔一丝丝勾点出软蓬蓬的触感；叶片脉络用留白或略深一阶的同色系细线带过，浆果与黄铜铃铛则刻意点留出清晰尖锐的纸白高光斑，处处透着匠心手作温度。",
+        "practiceTip": "1. 练一张「正方形季节植物花环」水彩/模拟水彩卡片：先用淡圆规线定出中心圆与外环，把体积最大的主色花卉/果实错开对称摆放在四个对角位置。\n2. 描绘毛绒动物时试着减少硬黑外框，改为沿着轮廓边缘点出密集细碎的放射短毛线，软萌真实感立现。"
+      }
+    },
+    {
+      "id": "bsky-conegbskysocial-3n5jmwqv3fcrp",
+      "category": "unique_style",
+      "rankInCategory": 3,
+      "scope": "anime",
+      "title": "maomao in hu tao’s outfit",
+      "artist": {
+        "name": "conor",
+        "handle": "@coneg.bsky.social",
+        "profileUrl": "https://bsky.app/profile/coneg.bsky.social"
+      },
+      "platform": "Bluesky",
+      "sourceUrl": "https://bsky.app/profile/coneg.bsky.social/post/3n5jmwqv3fcrp",
+      "publishedAt": "2026-12-25",
+      "image": {
+        "localPath": "assets/13_bsky-conegbskysocial-3n5jmwqv3fcrp.jpg",
+        "width": 1984,
+        "height": 2336,
+        "mimeType": "image/jpeg",
+        "driveFileId": "1roEE7StW27V2tBKbWRoVMXCf-h6uVHSz",
+        "driveUrl": "https://lh3.googleusercontent.com/d/1roEE7StW27V2tBKbWRoVMXCf-h6uVHSz=s0",
+        "driveThumbUrl": "https://lh3.googleusercontent.com/d/1roEE7StW27V2tBKbWRoVMXCf-h6uVHSz=w1200",
+        "driveFallbackUrl": "https://drive.google.com/thumbnail?id=1roEE7StW27V2tBKbWRoVMXCf-h6uVHSz&sz=w2400",
+        "driveViewUrl": "https://drive.google.com/file/d/1roEE7StW27V2tBKbWRoVMXCf-h6uVHSz/view"
+      },
+      "metrics": {
+        "likes": 218,
+        "bookmarks": 46,
+        "views": 0,
+        "comments": 6,
+        "highlightBadge": "Bluesky 218 赞 · 46 转发跨作混搭佳作"
+      },
+      "tags": [
+        "跨IP换装创意",
+        "厚刷笔触天空",
+        "青绿红金配色",
+        "粗细节奏墨线"
+      ],
+      "palette": [
+        "#30262F",
+        "#64494D",
+        "#32575E",
+        "#59AFBF",
+        "#87C3C9"
+      ],
+      "studyNotes": {
+        "whySelected": "在 Bluesky 绘画热榜收获 218 赞、46 转发与 6 条热烈回复的跨作品 Secret Santa 换装企划佳作！画师 conor 让《药屋少女的呢喃》的猫猫穿上《原神》胡桃的复古褐红长褂与梅花官帽，性格与服装气质竟然浑然天成，清新厚刷笔触同样十分耐看。",
+        "composition": "简洁松弛的「坐姿三角 + 宽阔呼吸天空」竖幅构图：猫猫曲膝抱腿坐在底缘草地上，双臂后撑与翘起的帽翅构成稳固优雅的三角形轮廓；帽子向右上斜插的梅花枝恰到好处打破顶部水平线并引向广阔空旷的背景；下方白袜红结斜向收束至左下角，使整个人物坐姿既稳妥又充满灵动好奇的斜视神态。",
+        "colorAndLight": "清爽协调的「松石青蓝大面积背景 × 低饱和绛褐服装 × 朱红梅花」三元色盘：天空采用柔和变化的松石青与薄荷绿大笔触平涂，巧妙衬托猫猫一头墨绿短发与宝石蓝瞳孔；服饰主色调控制为耐看的灰调绛紫褐，将全画最鲜艳的朱砂红与金黄仅点缀于领口盘扣、帽上梅花及袜带蝴蝶结上，主次清晰、复古洋气。",
+        "brushAndStyle": "充满欧美独立动画美感的「弹性手绘粗黑线 + 软边厚涂刷面」风格：人物外轮廓线条大胆带有自然粗细顿挫与手绘节奏，小腿膝盖处还运用了干净利落的平行斜排线过渡阴影；背景云雾与草丛则放弃硬线，全凭带轻微毛边的不透明大刷子横向抹开，质感生动明快。",
+        "practiceTip": "1. 做一次「跨IP角色换装」创意练习：挑出两个气质相近但画风迥异的角色互换服饰，重点观察如何把原角色标志性的发色、雀斑或神态自然融入新衣服的配色中。\n2. 尝试给简单的青蓝晴天背景加上「手绘宽平刷涂抹云层」肌理，告别枯燥的数码渐变工具。"
+      }
+    },
+    {
+      "id": "pixiv-153607795",
+      "category": "unique_style",
+      "rankInCategory": 4,
+      "scope": "anime",
+      "title": "メリークリスマス！",
+      "artist": {
+        "name": "碧風羽",
+        "handle": "@foomidori",
+        "profileUrl": "https://www.pixiv.net/users/635526"
+      },
+      "platform": "Pixiv",
+      "sourceUrl": "https://www.pixiv.net/artworks/153607795",
+      "publishedAt": "2026-12-23",
+      "image": {
+        "localPath": "assets/14_pixiv-153607795.jpg",
+        "width": 1200,
+        "height": 1523,
+        "mimeType": "image/jpeg",
+        "driveFileId": "1u_cQKwtDbTHundOAkKZ_3WR3uMX-CKRl",
+        "driveUrl": "https://lh3.googleusercontent.com/d/1u_cQKwtDbTHundOAkKZ_3WR3uMX-CKRl=s0",
+        "driveThumbUrl": "https://lh3.googleusercontent.com/d/1u_cQKwtDbTHundOAkKZ_3WR3uMX-CKRl=w1200",
+        "driveFallbackUrl": "https://drive.google.com/thumbnail?id=1u_cQKwtDbTHundOAkKZ_3WR3uMX-CKRl&sz=w2400",
+        "driveViewUrl": "https://drive.google.com/file/d/1u_cQKwtDbTHundOAkKZ_3WR3uMX-CKRl/view"
+      },
+      "metrics": {
+        "likes": 641,
+        "bookmarks": 825,
+        "views": 5802,
+        "comments": 9,
+        "highlightBadge": "Pixiv 日榜 #9 · 825 收藏新艺术缎带海报"
+      },
+      "tags": [
+        "新艺术椭圆框",
+        "紫金对称排版",
+        "复古华丽配色",
+        "Q版吉祥物点缀"
+      ],
+      "palette": [
+        "#7E7B84",
+        "#9E9A9A",
+        "#C4C0AF",
+        "#E0DECF",
+        "#F5F5F2"
+      ],
+      "studyNotes": {
+        "whySelected": "强势冲上 Pixiv 日榜第 9 名、收获 825 收藏与 9 条好评的知名画师「碧風羽」圣诞新作！以极具高级珠宝礼盒气质的「皇家紫蓝 × 香槟淡金」新艺术运动（Art Nouveau）椭圆徽章框，打造出宛如圣诞限定邮票/收藏挂画般的精致构图。",
+        "composition": "极富设计感的「椭圆金属花框 + S型缎带破框」杂志封面构图：淡灰纯底正中嵌起一道纤细雅致的复古香槟金椭圆栏框，内部满铺放射状金色细射线聚光；上方一对巨大对称的紫金条纹缎带蝴蝶结稳稳加冕，两条宽阔飘带顺着椭圆左右两侧蛇形绕下并在底部破框舒展，把抱膝悬空的银发少女紧紧托举在中心焦点；三颗闪烁的巨型圣诞圆球和三只呆萌穿羊羔兜帽的小偶人错落点缀四角，动静平衡完美。",
+        "colorAndLight": "优雅克制且极富节日仪式感的「皇家深紫靛 × 香槟浅金 × 象牙白」三色限定法则：完全跳出传统的圣诞大红大绿套路，用冷艳沉稳的靛紫色系承接条纹缎带、斗篷与紧身裤，靠高亮香槟淡金负责条纹、滚边、放射光芒与金属球面反射，再由雪白毛绒镶边和白靴子提亮肤色层次，贵气而不张扬。",
+        "brushAndStyle": "精致通透的商业出版级线稿与干净利落的赛璐璐叠光：发丝纤细丝滑并透出微妙的淡柠檬黄挑染内发，球形挂饰上点缀着锋利的十字星闪高光与清晰弧形倒影，整体排线一丝不苟，是平面设计与二次元角色插画高度融合的绝佳范例。",
+        "practiceTip": "1. 挑战「去红绿圣诞/节日配色」：改用「深紫靛 + 香槟淡金 + 象牙白」三色限定组合画一张贺卡或立绘，体会高级限色带来的礼盒质感。\n2. 练习用两条「宽阔飘带」环绕人物做 S 型穿插排版，并让缎带末梢轻微破出背景几何边框，瞬间提升海报设计完成度。"
+      }
+    },
+    {
+      "id": "bsky-vanessagillingsb-3n5j7x6cu222f",
+      "category": "unique_style",
+      "rankInCategory": 5,
+      "scope": "broadening",
+      "title": "Merry Christmas! 🎄",
+      "artist": {
+        "name": "Vanessa Gillings",
+        "handle": "@vanessagillings.bsky.social",
+        "profileUrl": "https://bsky.app/profile/vanessagillings.bsky.social"
+      },
+      "platform": "Bluesky",
+      "sourceUrl": "https://bsky.app/profile/vanessagillings.bsky.social/post/3n5j7x6cu222f",
+      "publishedAt": "2026-12-25",
+      "image": {
+        "localPath": "assets/15_bsky-vanessagillingsb-3n5j7x6cu222f.jpg",
+        "width": 1600,
+        "height": 2018,
+        "mimeType": "image/jpeg",
+        "driveFileId": "17WXb456ObAD05m2A2_CUf4KNHfFDQFdj",
+        "driveUrl": "https://lh3.googleusercontent.com/d/17WXb456ObAD05m2A2_CUf4KNHfFDQFdj=s0",
+        "driveThumbUrl": "https://lh3.googleusercontent.com/d/17WXb456ObAD05m2A2_CUf4KNHfFDQFdj=w1200",
+        "driveFallbackUrl": "https://drive.google.com/thumbnail?id=17WXb456ObAD05m2A2_CUf4KNHfFDQFdj&sz=w2400",
+        "driveViewUrl": "https://drive.google.com/file/d/17WXb456ObAD05m2A2_CUf4KNHfFDQFdj/view"
+      },
+      "metrics": {
+        "likes": 1819,
+        "bookmarks": 555,
+        "views": 0,
+        "comments": 7,
+        "highlightBadge": "Bluesky 1,819 赞 · 555 转发传统水粉绘本"
+      },
+      "tags": [
+        "极端纯黑负空间",
+        "水彩水粉纸本",
+        "松枝雪堆肌理",
+        "双层温情叙事"
+      ],
+      "palette": [
+        "#040404",
+        "#22241E",
+        "#424135",
+        "#5C5C4C",
+        "#F8F8F7"
+      ],
+      "studyNotes": {
+        "whySelected": "【拓展视野精选】以 1,819 赞、555 转发（超高转赞比近 1:3.3）和 7 条赞誉评论登上 Bluesky 绘本概念榜的纯手绘纸本佳作！插画师 Vanessa Gillings 用水彩与水粉在粗糙冷压纸上绘就两只小鼠在雪松枝间互赠礼物的静谧夜话，温柔到让人瞬间屏息。",
+        "composition": "极具大师设计智慧的「纯黑负空间 + Z字形斜枝分层」竖幅构图：整幅画大胆留出近半面积的丝绒纯黑冬夜背景，粗犷带弧度的松枝自上而下斜穿切割画面，天然划分出上下两个静谧剧场——上方横枝坐着低头微笑、身旁摆着热茶与红绳礼盒的灰外套小鼠，下方平行枝头则坐着裹着珊瑚红手绘花纹围巾、双手捧盒抬头仰望伙伴的黑外套小鼠，一低一仰的眼神连线与各自升起的灰色热气团温柔呼应，画面如无声童话诗般动人。",
+        "colorAndLight": "极致简约的「黑夜 × 纸白积雪 × 苔绿松针 × 针尖珊瑚红」高对比绘本限色：不依赖任何复杂光影特效，仅凭厚涂水粉积雪饱满的纯白、松针沉稳的灰青绿与棕色松果的朴实纹理铺陈冷冬底调；点缀于小围巾、礼盒丝带与小鼠耳颊的微弱珊瑚暖红立刻成为全画最暖心的情绪火花。",
+        "brushAndStyle": "充满触觉魅力的传统「不透明水粉平涂 + 干涩冷压纸纹肌理」：完全摒弃黑色描边勾线，所有松针、积雪帽、松果鳞片和小鼠绒毛都依靠色块边缘的细微重叠与水粉颜料干透后呈现的天然棉纸凹凸颗粒完成造型，朴拙真诚、历久弥新。",
+        "practiceTip": "1. 做一次「纯黑背景留白」绘本小练习：涂满纯黑/极深蓝夜空，只用两条穿插的树枝托住两个小角色和两杯冒热气的茶，体会极简负空间带来的高级静谧感。\n2. 试着把角色间的互动仅靠「一低头一抬头 + 两个相对摆放的小礼物」表达出来，学会用克制的姿态讲动人的故事。"
+      }
+    }
+  ],
+  "shareLinks": {
+    "webBaseUrl": "https://rolotopkang.github.io/wei-art-library",
+    "issueWebUrl": "https://rolotopkang.github.io/wei-art-library/issues/2026-12-26/",
+    "driveFolderUrl": "https://drive.google.com/drive/folders/1gxgQewYMcXbHgW3L7vS53-BvBxxXaDBi",
+    "singleFileDriveId": "110P1Mw7nsbpSwgGthvcPjQRSXZjfqR32",
+    "singleFileDriveUrl": "https://drive.google.com/uc?export=download&id=110P1Mw7nsbpSwgGthvcPjQRSXZjfqR32",
+    "singleFileDriveViewUrl": "https://drive.google.com/file/d/110P1Mw7nsbpSwgGthvcPjQRSXZjfqR32/view",
+    "zipDriveId": "1zYbTygTynmyRMc8uHjAAya8nLwdOgbhf",
+    "zipDriveUrl": "https://drive.google.com/uc?export=download&id=1zYbTygTynmyRMc8uHjAAya8nLwdOgbhf",
+    "zipDriveViewUrl": "https://drive.google.com/file/d/1zYbTygTynmyRMc8uHjAAya8nLwdOgbhf/view",
+    "issueDriveFolderUrl": "https://drive.google.com/drive/folders/1hLL1PeisY6Ohp-w_EZX6rlwMOqxwql2-"
+  }
+}
