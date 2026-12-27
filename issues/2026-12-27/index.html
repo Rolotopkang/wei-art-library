@@ -1,0 +1,3453 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23D96B43%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2245%22%20text-anchor%3D%22middle%22%20font-size%3D%2236%22%20font-weight%3D%22700%22%20font-family%3D%22serif%22%20fill%3D%22%23F6F3EC%22%3E%E5%94%AF%3C%2Ftext%3E%3C%2Fsvg%3E">
+<title>唯的美术灵感日报 · Vol.05 · 2026-12-27</title>
+<style>
+/* ==========================================================================
+   Atelier Editorial Design System — Dual Theme (Dark Gallery / Warm Paper)
+   ========================================================================== */
+:root,
+html[data-theme="dark"] {
+  --bg-canvas: #141416;
+  --bg-surface: #1B1B1F;
+  --bg-elevated: #242429;
+  --bg-inset: #101012;
+  --bg-glass: rgba(20, 20, 22, 0.88);
+  --bg-scrim: rgba(10, 10, 12, 0.86);
+  --border-subtle: rgba(245, 240, 232, 0.08);
+  --border-strong: rgba(245, 240, 232, 0.17);
+  --text-primary: #F3EFE8;
+  --text-secondary: #BDB6AA;
+  --text-muted: #938C80;
+  --accent: #D96B43;
+  --accent-hover: #E77E58;
+  --accent-fg: #141210;
+  --accent-soft: rgba(217, 107, 67, 0.15);
+  --gold: #C89B54;
+  --gold-soft: rgba(200, 155, 84, 0.16);
+  --sage: #6FA88B;
+  --sage-soft: rgba(111, 168, 139, 0.16);
+  --sky: #7BA2C2;
+  --sky-soft: rgba(123, 162, 194, 0.15);
+  --focus-ring: #E8926F;
+  --shadow-card: 0 8px 28px rgba(0, 0, 0, 0.34);
+  --shadow-modal: 0 24px 64px rgba(0, 0, 0, 0.65);
+  --badge-dark-bg: rgba(18, 18, 21, 0.78);
+  --badge-dark-fg: #F5F1EA;
+  --badge-dark-border: rgba(255, 250, 242, 0.16);
+}
+
+html[data-theme="light"] {
+  --bg-canvas: #F6F3EC;
+  --bg-surface: #FDFBF7;
+  --bg-elevated: #EFEAE0;
+  --bg-inset: #EAE4D8;
+  --bg-glass: rgba(246, 243, 236, 0.90);
+  --bg-scrim: rgba(24, 21, 17, 0.72);
+  --border-subtle: rgba(34, 29, 22, 0.10);
+  --border-strong: rgba(34, 29, 22, 0.22);
+  --text-primary: #1D1B18;
+  --text-secondary: #524B42;
+  --text-muted: #6C6459;
+  --accent: #B84C28;
+  --accent-hover: #9B3C1D;
+  --accent-fg: #FDFBF7;
+  --accent-soft: rgba(184, 76, 40, 0.11);
+  --gold: #8F6526;
+  --gold-soft: rgba(143, 101, 38, 0.12);
+  --sage: #2D6E4F;
+  --sage-soft: rgba(45, 110, 79, 0.11);
+  --sky: #335F82;
+  --sky-soft: rgba(51, 95, 130, 0.11);
+  --focus-ring: #B84C28;
+  --shadow-card: 0 6px 24px rgba(34, 29, 22, 0.08);
+  --shadow-modal: 0 24px 64px rgba(20, 17, 13, 0.30);
+  --badge-dark-bg: rgba(24, 22, 19, 0.78);
+  --badge-dark-fg: #FAF7F2;
+  --badge-dark-border: rgba(255, 250, 242, 0.18);
+}
+
+:root {
+  --font-editorial: "Songti SC", "Source Han Serif CN", "Noto Serif SC", "STSong", "SimSun", Georgia, serif;
+  --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+  --font-mono: "Cascadia Mono", "JetBrains Mono", "SFMono-Regular", Consolas, ui-monospace, monospace;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 140ms;
+  --dur-mid: 220ms;
+  --max-width: 1440px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  transition: background-color var(--dur-mid) var(--ease-out), color var(--dur-mid) var(--ease-out);
+}
+
+body.modal-open {
+  overflow: hidden;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+button, input, textarea, select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+a {
+  color: inherit;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 1200;
+  padding: 10px 16px;
+  background: var(--accent);
+  color: var(--accent-fg);
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+}
+.skip-link:focus {
+  top: 12px;
+}
+
+/* ==========================================================================
+   Sticky Top Bar
+   ========================================================================== */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg-glass);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.topbar-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 12px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.topbar-row-primary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand-cluster {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.hub-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  min-height: 36px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: border-color var(--dur-fast) ease, color var(--dur-fast) ease, background-color var(--dur-fast) ease;
+}
+.hub-back-link:hover {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+  background: var(--bg-elevated);
+}
+
+.bundle-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--gold);
+  background: var(--gold-soft);
+  color: var(--gold);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.masthead-compact {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.masthead-compact-title {
+  font-family: var(--font-editorial);
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--text-primary);
+}
+
+.masthead-compact-meta {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-width: 220px;
+  flex: 1 1 220px;
+  max-width: 300px;
+}
+
+.search-box svg {
+  position: absolute;
+  left: 11px;
+  width: 15px;
+  height: 15px;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.search-input {
+  width: 100%;
+  min-height: 36px;
+  padding: 6px 32px 6px 34px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: 0.84rem;
+  transition: border-color var(--dur-fast) ease, background-color var(--dur-fast) ease;
+}
+.search-input::placeholder {
+  color: var(--text-muted);
+}
+.search-input:focus {
+  border-color: var(--accent);
+  background: var(--bg-elevated);
+  outline: none;
+}
+
+.search-clear {
+  position: absolute;
+  right: 6px;
+  width: 26px;
+  height: 26px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text-muted);
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+.search-clear.visible {
+  display: inline-flex;
+}
+.search-clear:hover {
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 13px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: 0.84rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background-color var(--dur-fast) ease, border-color var(--dur-fast) ease, color var(--dur-fast) ease, transform var(--dur-fast) ease;
+}
+.btn:hover {
+  background: var(--bg-elevated);
+  border-color: var(--border-strong);
+}
+.btn:active {
+  transform: scale(0.98);
+}
+.btn svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
+.btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-fg);
+  font-weight: 600;
+}
+.btn-primary:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+  color: var(--accent-fg);
+}
+
+.btn-icon {
+  padding: 0;
+  width: 36px;
+  height: 36px;
+}
+
+/* Filter Bar Row */
+.topbar-row-filters {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.tab-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.filter-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 34px;
+  padding: 0 13px;
+  border-radius: var(--radius-pill);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.84rem;
+  font-weight: 500;
+  transition: background-color var(--dur-fast) ease, color var(--dur-fast) ease, border-color var(--dur-fast) ease;
+}
+.filter-tab:hover {
+  background: var(--bg-surface);
+  color: var(--text-primary);
+}
+.filter-tab[aria-selected="true"] {
+  background: var(--text-primary);
+  color: var(--bg-canvas);
+  font-weight: 600;
+}
+.filter-tab .tab-count {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  opacity: 0.78;
+  font-variant-numeric: tabular-nums;
+}
+
+.filter-controls-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.toggle-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 0 11px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  font-weight: 500;
+  transition: all var(--dur-fast) ease;
+}
+.toggle-pill:hover {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+.toggle-pill[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+.toggle-pill.gold[aria-pressed="true"] {
+  border-color: var(--gold);
+  background: var(--gold-soft);
+  color: var(--gold);
+}
+.toggle-pill svg {
+  width: 14px;
+  height: 14px;
+}
+
+.view-switcher {
+  display: inline-flex;
+  padding: 2px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+}
+.view-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 28px;
+  padding: 0 10px;
+  border: none;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  font-weight: 500;
+  transition: background-color var(--dur-fast) ease, color var(--dur-fast) ease;
+}
+.view-btn svg {
+  width: 13px;
+  height: 13px;
+}
+.view-btn[aria-pressed="true"] {
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Editorial Issue Masthead Hero
+   ========================================================================== */
+.main-shell {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 32px 24px 72px;
+}
+
+.issue-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(280px, 1fr);
+  gap: 28px;
+  padding: 0 0 28px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid var(--border-subtle);
+  align-items: end;
+}
+
+.issue-kicker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+.issue-kicker-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.issue-title {
+  margin: 0 0 10px;
+  font-family: var(--font-editorial);
+  font-size: clamp(1.9rem, 3.2vw, 2.75rem);
+  line-height: 1.2;
+  letter-spacing: 0.03em;
+  font-weight: 700;
+  text-wrap: balance;
+}
+
+.issue-subtitle {
+  margin: 0;
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  max-width: 62ch;
+}
+
+.curator-note-box {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+}
+
+.curator-note-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.curator-note-text {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+.status-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 24px;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  flex-wrap: wrap;
+}
+
+.active-filter-chips {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.active-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 500;
+  border: 1px solid transparent;
+}
+.active-chip button {
+  border: none;
+  background: transparent;
+  color: inherit;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* ==========================================================================
+   Gallery Chapters & Uncropped Balanced Masonry
+   ========================================================================== */
+.gallery-chapters {
+  display: flex;
+  flex-direction: column;
+  gap: 52px;
+}
+
+.chapter-block {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.chapter-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border-subtle);
+  flex-wrap: wrap;
+}
+
+.chapter-title-wrap {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.chapter-index {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--accent);
+  letter-spacing: 0.1em;
+}
+
+.chapter-name {
+  margin: 0;
+  font-family: var(--font-editorial);
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.chapter-en {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.chapter-desc {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  max-width: 56ch;
+}
+
+.masonry-grid {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+}
+
+.masonry-column {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* ==========================================================================
+   Artwork Plate Card (100% Uncropped Aspect-Ratio Preservation)
+   ========================================================================== */
+.art-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  transition: transform var(--dur-mid) var(--ease-out), border-color var(--dur-fast) ease, box-shadow var(--dur-mid) var(--ease-out);
+  cursor: pointer;
+}
+.art-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-strong);
+}
+
+.art-frame {
+  position: relative;
+  width: 100%;
+  background: var(--bg-inset);
+  overflow: hidden;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.art-frame img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 420ms var(--ease-out);
+}
+.art-card:hover .art-frame img {
+  transform: scale(1.018);
+}
+
+.art-overlay-top {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.rank-stamp {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border-radius: var(--radius-pill);
+  background: var(--badge-dark-bg);
+  color: var(--badge-dark-fg);
+  border: 1px solid var(--badge-dark-border);
+  backdrop-filter: blur(8px);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.card-fav-btn {
+  pointer-events: auto;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--badge-dark-border);
+  background: var(--badge-dark-bg);
+  color: var(--badge-dark-fg);
+  backdrop-filter: blur(8px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform var(--dur-fast) ease, background-color var(--dur-fast) ease, color var(--dur-fast) ease;
+}
+.card-fav-btn:hover {
+  transform: scale(1.08);
+}
+.card-fav-btn[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #FFFFFF;
+}
+.card-fav-btn svg {
+  width: 16px;
+  height: 16px;
+}
+
+.art-study-cue {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  padding: 5px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--badge-dark-bg);
+  color: var(--badge-dark-fg);
+  border: 1px solid var(--badge-dark-border);
+  backdrop-filter: blur(8px);
+  font-size: 0.72rem;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity var(--dur-fast) ease, transform var(--dur-fast) ease;
+  pointer-events: none;
+}
+.art-study-cue svg {
+  width: 13px;
+  height: 13px;
+}
+.art-card:hover .art-study-cue,
+.art-card:focus-within .art-study-cue {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.art-body {
+  padding: 14px 16px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.art-meta-badges {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.45;
+  white-space: nowrap;
+}
+
+.pill-cat {
+  background: var(--bg-elevated);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-subtle);
+}
+.pill-anime {
+  background: var(--sky-soft);
+  color: var(--sky);
+}
+.pill-broadening {
+  background: var(--gold-soft);
+  color: var(--gold);
+  border: 1px solid rgba(200, 155, 84, 0.30);
+}
+.pill-platform {
+  background: transparent;
+  color: var(--text-muted);
+  border: 1px solid var(--border-subtle);
+  font-family: var(--font-mono);
+  font-weight: 500;
+}
+.pill-note-dot {
+  margin-left: auto;
+  background: var(--sage-soft);
+  color: var(--sage);
+}
+
+.art-title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--text-primary);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.art-artist-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
+
+.art-artist-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 500;
+}
+
+.art-metric-chip {
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.palette-strip {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 4px;
+  padding-top: 2px;
+}
+
+.palette-cell {
+  height: 12px;
+  border: 1px solid rgba(128, 128, 128, 0.22);
+  border-radius: 3px;
+  padding: 0;
+  transition: transform var(--dur-fast) ease;
+}
+.palette-cell:hover {
+  transform: scaleY(1.35);
+}
+
+.art-tags {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.art-tag {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  background: var(--bg-elevated);
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.art-snippet {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 72px 24px;
+  background: var(--bg-surface);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-lg);
+}
+.empty-state h3 {
+  margin: 0 0 8px;
+  font-family: var(--font-editorial);
+  font-size: 1.25rem;
+}
+.empty-state p {
+  margin: 0 0 18px;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+/* ==========================================================================
+   Study Lightbox (Split-Pane Art-Student Lab)
+   ========================================================================== */
+.lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  background: var(--bg-scrim);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  display: none;
+  align-items: stretch;
+  justify-content: center;
+  padding: 16px;
+}
+.lightbox-backdrop.open {
+  display: flex;
+}
+
+.lightbox-shell {
+  width: 100%;
+  max-width: 1520px;
+  height: calc(100dvh - 32px);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-modal);
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(350px, 460px);
+  overflow: hidden;
+}
+
+/* Left Canvas Stage */
+.lb-canvas-pane {
+  display: flex;
+  flex-direction: column;
+  background: #0F0F11;
+  color: #F3EFE8;
+  min-width: 0;
+  min-height: 0;
+  position: relative;
+}
+
+.lb-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 14px;
+  background: rgba(20, 20, 23, 0.94);
+  border-bottom: 1px solid rgba(255, 250, 242, 0.10);
+  flex-wrap: wrap;
+  z-index: 5;
+}
+
+.lb-tool-group {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.lb-tool-divider {
+  width: 1px;
+  height: 20px;
+  background: rgba(255, 250, 242, 0.14);
+  margin: 0 4px;
+}
+
+.lb-tool-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 32px;
+  padding: 0 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(255, 250, 242, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  color: #DDD7CD;
+  font-size: 0.78rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background-color var(--dur-fast) ease, border-color var(--dur-fast) ease, color var(--dur-fast) ease;
+}
+.lb-tool-btn:hover {
+  background: rgba(255, 255, 255, 0.11);
+  color: #FFFFFF;
+}
+.lb-tool-btn[aria-pressed="true"],
+.lb-tool-btn.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #141210;
+  font-weight: 600;
+}
+.lb-tool-btn svg {
+  width: 14px;
+  height: 14px;
+}
+
+.lb-zoom-readout {
+  min-width: 52px;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.lb-grid-segmented {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(255, 250, 242, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+}
+.lb-grid-seg-btn {
+  min-height: 28px;
+  padding: 0 8px;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: #C7C1B7;
+  font-size: 0.74rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background-color var(--dur-fast) ease, color var(--dur-fast) ease;
+}
+.lb-grid-seg-btn:hover {
+  background: rgba(255, 255, 255, 0.09);
+  color: #FFFFFF;
+}
+.lb-grid-seg-btn[aria-pressed="true"] {
+  background: var(--accent);
+  color: #141210;
+  font-weight: 600;
+}
+
+.lb-stage {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  cursor: grab;
+  background-image:
+    radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+.lb-stage.dragging {
+  cursor: grabbing;
+}
+
+.lb-transform-layer {
+  transform-origin: center center;
+  will-change: transform;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.lb-artwork-wrap {
+  position: relative;
+  display: inline-block;
+  line-height: 0;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+  transition: filter var(--dur-fast) ease, opacity 180ms ease;
+}
+
+.lb-artwork-wrap.loading {
+  opacity: 0.45;
+}
+
+.lb-loading-pill {
+  position: absolute;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 7;
+  display: none;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: var(--radius-pill);
+  background: rgba(16, 16, 19, 0.88);
+  border: 1px solid rgba(255, 250, 242, 0.20);
+  color: #F3EFE8;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  backdrop-filter: blur(8px);
+  pointer-events: none;
+}
+.lb-loading-pill.visible {
+  display: inline-flex;
+}
+.lb-spinner {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 250, 242, 0.25);
+  border-top-color: var(--accent);
+  animation: lbSpin 750ms linear infinite;
+}
+@keyframes lbSpin {
+  to { transform: rotate(360deg); }
+}
+
+.pill-res {
+  background: var(--sage-soft);
+  color: var(--sage);
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  border: 1px solid transparent;
+}
+.pill-res-fast {
+  background: var(--bg-elevated);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-subtle);
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+button.pill-res,
+button.pill-res-fast {
+  cursor: pointer;
+  transition: border-color var(--dur-fast) ease, color var(--dur-fast) ease, background-color var(--dur-fast) ease;
+}
+button.pill-res-fast:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.lb-artwork-wrap.grayscale img {
+  filter: grayscale(100%);
+}
+
+.lb-artwork-wrap img {
+  display: block;
+  max-width: calc(64vw - 56px);
+  max-height: calc(100dvh - 148px);
+  width: auto;
+  height: auto;
+  pointer-events: none;
+}
+
+.lb-grid-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.lb-nav-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 6;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 250, 242, 0.18);
+  background: rgba(16, 16, 19, 0.72);
+  color: #F5F1EA;
+  backdrop-filter: blur(8px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color var(--dur-fast) ease, transform var(--dur-fast) ease;
+}
+.lb-nav-arrow:hover {
+  background: rgba(217, 107, 67, 0.90);
+  color: #141210;
+  border-color: transparent;
+}
+.lb-nav-prev { left: 14px; }
+.lb-nav-next { right: 14px; }
+
+.lb-stage-hint {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background: rgba(16, 16, 19, 0.74);
+  border: 1px solid rgba(255, 250, 242, 0.12);
+  color: #C2BCB2;
+  font-size: 0.73rem;
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 4;
+}
+
+/* Right Study Panel */
+.lb-info-pane {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  background: var(--bg-surface);
+  border-left: 1px solid var(--border-subtle);
+}
+
+.lb-info-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 18px;
+  border-bottom: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  flex-shrink: 0;
+}
+
+.lb-counter {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.lb-info-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lb-info-scroll {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 20px 20px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.lb-title {
+  margin: 0;
+  font-family: var(--font-editorial);
+  font-size: 1.38rem;
+  line-height: 1.35;
+  font-weight: 700;
+}
+
+.lb-artist-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 13px;
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.lb-artist-meta {
+  min-width: 0;
+}
+
+.lb-artist-main {
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--text-primary);
+}
+
+.lb-artist-sub {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  overflow-wrap: anywhere;
+}
+
+.lb-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(84px, 1fr));
+  gap: 8px;
+}
+
+.lb-metric-box {
+  padding: 9px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.lb-metric-val {
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.lb-metric-lbl {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.lb-highlight-banner {
+  padding: 9px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lb-section-heading {
+  margin: 0 0 9px;
+  font-size: 0.76rem;
+  font-family: var(--font-mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.lb-swatches {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+
+.lb-swatch-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 5px;
+  padding: 5px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-elevated);
+  text-align: center;
+  transition: border-color var(--dur-fast) ease, transform var(--dur-fast) ease;
+}
+.lb-swatch-btn:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+}
+
+.lb-swatch-color {
+  height: 34px;
+  border-radius: 4px;
+  border: 1px solid rgba(128, 128, 128, 0.20);
+}
+
+.lb-swatch-hex {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--text-secondary);
+}
+
+.study-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.study-card {
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.study-card.practice {
+  background: var(--accent-soft);
+  border-color: rgba(217, 107, 67, 0.30);
+}
+
+.study-card-title {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+.study-card.practice .study-card-title {
+  color: var(--accent);
+}
+.study-card-title svg {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+.study-card-body {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.68;
+  color: var(--text-secondary);
+}
+
+.lb-tags-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.lb-tag-btn {
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-elevated);
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+  transition: all var(--dur-fast) ease;
+}
+.lb-tag-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.note-box-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.note-saved-hint {
+  font-size: 0.74rem;
+  font-weight: 400;
+  color: var(--sage);
+}
+
+.personal-note-input {
+  width: 100%;
+  min-height: 92px;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-canvas);
+  color: var(--text-primary);
+  font-size: 0.86rem;
+  line-height: 1.6;
+  resize: vertical;
+}
+.personal-note-input:focus {
+  border-color: var(--accent);
+  outline: none;
+}
+
+.lb-links-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px 18px;
+  border-top: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  flex-shrink: 0;
+}
+.lb-links-footer a {
+  flex: 1 1 110px;
+  text-decoration: none;
+}
+
+/* ==========================================================================
+   Share Modal
+   ========================================================================== */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 600;
+  background: var(--bg-scrim);
+  backdrop-filter: blur(8px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.modal-backdrop.open {
+  display: flex;
+}
+
+.modal-panel {
+  width: 100%;
+  max-width: 640px;
+  max-height: calc(100dvh - 40px);
+  overflow-y: auto;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-modal);
+  padding: 22px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.modal-title {
+  margin: 0 0 4px;
+  font-family: var(--font-editorial);
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.modal-subtitle {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.share-card {
+  padding: 15px 16px;
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.share-card.featured {
+  border-color: rgba(217, 107, 67, 0.36);
+}
+
+.share-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.share-card-title {
+  font-weight: 700;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.share-file-meta {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  background: var(--bg-canvas);
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  overflow-wrap: anywhere;
+}
+
+.share-card-desc {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+.share-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.share-summary-box {
+  width: 100%;
+  min-height: 132px;
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-canvas);
+  color: var(--text-primary);
+  font-size: 0.82rem;
+  line-height: 1.6;
+  resize: vertical;
+}
+
+/* ==========================================================================
+   Toast & Footer
+   ========================================================================== */
+.toast-region {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 900;
+  pointer-events: none;
+}
+
+.toast {
+  padding: 10px 18px;
+  border-radius: var(--radius-pill);
+  background: var(--text-primary);
+  color: var(--bg-canvas);
+  font-size: 0.84rem;
+  font-weight: 600;
+  box-shadow: var(--shadow-modal);
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+.toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.site-footer {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 24px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   Responsive Breakpoints & Reduced Motion
+   ========================================================================== */
+@media (max-width: 1040px) {
+  .issue-hero {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .lightbox-shell {
+    grid-template-columns: 1fr;
+    grid-template-rows: minmax(44vh, 52vh) minmax(0, 1fr);
+    height: calc(100dvh - 16px);
+  }
+  .lightbox-backdrop {
+    padding: 8px;
+  }
+  .lb-artwork-wrap img {
+    max-width: calc(100vw - 44px);
+    max-height: calc(52vh - 96px);
+  }
+  .lb-info-pane {
+    border-left: none;
+    border-top: 1px solid var(--border-subtle);
+  }
+}
+
+@media (max-width: 680px) {
+  .topbar-inner {
+    padding: 10px 14px;
+  }
+  .main-shell {
+    padding: 20px 14px 56px;
+  }
+  .search-box {
+    max-width: none;
+  }
+  .lb-stage-hint {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#gallery-root">跳至画廊正文</a>
+
+<header class="topbar" role="banner">
+  <div class="topbar-inner">
+    <div class="topbar-row-primary">
+      <div class="brand-cluster">
+        <span id="hub-or-bundle-slot"></span>
+        <div class="masthead-compact">
+          <span class="masthead-compact-title" id="topbar-title"></span>
+          <span class="masthead-compact-meta" id="topbar-meta"></span>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <label class="search-box" aria-label="搜索本期作品">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+          </svg>
+          <input id="search-input" class="search-input" type="search" placeholder="搜索标题、画师、标签或笔记…" autocomplete="off">
+          <button id="search-clear" class="search-clear" type="button" aria-label="清除搜索">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </label>
+
+        <button id="theme-toggle" class="btn" type="button" aria-label="切换暗室画廊与纸张模式">
+          <span id="theme-icon" aria-hidden="true"></span>
+          <span id="theme-label">纸张模式</span>
+        </button>
+
+        <button id="share-open-btn" class="btn btn-primary" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="18" cy="5" r="3"></circle>
+            <circle cx="6" cy="12" r="3"></circle>
+            <circle cx="18" cy="19" r="3"></circle>
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+          </svg>
+          <span>分享本期</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="topbar-row-filters">
+      <div class="tab-group" id="category-tabs" role="tablist" aria-label="方向筛选"></div>
+
+      <div class="filter-controls-right">
+        <button id="toggle-broadening" class="toggle-pill gold" type="button" aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+          </svg>
+          <span>拓展视野</span>
+        </button>
+
+        <button id="toggle-favorites" class="toggle-pill" type="button" aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+          </svg>
+          <span>仅看收藏</span>
+          <span id="fav-count-badge" class="tab-count">0</span>
+        </button>
+
+        <div class="view-switcher" role="group" aria-label="展示模式">
+          <button id="view-sections" class="view-btn" type="button" aria-pressed="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="6" rx="1"></rect>
+              <rect x="3" y="14" width="18" height="6" rx="1"></rect>
+            </svg>
+            <span>策展分栏</span>
+          </button>
+          <button id="view-grid" class="view-btn" type="button" aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="9" rx="1"></rect>
+              <rect x="14" y="3" width="7" height="5" rx="1"></rect>
+              <rect x="14" y="12" width="7" height="9" rx="1"></rect>
+              <rect x="3" y="16" width="7" height="5" rx="1"></rect>
+            </svg>
+            <span>画廊瀑布</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="main-shell" id="main-content">
+  <section class="issue-hero" aria-labelledby="hero-title">
+    <div>
+      <div class="issue-kicker">
+        <span class="issue-kicker-dot" aria-hidden="true"></span>
+        <span id="hero-kicker"></span>
+      </div>
+      <h1 class="issue-title" id="hero-title"></h1>
+      <p class="issue-subtitle" id="hero-subtitle"></p>
+    </div>
+    <aside class="curator-note-box" aria-label="策展总览">
+      <div class="curator-note-label">
+        <span>CURATORIAL NOTE · 本期审美观察</span>
+        <span id="hero-count-pill"></span>
+      </div>
+      <p class="curator-note-text" id="hero-summary"></p>
+    </aside>
+  </section>
+
+  <div class="status-strip">
+    <div id="result-status" aria-live="polite"></div>
+    <div class="active-filter-chips" id="active-filter-chips"></div>
+  </div>
+
+  <div id="gallery-root" class="gallery-chapters"></div>
+</main>
+
+<footer class="site-footer">
+  <span id="footer-edition"></span>
+  <span>快捷键：点击任意画作进入拉片灯箱 · ←/→ 切换作品 · G 切换构图辅助线 · V 黑白明度 · H 水平镜像</span>
+</footer>
+
+<!-- Study Lightbox Modal -->
+<div id="lightbox" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-labelledby="lb-title" aria-hidden="true">
+  <div class="lightbox-shell">
+    <div class="lb-canvas-pane">
+      <div class="lb-toolbar">
+        <div class="lb-tool-group">
+          <button id="lb-zoom-out" class="lb-tool-btn" type="button" aria-label="缩小画作" title="缩小 (-)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+          </button>
+          <button id="lb-zoom-reset" class="lb-tool-btn lb-zoom-readout" type="button" title="重置缩放与位置 (0)">100%</button>
+          <button id="lb-zoom-in" class="lb-tool-btn" type="button" aria-label="放大画作" title="放大 (+)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+          </button>
+        </div>
+
+        <div class="lb-tool-group">
+          <div id="lb-grid-group" class="lb-grid-segmented" role="group" aria-label="构图辅助线叠加 (G)">
+            <button type="button" class="lb-grid-seg-btn" data-grid="none" aria-pressed="true" title="关闭构图辅助线">无构图线</button>
+            <button type="button" class="lb-grid-seg-btn" data-grid="thirds" aria-pressed="false" title="三分法九宫格 (G)">三分法</button>
+            <button type="button" class="lb-grid-seg-btn" data-grid="baroque" aria-pressed="false" title="对角线与巴洛克线">对角线</button>
+            <button type="button" class="lb-grid-seg-btn" data-grid="golden" aria-pressed="false" title="黄金比例 φ 构图线">黄金比</button>
+            <button type="button" class="lb-grid-seg-btn" data-grid="crosshair" aria-pressed="false" title="中心十字与菱形参考">十字线</button>
+          </div>
+
+          <button id="lb-grayscale" class="lb-tool-btn" type="button" aria-pressed="false" title="黑白明度检查 (V)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"></path>
+            </svg>
+            <span>明度检查</span>
+          </button>
+
+          <button id="lb-flip" class="lb-tool-btn" type="button" aria-pressed="false" title="水平镜像翻转 (H)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M8 3H5a2 2 0 0 0-2 2v14c0 1.1.9 2 2 2h3"></path>
+              <path d="M16 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-3"></path>
+              <line x1="12" y1="2" x2="12" y2="22" stroke-dasharray="2 3"></line>
+            </svg>
+            <span>水平镜像</span>
+          </button>
+
+          <button id="lb-original" class="lb-tool-btn" type="button" aria-pressed="false" title="开启/关闭无损原画（默认关闭以快速加载，快捷键 O）" style="display:none;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <polyline points="9 21 3 21 3 15"></polyline>
+              <line x1="21" y1="3" x2="14" y2="10"></line>
+              <line x1="3" y1="21" x2="10" y2="14"></line>
+            </svg>
+            <span>原画</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="lb-stage" class="lb-stage">
+        <button id="lb-prev" class="lb-nav-arrow lb-nav-prev" type="button" aria-label="上一幅作品">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+
+        <div id="lb-transform-layer" class="lb-transform-layer">
+          <div id="lb-artwork-wrap" class="lb-artwork-wrap">
+            <img id="lb-image" alt="" referrerpolicy="no-referrer">
+            <svg id="lb-grid-overlay" class="lb-grid-overlay" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+          </div>
+        </div>
+
+        <div id="lb-loading-pill" class="lb-loading-pill" role="status" aria-live="polite">
+          <span class="lb-spinner" aria-hidden="true"></span>
+          <span id="lb-loading-text">正在加载原图…</span>
+        </div>
+
+        <button id="lb-next" class="lb-nav-arrow lb-nav-next" type="button" aria-label="下一幅作品">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+
+        <div class="lb-stage-hint">滚轮缩放 · 拖拽移动检视笔触 · 双击放大/还原 · Esc 关闭</div>
+      </div>
+    </div>
+
+    <aside class="lb-info-pane" aria-label="作品拉片研究面板">
+      <div class="lb-info-header">
+        <span id="lb-counter" class="lb-counter">01 / 15</span>
+        <div class="lb-info-header-actions">
+          <button id="lb-fav-btn" class="btn" type="button" aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+            </svg>
+            <span id="lb-fav-text">收藏</span>
+          </button>
+          <button id="lb-close" class="btn btn-icon" type="button" aria-label="关闭灯箱">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="lb-info-scroll" class="lb-info-scroll"></div>
+
+      <div id="lb-links-footer" class="lb-links-footer"></div>
+    </aside>
+  </div>
+</div>
+
+<!-- Share Modal -->
+<div id="share-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="share-modal-title" aria-hidden="true">
+  <div class="modal-panel">
+    <div class="modal-header">
+      <div>
+        <h2 id="share-modal-title" class="modal-title">分享本期灵感日报</h2>
+        <p id="share-modal-subtitle" class="modal-subtitle"></p>
+      </div>
+      <button id="share-close-btn" class="btn btn-icon" type="button" aria-label="关闭分享窗口">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div id="share-modal-body" style="display:flex;flex-direction:column;gap:14px;"></div>
+  </div>
+</div>
+
+<div class="toast-region" aria-live="polite" aria-atomic="true">
+  <div id="toast" class="toast"></div>
+</div>
+
+<script>
+window.__ISSUE_DATA__ = {"issueDate":"2026-12-27","issueNumber":5,"title":"唯的美术灵感日报","subtitle":"双马尾圣诞树、破窗魔法少女、6K水镜雨夜到古城色散与赛博透明义体：十五堂形状、透视与配色拉片课","generatedAt":"2026-12-27T09:11:30.159Z","curatorSummary":"第五期精选 15 位全新画师（与前四期 60 位历史画师零重复）的严格全年龄人类手绘佳作，延续「12 幅二次元/日系插画核心 + 3 幅跨界拓展审美视野」黄金配比，覆盖 Pixiv 11 幅与 Bluesky 4 幅。高讨论度线涵盖冰雪精灵点状暖光、蜡笔向日葵花框、古城冷暖紫橙叠栈、纯黑剪影双马尾圣诞树与破窗特警魔法少女；高人气值线汇聚荧光玫粉波普网格、温室晨光透明头纱、纯白留白松弛厚涂、枫丹 16:9 六人群像与 6K 超宽雨夜水镜；独特风格线则串联银河雪原极低地平线、纯白红围巾干刷写意、红底草莓短蛋糕水彩、复古楼梯间悬疑透视与赛博半透明义体排版，带你一次打通「剪影设计、极端机位、高调留白与流行撞色」四大进阶命题。","categories":[{"id":"discussion","name":"高讨论度","enName":"HOT DISCUSSION","description":"社区热议与创意亮点兼备，横跨冰晶框景、粉彩绘本、大师建筑配色、剪影双关与破窗反差叙事"},{"id":"popularity","name":"高人气值","enName":"TOP POPULARITY","description":"榜单高收藏高赞标杆，覆盖波普舞台、温室逆光、极简角色、宽屏群像调度与 6K 科幻电影概念"},{"id":"unique_style","name":"独特风格","enName":"UNIQUE STYLE","description":"视觉语言辨识度拉满，串联星空极简构图、干刷红围巾、水彩美食、怀旧悬疑楼梯与赛博排版人设"}],"artworks":[{"id":"pixiv-153657334","category":"discussion","rankInCategory":1,"scope":"anime","title":"メリークリスマス🎄❄️","artist":{"name":"雲小猫❄️C109火東A29","handle":"@kumokoneko","profileUrl":"https://www.pixiv.net/users/5302293"},"platform":"Pixiv","sourceUrl":"https://www.pixiv.net/artworks/153657334","publishedAt":"2026-12-24","image":{"localPath":"assets/01_pixiv-153657334.jpg","width":2877,"height":4589,"mimeType":"image/jpeg","driveFileId":"1oeSsp9beumJmd0xhl5YIXPOUOSwgZrSJ","driveUrl":"https://lh3.googleusercontent.com/d/1oeSsp9beumJmd0xhl5YIXPOUOSwgZrSJ=s0","driveThumbUrl":"https://lh3.googleusercontent.com/d/1oeSsp9beumJmd0xhl5YIXPOUOSwgZrSJ=w1200","driveFallbackUrl":"https://drive.google.com/thumbnail?id=1oeSsp9beumJmd0xhl5YIXPOUOSwgZrSJ\u0026sz=w2400","driveViewUrl":"https://drive.google.com/file/d/1oeSsp9beumJmd0xhl5YIXPOUOSwgZrSJ/view"},"metrics":{"likes":1539,"bookmarks":2280,"views":9968,"comments":14,"highlightBadge":"Pixiv 日榜 #12 · 14 评论高热度"},"tags":["冷蓝冬夜氛围","前景松枝框景","冰晶折射材质","暖金光斑点缀"],"palette":["#5B88CE","#87AFE2","#BEBFD9","#A2D0F4","#E3E6F0"],"studyNotes":{"whySelected":"以 2,280 收藏、1,539 赞与 14 条评论稳居 Pixiv 日榜第 12 位，画师「雲小猫」还同步制作了循环动态壁纸，社区呼声极高。它把冰雪结晶、毛绒皮草与金色圣诞散景融在一张竖幅肖像里，是练习「冷色主导下的点状暖光平衡」的教科书级案例。","composition":"典型的「环形自然框景 + S 型视线引导」竖幅构图：顶部、左下与右下方斜插的覆雪松针枝条把画面四角稳稳收拢，将视觉中心精确锁在精灵少女微倾的面庞与双手捧起的冰晶礼盒上；左上方与右下方两颗大面积金色/钴蓝玻璃球形成对角平衡，人物歪头微笑的眼神与手中礼盒的尖角共同指向前景互动感。","colorAndLight":"高明度清冷冰蓝统领全图，通过层次分明的 #5B88CE、#87AFE2 与 #E3E6F0 区分出深景深树林、中景披风与最亮前景白雪；最妙的是画师克制地点缀了几处暖金彩球与柔焦星点散景，用不到 10% 的暖橙黄瞬间唤醒画面温度，避免纯冷色容易显得僵硬单薄。","brushAndStyle":"精致商业日系厚涂结合柔和光学景深：前景松枝与顶部虚化蓝球做足模糊处理，把极致锐度留给瞳孔高光、银发发丝与多切面冰晶冠冕；礼盒内部透射出的折光棱面与衣摆垂坠的菱形宝石都采用硬边提亮加半透明叠色，质感通透晶莹。","practiceTip":"1. 练习给一张单冷色（如蓝/紫）角色插画加入不超过 10% 的暖色小光源（如散景灯珠、金属球反光），观察皮肤红润度与通透感的瞬间跃升。\n2. 用「前景虚化枝叶遮挡 20% 画面边缘 + 锐利中心瞳孔」的方法重排一张半身像，快速拉开三层空间景深。"}},{"id":"bsky-kaliunebskysocia-3n5ktvg6pms2j","category":"discussion","rankInCategory":2,"scope":"anime","title":"shiny shinx ⭐🌻🌷","artist":{"name":"🌻kali🔮","handle":"@kaliune.bsky.social","profileUrl":"https://bsky.app/profile/kaliune.bsky.social"},"platform":"Bluesky","sourceUrl":"https://bsky.app/profile/kaliune.bsky.social/post/3n5ktvg6pms2j","publishedAt":"2026-12-26","image":{"localPath":"assets/02_bsky-kaliunebskysocia-3n5ktvg6pms2j.jpg","width":1700,"height":1700,"mimeType":"image/jpeg","driveFileId":"107cwLChjH5dzu7_WmeI3ku8LYMx8Kn1D","driveUrl":"https://lh3.googleusercontent.com/d/107cwLChjH5dzu7_WmeI3ku8LYMx8Kn1D=s0","driveThumbUrl":"https://lh3.googleusercontent.com/d/107cwLChjH5dzu7_WmeI3ku8LYMx8Kn1D=w1200","driveFallbackUrl":"https://drive.google.com/thumbnail?id=107cwLChjH5dzu7_WmeI3ku8LYMx8Kn1D\u0026sz=w2400","driveViewUrl":"https://drive.google.com/file/d/107cwLChjH5dzu7_WmeI3ku8LYMx8Kn1D/view"},"metrics":{"likes":1267,"bookmarks":444,"views":0,"comments":13,"highlightBadge":"Bluesky 11 回复 · 2 引用 · 1,267 赞"},"tags":["粉彩蜡笔肌理","对称花卉画框","柔和彩色描边","高纯度萌系配色"],"palette":["#E9B465","#98DAFC","#F6E041","#F0F1B5","#FDFDFC"],"studyNotes":{"whySelected":"在 Bluesky 上收获 1,267 赞、444 转发与 13 条热情回复/引用，网友纷纷刷屏惊叹「Gosh I love how you use colours so much!」「The floral frame is so pretty」。用完全无黑线的柔和糖果色与手绘蜡笔花框打造出令人心情放晴的治愈插画，非常值得学习色彩情感表达。","composition":"端正的「白底画中画 + 中心正对称」方形贺卡结构：外圈宽裕纯白留白托起一条用藤蔓、橘粉小花、向日葵与青黄四角星编织的手绘花环方框，上下正中各放置一朵向日葵稳住中轴线；框内闪光小猫怪端坐正中直视镜头，背后向日葵花田呈水平彩带铺开，简洁对称却充满童趣生命力。","colorAndLight":"彻底摒弃死黑与浊灰的「高明度邻近色 + 浅紫彩线」策略：主体亮黄（#F6E041）与晴空天蓝（#98DAFC）形成鲜活轻快的明快对比，阴影与草坪不加灰黑，而是巧妙转向粉紫、薰衣草蓝与嫩黄绿；橙色星形耳廓与眼睛里的四角星高光让视觉焦点在极度柔和的画面中依然清晰无比。","brushAndStyle":"带有明显粉笔/蜡笔颗粒感的轻松数字化笔触：完全舍弃机械黑描边，改用柔和的淡紫、天蓝和暖橘色勾勒外轮廓，与内部平涂柔边刷自然融合；花框边缘微微不齐的叶茎抖动感，赋予整张数字作品浓厚的绘本明信片手作温度。","practiceTip":"1. 尝试「零黑色挑战」：画一幅 Q 版小动物或萌系角色，所有线稿与暗部仅使用比固有色更偏紫/偏蓝/偏橙的高明度彩色。\n2. 给普通正方形头像外加一圈手绘植物/几何花框并留出 10% 纯白边距，立刻升级为可直接印制的文创明信片。"}},{"id":"bsky-ianmcquebskysoci-3n5lxcnvcrs2d","category":"discussion","rankInCategory":3,"scope":"broadening","title":"Did some colouring in","artist":{"name":"Ian McQue","handle":"@ianmcque.bsky.social","profileUrl":"https://bsky.app/profile/ianmcque.bsky.social"},"platform":"Bluesky","sourceUrl":"https://bsky.app/profile/ianmcque.bsky.social/post/3n5lxcnvcrs2d","publishedAt":"2026-12-26","image":{"localPath":"assets/03_bsky-ianmcquebskysoci-3n5lxcnvcrs2d.jpg","width":2969,"height":3771,"mimeType":"image/jpeg","driveFileId":"1bbDdp7vbNFNybkFJmOoJCNXnNk16W-iy","driveUrl":"https://lh3.googleusercontent.com/d/1bbDdp7vbNFNybkFJmOoJCNXnNk16W-iy=s0","driveThumbUrl":"https://lh3.googleusercontent.com/d/1bbDdp7vbNFNybkFJmOoJCNXnNk16W-iy=w1200","driveFallbackUrl":"https://drive.google.com/thumbnail?id=1bbDdp7vbNFNybkFJmOoJCNXnNk16W-iy\u0026sz=w2400","driveViewUrl":"https://drive.google.com/file/d/1bbDdp7vbNFNybkFJmOoJCNXnNk16W-iy/view"},"metrics":{"likes":2961,"bookmarks":444,"views":0,"comments":26,"highlightBadge":"Bluesky 24 回复 · 2 引用 · 2,961 赞"},"tags":["建筑堆栈构图","冷紫暖橙光照","复古色散边缘","数字油画厚涂"],"palette":["#725257","#866E79","#A77881","#AE96CB","#FCFCFD"],"studyNotes":{"whySelected":"概念艺术大师 Ian McQue 在 Bluesky 发布的这幅融合圣米歇尔山与爱丁堡旧城的幻想古堡涂鸦引发 24 条热烈回复与近 3,000 点赞，评论区全在赞叹其绝妙配色（Beautiful palette）。它示范了如何用极少的结构线、大胆的冷暖空气色阶与松弛的厚涂肌理塑造史诗感幻想建筑。","composition":"极富纪念碑感的「垂直三角形塔式堆叠」构图：前景右侧高耸的红砖烟囱与斜顶屋脊构成稳固暗部基座，中景木筋山墙、尖拱回廊与石塔层层向左上收拢，最终以一根刺破云层的细长尖塔收尾；高低错落的屋顶斜线与纵向哥特拱门交织出迷宫般的垂直节奏，四边保留宽白纸框带来画册插页般的端庄感。","colorAndLight":"教科书级的「暖橙侧光 × 尘紫冷调天空」氛围掌控：柔和的暖琥珀日光斜劈古堡左侧墙面与烟囱棱角，将受光砖石染成温暖橘红；背光面与底部深巷全部沉入细腻的灰蓝、豆沙紫（#725257 / #866E79）与青灰调中，天空从右下淡蔚蓝渐变为左上暮紫（#AE96CB），让整座城市自带黄金时刻的魔幻光晕。","brushAndStyle":"松弛老练的数字油画刷法搭配微妙的「复古胶片边缘色散」：近景瓦片、木筋框架与砖缝笔触果断干脆，远景云团与背光墙体则大块概括揉合；细看建筑垂直边缘还能发现克制的红青微小色差偏移，瞬间增加手绘印刷品般的复古质感与镜头空气感。","practiceTip":"1. 收集 3 张现实欧洲古城照片，剥离细节只用 10–12 个几何斜顶盒子重新堆叠出一座向上收敛的三角形幻想城堡。\n2. 用「受光暖橙 + 背光紫灰 + 天空上下冷暖渐变」的三组色块平铺光影测试稿，先确认剪影与色温平衡，再点缀窗户与木梁结构。"}},{"id":"pixiv-153713416","category":"discussion","rankInCategory":4,"scope":"anime","title":"🎄","artist":{"name":"kieed","handle":"@1367613175","profileUrl":"https://www.pixiv.net/users/11525066"},"platform":"Pixiv","sourceUrl":"https://www.pixiv.net/artworks/153713416","publishedAt":"2026-12-25","image":{"localPath":"assets/04_pixiv-153713416.jpg","width":1463,"height":1655,"mimeType":"image/jpeg","driveFileId":"1Zk88ePABfwkwo57uBUeGMrzit7ntB5uY","driveUrl":"https://lh3.googleusercontent.com/d/1Zk88ePABfwkwo57uBUeGMrzit7ntB5uY=s0","driveThumbUrl":"https://lh3.googleusercontent.com/d/1Zk88ePABfwkwo57uBUeGMrzit7ntB5uY=w1200","driveFallbackUrl":"https://drive.google.com/thumbnail?id=1Zk88ePABfwkwo57uBUeGMrzit7ntB5uY\u0026sz=w2400","driveViewUrl":"https://drive.google.com/file/d/1Zk88ePABfwkwo57uBUeGMrzit7ntB5uY/view"},"metrics":{"likes":2531,"bookmarks":3408,"views":10201,"comments":19,"highlightBadge":"Pixiv 日榜 #3 · 19 评论 · 3,408 收藏"},"tags":["图形化剪影创意","双马尾树形构成","纯黑负空间","红青节庆点缀"],"palette":["#1F1D1C","#3E433B","#5A695B","#6F8A78","#83A690"],"studyNotes":{"whySelected":"以惊人的 3,408 收藏与 19 条评论强势杀入 Pixiv 日榜第 3 名！画师「kieed」不画一颗真正的松树，而是让初音未来轻盈飞扬的青绿色双马尾在纯黑底色上自然盘旋成一棵优雅的「圣诞树」剪影，巧妙绝伦的视觉双关创意让人看一眼就过目不忘。","composition":"堪称平面海报典范的「锥形旋绕剪影」构图：初音未来闭目轻立于中上部略偏右位置，头顶一根翘起的呆毛稳稳托住锋利的金色五角星树顶；两条宽阔如丝带般的青绿双马尾左右回环盘旋、逐层加宽，在底部优雅合拢成标准圆锥圣诞树轮廓，红白条纹缎带、拐杖糖、小铃铛与礼盒顺着发丝螺旋流向散布，动静相生。","colorAndLight":"极度克制的「哑光炭黑负空间（#1F1D1C） + 薄荷青绿渐变（#5A695B→#83A690） + 少量朱红金星」黄金三角配色：暗黑背景吸收一切杂讯，让浅青绿色内发光般的发丝轮廓宛如夜光丝绸般耀眼；零星点缀的暖红丝带与礼物盒精确卡住互补色平衡点，既呼应圣诞主题又不喧宾夺主。","brushAndStyle":"干脆利落的日式插画线稿配平涂块面切分：发束转折处用简洁流畅的白色/浅青高光带与锐利尖梢交代空气阻力与丝绸厚度，线条极具书法提按弹性；整幅作品没有复杂环境堆砌，纯靠极致的「形状设计（Shape Design）」撑起顶级海报完成度。","practiceTip":"1. 选一个熟悉角色的长发、披风或烟雾，在纯黑/纯白画布上只画轮廓剪影，尝试把它们盘绕成一个具象符号（如圣诞树、新月、沙漏或心形）。\n2. 给单色剪影添加 3–5 个不超过总面积 8% 的互补色小挂件，体会「少即是多」的商业海报节奏。"}},{"id":"pixiv-153715726","category":"discussion","rankInCategory":5,"scope":"anime","title":"おじゃましま～す!!","artist":{"name":"SWAV / 初画集発売中","handle":"@swav-coco","profileUrl":"https://www.pixiv.net/users/5130774"},"platform":"Pixiv","sourceUrl":"https://www.pixiv.net/artworks/153715726","publishedAt":"2026-12-25","image":{"localPath":"assets/05_pixiv-153715726.jpg","width":1768,"height":2500,"mimeType":"image/jpeg","driveFileId":"17QPU7RrAFr_buH6PMhUh-KCcaghwhjpz","driveUrl":"https://lh3.googleusercontent.com/d/17QPU7RrAFr_buH6PMhUh-KCcaghwhjpz=s0","driveThumbUrl":"https://lh3.googleusercontent.com/d/17QPU7RrAFr_buH6PMhUh-KCcaghwhjpz=w1200","driveFallbackUrl":"https://drive.google.com/thumbnail?id=17QPU7RrAFr_buH6PMhUh-KCcaghwhjpz\u0026sz=w2400","driveViewUrl":"https://drive.google.com/file/d/17QPU7RrAFr_buH6PMhUh-KCcaghwhjpz/view"},"metrics":{"likes":1848,"bookmarks":2509,"views":11225,"comments":17,"highlightBadge":"Pixiv 日榜 #33 · 17 评论 · 2,509 收藏"},"tags":["极致俯冲透视","碎玻璃动态引导","反差萌题材混搭","硬核枪械刻画"],"palette":["#384049","#748395","#B2B8C5","#D6D5DF","#F6F8FA"],"studyNotes":{"whySelected":"以 2,509 收藏与 17 条热议评论登陆 Pixiv 日榜，评论区直呼「好酷的世界观」「SWAV老师画的枪越来越真实了」。把硬核写实特种部队高空索降与粉色蝴蝶结魔法少女飞踢破窗同框撞击，是学习「电影级高空俯拍透视、极端反差叙事与硬核道具精绘」的神级范本。","composition":"让人肾上腺素飙升的「倾斜俯冲 + 对角穿插」构图：高楼玻璃幕墙强烈倾斜成陡峭对角线，左上角三名武装特警沿索降绳向画面深处排开，激光瞄准线横向切出锋利张力；中央粉色魔法少女手持羽翼星杖破窗飞入，一脚精准踹向右下前景身穿橄榄绿战术服、手持 AK 倒飞而出的人物，四散飞溅的透明三角玻璃碎片顺着冲击波辐射，把前景、中景、高空远景城市压缩在同一张定格爆破帧里。","colorAndLight":"高明度冷白灰蓝大厦基底（#384049→#F6F8FA）与唯一一抹高饱和糖果粉/酒红蝴蝶结的极致反差：所有战术装备与冷灰幕墙统一压低纯度充当「视觉舞台」，瞬间让处于光束中心的浅粉裙摆与灿烂笑容夺目跳出；强烈的天光逆射在地面投下修长锐利的玻璃框阴影，空间高度感扑面而来。","brushAndStyle":"硬派军事插画与萌系日系角色无缝嫁接：前景特警服的迷彩织物纹理、头盔耳机扣件与枪械导轨螺丝都采用扎实写实的干刷排线刻画，而魔法少女则保持干净轻盈的日系薄涂与清澈蓝瞳，两套截然不同的细节密度反而制造出荒诞又热血的视觉戏剧张力。","practiceTip":"1. 练习「前景背影遮挡 + 远景小人城市」的极端高低机位：画一张破门或破窗瞬间的斜倾草图，把人物踢腿/伸臂的透视缩短感夸张 1.5 倍。\n2. 在冷灰低纯度写实场景里置入一个高明度柔和色角色，并添加 10 片大小渐变的锐利透明碎片，快速提升动态冲击力。"}},{"id":"pixiv-153490306","category":"popularity","rankInCategory":1,"scope":"anime","title":"🌸","artist":{"name":"Mirage/ミラージュ","handle":"@mirage48291584","profileUrl":"https://www.pixiv.net/users/49923885"},"platform":"Pixiv","sourceUrl":"https://www.pixiv.net/artworks/153490306","publishedAt":"2026-12-20","image":{"localPath":"assets/06_pixiv-153490306.jpg","width":4299,"height":6071,"mimeType":"image/jpeg","driveFileId":"1nZQQJFhaHmGUig1rf8UjW2nWfu96UwN0","driveUrl":"https://lh3.googleusercontent.com/d/1nZQQJFhaHmGUig1rf8UjW2nWfu96UwN0=s0","driveThumbUrl":"https://lh3.googleusercontent.com/d/1nZQQJFhaHmGUig1rf8UjW2nWfu96UwN0=w1200","driveFallbackUrl":"https://drive.google.com/thumbnail?id=1nZQQJFhaHmGUig1rf8UjW2nWfu96UwN0\u0026sz=w2400","driveViewUrl":"https://drive.google.com/file/d/1nZQQJFhaHmGUig1rf8UjW2nWfu96UwN0/view"},"metrics":{"likes":663,"bookmarks":1012,"views":4415,"comments":2,"highlightBadge":"Pixiv 周榜 #17 · 4K超清 4299×6071"},"tags":["高饱和荧光粉","波普网格排版","前景双手前缩","符号化装饰细节"],"palette":["#F756A2","#F77FBC","#E6ABC6","#E9CBD8","#F5EAED"],"studyNotes":{"whySelected":"以 1,012 收藏荣登 Pixiv 周榜第 17 名，分辨率高达惊人的 4299×6071！画师「Mirage/ミラージュ」把荧光玫粉波普网格、五线谱音符与少女头饰文字贴纸狂欢式地融合在一起，是学习「高纯度单色情绪爆发与 Y2K 偶像视觉包装」的亮眼佳作。","composition":"极具舞台互动感的「中央近景特写 + 双手破框前伸」构图：少女略带仰视感的大头微笑牢牢占据画面黄金中上区，底部左右双手大幅前缩张开，掌心共同托起一团发光的粉色爱心光环与白樱花核心，天然把视线温柔引向胸前宝石与双眸；背景密集的白色虚线网格与斜向飘动彩带把人物牢牢推向镜头前方。","colorAndLight":"大胆炽烈的「荧光芭比粉单色家族（#F756A2 / #F77FBC）」搭配纯白与炭灰衬底：白发受环境光影响在发尾与阴影面自然染上透亮樱粉（#E6ABC6），而黑灰百褶领结像一块沉稳的锚点压住胸口过高明度，让亮白樱花与宝石折射出一缕耀眼彩虹光晕，甜美热烈却丝毫不糊成一团。","brushAndStyle":"兼具流行漫画感与平面贴纸美学的鲜活笔触：外轮廓细利灵动，发丝上密布「Ema」「658」、彩色几何发夹、蝴蝶发饰与飘散音符等高辨识度装饰符号，背景叠加网点喷洒质感与手写感音符流线，呈现宛如偶像打歌服专辑封面般的年轻能量。","practiceTip":"1. 为一个纯色背景的半身头像设计一套专属「符号化背景系统」：选用 3–4 个契合角色主题的平面图形（如虚线格、音符、星屑、字母贴纸）按大小疏密铺排。\n2. 在亮粉/亮黄等高饱和主色调画面中央，试着放入一小块深炭灰或深藏青服饰区域，体会画面瞬间稳重精致的秘密。"}},{"id":"pixiv-153491402","category":"popularity","rankInCategory":2,"scope":"anime","title":"愛する一番星へ","artist":{"name":"ミョワ","handle":"@myo_wa","profileUrl":"https://www.pixiv.net/users/25628614"},"platform":"Pixiv","sourceUrl":"https://www.pixiv.net/artworks/153491402","publishedAt":"2026-12-20","image":{"localPath":"assets/07_pixiv-153491402.jpg","width":2529,"height":3802,"mimeType":"image/jpeg","driveFileId":"1GRkidgVNcYjPJ52xfX8SPT_myiwynCuB","driveUrl":"https://lh3.googleusercontent.com/d/1GRkidgVNcYjPJ52xfX8SPT_myiwynCuB=s0","driveThumbUrl":"https://lh3.googleusercontent.com/d/1GRkidgVNcYjPJ52xfX8SPT_myiwynCuB=w1200","driveFallbackUrl":"https://drive.google.com/thumbnail?id=1GRkidgVNcYjPJ52xfX8SPT_myiwynCuB\u0026sz=w2400","driveViewUrl":"https://drive.google.com/file/d/1GRkidgVNcYjPJ52xfX8SPT_myiwynCuB/view"},"metrics":{"likes":2145,"bookmarks":3118,"views":12227,"comments":13,"highlightBadge":"Pixiv 人气爆款 · 3,118 收藏 · 2,145 赞"},"tags":["高明度晨光逆射","斑驳树叶光影","透明头纱折射","花束柔和景深"],"palette":["#A79A91","#BEB59F","#E6CDBE","#E9DFD6","#F9F8F2"],"studyNotes":{"whySelected":"斩获 3,118 收藏与 2,145 点赞的超高人气之作！画师「ミョワ」用极致的奶油香槟金日光与半透明蕾丝头纱，在明亮温室玻璃房中定格了宛如呼吸般轻盈的生日花嫁瞬间，是钻研「逆光透明材质与高调肤色通透感」的上佳范本。","composition":"优雅温婉的「S 型蜷坐三角 + 植物前景夹框」竖幅构图：少女侧身抱膝坐在洁白反光瓷砖上，裙摆层叠的荷叶褶皱顺着右下角倾泻形成稳重底边；左上与右下角探入的柔焦绿植叶片恰到好处地围拢视线，形成若隐若现的偷窥式温情镜头，怀抱的粉白玫瑰捧花正好充当人物面部下方的柔和托盘。","colorAndLight":"梦幻绝伦的「超高调奶油香槟光影（#A79A91→#F9F8F2）」：炽烈晨光从身后整面玻璃窗斜灌而入，把发丝边缘、银冠与透明头纱镀出一层近乎融化的象牙光边；全图几乎没有深黑死角，连瓷砖上的投影都化作温暖透气的浅灰褐，而肩头与大腿上零星洒落的斑驳树叶光斑瞬间注入真实阳光的呼吸温度。","brushAndStyle":"细腻轻柔的现代日系光感薄涂：婚纱皱褶保留干净轻巧的折面逻辑，头纱采用低不透明度叠层与细致花边蕾丝收尾，让透过薄纱的窗格与金发清晰可见；低饱和雾绿植物与温润粉白花瓣彼此呼应，零星漂浮的粉色花瓣赋予静止画卷轻柔微风感。","practiceTip":"1. 做一次「超高调不加黑」光影练习：画一张室内窗边人像，将全画面最暗处明度控制在 50% 以上，全靠冷暖微差与清晰轮廓边缘拉开层次。\n2. 在人物肩背与膝盖处用柔和笔刷点缀不规则的树叶间隙亮斑（Dappled Light），画面真实氛围立刻翻倍。"}},{"id":"pixiv-153657366","category":"popularity","rankInCategory":3,"scope":"anime","title":"マリー","artist":{"name":"Leviathan","handle":"@dltjrb0345","profileUrl":"https://www.pixiv.net/users/27350443"},"platform":"Pixiv","sourceUrl":"https://www.pixiv.net/artworks/153657366","publishedAt":"2026-12-24","image":{"localPath":"assets/08_pixiv-153657366.jpg","width":2000,"height":3267,"mimeType":"image/jpeg","driveFileId":"1JZP_VoMpufiTVCkrTFPpnET2--uBSNpt","driveUrl":"https://lh3.googleusercontent.com/d/1JZP_VoMpufiTVCkrTFPpnET2--uBSNpt=s0","driveThumbUrl":"https://lh3.googleusercontent.com/d/1JZP_VoMpufiTVCkrTFPpnET2--uBSNpt=w1200","driveFallbackUrl":"https://drive.google.com/thumbnail?id=1JZP_VoMpufiTVCkrTFPpnET2--uBSNpt\u0026sz=w2400","driveViewUrl":"https://drive.google.com/file/d/1JZP_VoMpufiTVCkrTFPpnET2--uBSNpt/view"},"metrics":{"likes":1488,"bookmarks":2076,"views":9445,"comments":4,"highlightBadge":"Pixiv 日榜 #17 · 2,076 收藏"},"tags":["极简白底留白","松弛厚涂笔触","冷灰暖橙撞色","生活感对镜构图"],"palette":["#878888","#D4906E","#A9ADAF","#E4DAD4","#FEFEFD"],"studyNotes":{"whySelected":"凭借 2,076 收藏与 1,488 赞登上 Pixiv 日榜第 17 名！在如今背景动辄塞满光效的插画圈里，画师「Leviathan」用干净到极致的纯白底色、生动松弛的笔刷褶皱和生活感十足的对镜自拍姿势脱颖而出，展示了「纯角色魅力与结构功底」有多耐看。","composition":"轻巧随性的「纯白孤立竖幅 + 微抬手三角」角色研究式构图：人物腰部以下自然留空收束在纯白背景里，右手举起白色多摄手机微微斜向左侧，左手轻抚右臂袖口蕾丝，两条手臂与肩膀围合出自然紧凑的视线三角形，把观者注意力直接引向微垂的青碧色双眸与头上微微发光的橙黄光环。","colorAndLight":"精妙克制的「中性灰阶黑白女仆装（#878888 / #A9ADAF） × 杏橘暖发（#D4906E）」互补调色：大面积低饱和冷灰白围裙与黑色灯笼袖稳住画面基调，一头明朗暖橘长发与发尾受光区便成了最温暖的视觉焦点，头顶淡金光环宛如柔光灯般轻托猫耳，色调清爽高级。","brushAndStyle":"极具手绘速度感的「利落线条 + 可见扁刷平铺」结合画风：围裙裙摆上留着大量毫不掩饰的竖向宽笔触色块转折，简洁却准确地交代了棉布垂坠与体块转向，避免了过度磨皮造成的塑料感；发丝、手机反光和猫耳高光的锐利点缀又恰到好处地提起了商业精致度。","practiceTip":"1. 练习用「单支方形扁平硬刷」画一条长裙或围裙的暗部褶皱，强迫自己在 15 笔以内概括出布料朝向与光影大面，不要用喷枪反复蹭平。\n2. 尝试给无背景的日常立绘设计一个自然手部小动作（如举手机、拉袖口、拨头发），角色的生活故事感会瞬间鲜活起来。"}},{"id":"pixiv-153719675","category":"popularity","rankInCategory":4,"scope":"anime","title":"Fontaine","artist":{"name":"Criin","handle":"@659503","profileUrl":"https://www.pixiv.net/users/4460847"},"platform":"Pixiv","sourceUrl":"https://www.pixiv.net/artworks/153719675","publishedAt":"2026-12-25","image":{"localPath":"assets/09_pixiv-153719675.jpg","width":2800,"height":1575,"mimeType":"image/jpeg","driveFileId":"1Qz_opmmEP1gHIYmXPEDoC_IK9ceVX8sm","driveUrl":"https://lh3.googleusercontent.com/d/1Qz_opmmEP1gHIYmXPEDoC_IK9ceVX8sm=s0","driveThumbUrl":"https://lh3.googleusercontent.com/d/1Qz_opmmEP1gHIYmXPEDoC_IK9ceVX8sm=w1200","driveFallbackUrl":"https://drive.google.com/thumbnail?id=1Qz_opmmEP1gHIYmXPEDoC_IK9ceVX8sm\u0026sz=w2400","driveViewUrl":"https://drive.google.com/file/d/1Qz_opmmEP1gHIYmXPEDoC_IK9ceVX8sm/view"},"metrics":{"likes":1167,"bookmarks":1549,"views":12167,"comments":7,"highlightBadge":"Pixiv 日榜 #28 · 1,549 收藏 · 16:9宽屏"},"tags":["六人群像调度","多重尺度拼贴","蔚蓝海浪动势","白鸽视线串联"],"palette":["#747782","#889DB8","#9BBFDF","#C8D5DF","#E1EFF2"],"studyNotes":{"whySelected":"以 1,549 收藏位列 Pixiv 日榜第 28 名，2800×1575 的电影 16:9 宽屏尺寸堪称壁纸级商业主视觉！画师「Criin」巧妙将枫丹六位核心角色与翻涌浪花、洁白海鸥编织在一起，是学习「多人群像主次排布与宽幅视觉动线」的绝佳样板。","composition":"章法严密的「波浪弧线 + 双尺度混编」宽屏群像：前景一道从左下冲向中右的巨浪形成澎湃 S 型底座，芙宁娜单脚踩上深蓝鲸尾踏板跃居黄金视觉中心；左右两侧穿插那维莱特与莱欧斯利两大半身巨幅肖像稳住画面重量，林尼、琳妮特与娜维娅则以较小的全身动态错落嵌入浪峰与船侧，群白鸽迎风掠过将六人无缝缝合进同一空气场。","colorAndLight":"澄澈明媚的「晴空海蓝同色系（#889DB8 / #9BBFDF / #E1EFF2）」统领全幅，将高饱和海军蓝、金色裙摆与黑色外套井然有序地安置在明快天海间；受日光直射的白沫浪花与羽毛高光让整个画面充满通透海风感，人物面部均匀受光且暗部带柔和冷紫灰，耐看不刺眼。","brushAndStyle":"标准高完成度二次元官方 KV 级别精描：线稿流畅细腻且随服饰材质变化深浅，每个角色的服装金纹、礼帽褶皱与眼神性格都刻画到位；海浪采用柔滑通透的弧形扫笔搭配细碎水珠高光，既有商业海报的华丽度又保持了轻盈呼吸感。","practiceTip":"1. 排练一张 4–6 人的横幅群像草图：先用「一大两中三小」的尺度分级法分配头肩比例，避免所有人一样大排成死板毕业照。\n2. 在人物群像中穿插 2–3 条统一的动态媒介（如浪花、飘带、飞鸟），利用它们的方向性把彼此孤立的角色连接成流畅整体。"}},{"id":"pixiv-153607827","category":"popularity","rankInCategory":5,"scope":"anime","title":"镜世界-禁区-51-影街_1-遭遇战","artist":{"name":"Lifeline","handle":"@a384079959","profileUrl":"https://www.pixiv.net/users/10885193"},"platform":"Pixiv","sourceUrl":"https://www.pixiv.net/artworks/153607827","publishedAt":"2026-12-23","image":{"localPath":"assets/10_pixiv-153607827.jpg","width":6000,"height":3000,"mimeType":"image/jpeg","driveFileId":"16f59acDCM_Kn5p6AQbPoHVWP1MV8OeYd","driveUrl":"https://lh3.googleusercontent.com/d/16f59acDCM_Kn5p6AQbPoHVWP1MV8OeYd=s0","driveThumbUrl":"https://lh3.googleusercontent.com/d/16f59acDCM_Kn5p6AQbPoHVWP1MV8OeYd=w1200","driveFallbackUrl":"https://drive.google.com/thumbnail?id=16f59acDCM_Kn5p6AQbPoHVWP1MV8OeYd\u0026sz=w2400","driveViewUrl":"https://drive.google.com/file/d/16f59acDCM_Kn5p6AQbPoHVWP1MV8OeYd/view"},"metrics":{"likes":592,"bookmarks":885,"views":6877,"comments":6,"highlightBadge":"Pixiv 原创榜 #43 · 6K超宽 6000×3000"},"tags":["6K宽幅畸变透视","水镜倒影空间","蓝红极端冷暖","孤灯聚光叙事"],"palette":["#131A29","#1F2A43","#2C3F64","#275AAA","#44597D"],"studyNotes":{"whySelected":"高达 6000×3000（2:1）的超震撼原创科幻电影概念图，杀入 Pixiv 原创榜！画师「Lifeline」将倾覆的雨夜高楼峡谷、水镜中倒映的巨型机械齿轮、栖立电线杆顶的提灯少女与远处赤红雷电异形浓缩在一帧悬疑大片里，情绪张力满分。","composition":"让人瞬间屏息的「高空失重倾斜俯拍（Dutch Angle）」2:1 宽银幕构图：左右两侧厚重混凝土摩天大楼以极端倾角向中央深处急剧收敛成深邃峡谷，街道化作一面倒映齿轮遗迹的漆黑水镜；前景左侧少女单脚立在细长倾斜电线杆顶端构成惊险前景锚点，她的视线沿着倾斜街巷直刺远处中心偏右的猩红发光敌影，形成一望无际的纵深对峙线。","colorAndLight":"教科书级电影调色——「深渊群青暗夜（#131A29 / #1F2A43） × 冰蓝提灯 × 猩红脉冲」双点光源对抗：整座雨夜城市浸没在厚重幽冷的靛蓝雨雾中，仅有两个极具戏剧性的强发光点：近处少女提灯喷薄出的锐利青蓝边缘光勾勒出风衣与洋红挑染发梢，远处街头炸开的刺目血红闪电则在水面拉出狰狞倒影，故事冲突无需一句台词即刻引爆。","brushAndStyle":"极具数字概念美术气质的「写实场景贴图感 + 风格化赛璐璐边缘」融合：建筑幕墙、生锈电杆与雨夜积水带有扎实光追质感与斜向雨丝动态模糊，人物却保留清晰利落的轮廓与高饱和发尾点缀，右下角克制嵌入的暗纹英文标题更添电影海报级仪式感。","practiceTip":"1. 尝试画一张 2:1 电影画幅的「对峙场景」：让镜头剧烈倾斜 20–30 度，把主角放在近景高处背影位，把远处的对手缩成一个极小却最高饱和发光的色点。\n2. 用湿润水镜反射环境底层隐藏结构（如废墟、齿轮、星空），一张图就能同时讲出「表世界」与「里世界」两层设定。"}},{"id":"pixiv-153568493","category":"unique_style","rankInCategory":1,"scope":"anime","title":"氷天下","artist":{"name":"Nengoro(ネんごろぅ)","handle":"@kijineko39mon","profileUrl":"https://www.pixiv.net/users/17548864"},"platform":"Pixiv","sourceUrl":"https://www.pixiv.net/artworks/153568493","publishedAt":"2026-12-22","image":{"localPath":"assets/11_pixiv-153568493.png","width":3260,"height":4890,"mimeType":"image/png","driveFileId":"1uHhZ3aVH9-6jgYKXVRYjWSxgZbeunBd8","driveUrl":"https://lh3.googleusercontent.com/d/1uHhZ3aVH9-6jgYKXVRYjWSxgZbeunBd8=s0","driveThumbUrl":"https://lh3.googleusercontent.com/d/1uHhZ3aVH9-6jgYKXVRYjWSxgZbeunBd8=w1200","driveFallbackUrl":"https://drive.google.com/thumbnail?id=1uHhZ3aVH9-6jgYKXVRYjWSxgZbeunBd8\u0026sz=w2400","driveViewUrl":"https://drive.google.com/file/d/1uHhZ3aVH9-6jgYKXVRYjWSxgZbeunBd8/view"},"metrics":{"likes":387,"bookmarks":531,"views":3014,"comments":3,"highlightBadge":"Pixiv 原创榜 #44 · 3260×4890超清"},"tags":["极致天空占比","星云垂直纵深","双向脚印导引","静谧蓝阶层次"],"palette":["#070B2D","#0F1E52","#173576","#2D5394","#5989C7"],"studyNotes":{"whySelected":"以 531 收藏入选 Pixiv 原创榜的 3260×4890 超清治愈系幻想风景！画师「Nengoro(ネんごろぅ)」大胆让深邃银河占据近四分之三画幅，只留底部一片微光雪原与牵手远行的双人剪影，把「天地浩瀚而身边有你」的浪漫情绪推向极致。","composition":"极具呼吸感与崇高感的「3:1 超高天际线 + 对称纵深」构图：地平线极低地压在画面下方五分之一处，左侧巍峨雪山斜坡与两侧细密松林把雪原围成一座静谧剧场；两个牵手背影立于雪原中轴略偏前景处，两串深浅渐变的蓝影脚印自底边笔直延伸至人物脚下，与正上方倾泻而下的银河光带及右上方利落流星遥相呼应，视线一路被牵引向无限宇宙。","colorAndLight":"极为纯净考究的「单色相普鲁士蓝阶梯（#070B2D→#5989C7）」：星空从天顶近乎深渊的藏蓝顺滑过渡至地平线清冽的天蓝地光，银河核心混入极轻柔的雾紫与奶白，没有杂乱霓虹污染；前景积雪承接天光与星辉反射出通透冰蓝，而两人身上的浅红围巾微点缀成了万顷冰雪里唯一温热的心跳。","brushAndStyle":"干净通透的日系背景插画语言：松林剪影层次分明，近处针叶锐利细密，远山岩石转折以硬朗切面概括出峻峭体积；银河采用多层柔雾喷涂叠加大大小小自然疏密的星点颗粒，流星细白斜线干净克制，极显画面静谧纯粹。","practiceTip":"1. 练习「极低地平线风景」：把天空画到占画幅 75% 以上，只在底部留出简洁的剪影轮廓与两个小如豆点的人物，感受画面瞬间拉大的史诗孤寂感。\n2. 在广阔雪地/沙滩/水面增加两条向灭点收拢的脚印或水纹，是最省力却最高效的纵深导引技巧。"}},{"id":"pixiv-153634991","category":"unique_style","rankInCategory":2,"scope":"anime","title":"初雪と小さな願い星","artist":{"name":"彩莉わらび","handle":"@warabimoti_yoz","profileUrl":"https://www.pixiv.net/users/67101736"},"platform":"Pixiv","sourceUrl":"https://www.pixiv.net/artworks/153634991","publishedAt":"2026-12-24","image":{"localPath":"assets/12_pixiv-153634991.jpg","width":2481,"height":2921,"mimeType":"image/jpeg","driveFileId":"1A3mIRais9D3X9-v6qhIrs-KwRbA5OpmZ","driveUrl":"https://lh3.googleusercontent.com/d/1A3mIRais9D3X9-v6qhIrs-KwRbA5OpmZ=s0","driveThumbUrl":"https://lh3.googleusercontent.com/d/1A3mIRais9D3X9-v6qhIrs-KwRbA5OpmZ=w1200","driveFallbackUrl":"https://drive.google.com/thumbnail?id=1A3mIRais9D3X9-v6qhIrs-KwRbA5OpmZ\u0026sz=w2400","driveViewUrl":"https://drive.google.com/file/d/1A3mIRais9D3X9-v6qhIrs-KwRbA5OpmZ/view"},"metrics":{"likes":414,"bookmarks":559,"views":3873,"comments":1,"highlightBadge":"Pixiv 原创榜 #27 · 559 收藏"},"tags":["高调纯白留白","朱红飞舞围巾","侧面凝视光感","粗犷肌理混搭"],"palette":["#2E5185","#617D97","#94A7BE","#C6CAD5","#F5F8FB"],"studyNotes":{"whySelected":"凭借 559 收藏斩获 Pixiv 原创榜第 27 名，是一幅一眼惊艳的冬日原创佳作！画师「彩莉わらび」舍弃繁琐夜景，让少女在漫天雪白负空间中凝望指尖小小的金色折纸星，一抹飞扬如烈焰般的橘红围巾瞬间击中观者心灵。","composition":"轻盈空灵的「纯白负空间 + 对角视觉闭环」构图：少女侧面胸像安放在画面偏左下方，大面积纯白雪空留给了右上方抬起的手指与悬浮闪烁的金色星星；她微仰的面颊与眼神牢牢锁住那颗微光星辰，底部一条剧烈飘舞的红围巾像火焰丝带般横扫前景左右，既稳住底盘重心又把视线重新兜回人物身上。","colorAndLight":"极其高雅的「高明度冰灰蓝（#2E5185 / #94A7BE） × 炽烈朱橙红」补色冲击：大面积纯白底色（#F5F8FB）像柔光棚一样托亮肤色与雾蓝长发，将整张画的冷暖重心集中在少女脖颈间的厚实橘红围巾与指尖金星两处——暖色面积不大却极具重量感，既应和冬日圣诞气息又保留高级文艺留白。","brushAndStyle":"充满情感张力的「写意厚刷肌理 + 细腻透明日系五官」混搭：女孩的眼睛、耳廓与纤细手指勾勒得温柔清透，而围巾、深蓝大衣与飘散长发却大胆甩出粗糙飞白的干刷笔触，围巾末端甚至揉入鲜活的钴蓝与亮黄厚涂笔触；底部手写红字 Merry Christmas 宛如油画落款般灵动洒脱。","practiceTip":"1. 尝试「面部精绘 + 配饰豪放厚涂」的对比技法：只把五官、睫毛和指尖收拾得干净锐利，把围巾或衣领故意用粗糙干刷大笔触扫过，画面立刻更有艺术个性。\n2. 给高冷白底冬日人物增加一抹横向飘扬的高纯度暖红长围巾，既能破除构图呆板又能秒出节日情绪。"}},{"id":"pixiv-153648598","category":"unique_style","rankInCategory":3,"scope":"anime","title":"メリークリスマス","artist":{"name":"晴菜","handle":"@meallust","profileUrl":"https://www.pixiv.net/users/30233198"},"platform":"Pixiv","sourceUrl":"https://www.pixiv.net/artworks/153648598","publishedAt":"2026-12-24","image":{"localPath":"assets/13_pixiv-153648598.jpg","width":1200,"height":1200,"mimeType":"image/jpeg","driveFileId":"1D5qdHIFpeq_cm7n5KncHScR8cxI_901v","driveUrl":"https://lh3.googleusercontent.com/d/1D5qdHIFpeq_cm7n5KncHScR8cxI_901v=s0","driveThumbUrl":"https://lh3.googleusercontent.com/d/1D5qdHIFpeq_cm7n5KncHScR8cxI_901v=w1200","driveFallbackUrl":"https://drive.google.com/thumbnail?id=1D5qdHIFpeq_cm7n5KncHScR8cxI_901v\u0026sz=w2400","driveViewUrl":"https://drive.google.com/file/d/1D5qdHIFpeq_cm7n5KncHScR8cxI_901v/view"},"metrics":{"likes":240,"bookmarks":323,"views":2829,"comments":6,"highlightBadge":"Pixiv 原创榜 #48 · 美食水彩质感"},"tags":["传统水彩美食","浓烈红底衬托","草莓高光精绘","奶油网点肌理"],"palette":["#590E0C","#AE1614","#695322","#E8B896","#FBE9D6"],"studyNotes":{"whySelected":"入选 Pixiv 原创榜的治愈系美食插画！画师「晴菜（meallust）」用细腻温润的水彩质感与精致复古杂志版式，把草莓鲜奶油圣诞蛋糕画得让人隔着屏幕都能闻到甜香，是本库难得一见的「美食材质与包装排版」优秀范例。","composition":"充满诱惑力的「45° 微俯近距满幅 + 杂志封面排版」构图：饱满洁白的圆形蛋糕体几乎填满画面下半部三分之二，黑釉陶瓷盘边压住左下角增强稳重分量；六颗红润草莓簇拥托起中央探出小脑袋的糖霜圣诞老人形成视觉峰值，左上角大片浓郁暗红背景恰到好处地容纳了极简纤细的白色无衬线英文标题（meallust），宛如高端烘焙画册封面。","colorAndLight":"大胆饱满的「深绯红背景（#AE1614 / #590E0C） × 奶白暖杏奶油（#FBE9D6 / #E8B896）」节日美食色盘：背景高饱和深红衬出白奶油的洁净绵密与草绿草莓蒂（#695322）的鲜嫩清脆，避免了浅色蛋糕放在浅底上「融化发虚」的通病；明快的十字星芒白高光点缀在饱满草莓糖釉表面，诱食欲望瞬间拉满。","brushAndStyle":"地道的手工水彩叠色融合「复古半调点阵肌理」：奶油旋涡采用透明淡暖褐层层罩染出温柔褶皱，仔细看蛋糕侧面抹面竟叠加了细腻的柔和白色微点纹理，宛如印刷糖粉颗粒般真实动人；草莓表面的细小凹陷籽点用精巧点高光还原出多汁水润光泽。","practiceTip":"1. 画白色系食物（奶油蛋糕、米饭、雪糕）时，勇敢换用深红、墨绿或藏青等重色纯背景，白物体的立体光泽感会立刻翻倍。\n2. 为多汁水果总结「三步点睛法」：深浅底色晕染 → 暗部压一点果绿/紫红环境色 → 沿受光弧面点缀细小水润白点与少量十字星高光。"}},{"id":"bsky-alarikobskysocia-3n5kx5ucye222","category":"unique_style","rankInCategory":4,"scope":"broadening","title":"Alariko Illustration","artist":{"name":"Alariko","handle":"@alariko.bsky.social","profileUrl":"https://bsky.app/profile/alariko.bsky.social"},"platform":"Bluesky","sourceUrl":"https://bsky.app/profile/alariko.bsky.social/post/3n5kx5ucye222","publishedAt":"2026-12-26","image":{"localPath":"assets/14_bsky-alarikobskysocia-3n5kx5ucye222.jpg","width":2480,"height":2480,"mimeType":"image/jpeg","driveFileId":"13CJkHg1zJPlhK4Bt9zowTvisfKhuLOCm","driveUrl":"https://lh3.googleusercontent.com/d/13CJkHg1zJPlhK4Bt9zowTvisfKhuLOCm=s0","driveThumbUrl":"https://lh3.googleusercontent.com/d/13CJkHg1zJPlhK4Bt9zowTvisfKhuLOCm=w1200","driveFallbackUrl":"https://drive.google.com/thumbnail?id=13CJkHg1zJPlhK4Bt9zowTvisfKhuLOCm\u0026sz=w2400","driveViewUrl":"https://drive.google.com/file/d/13CJkHg1zJPlhK4Bt9zowTvisfKhuLOCm/view"},"metrics":{"likes":1400,"bookmarks":238,"views":0,"comments":6,"highlightBadge":"Bluesky 1,400 赞 · 238 转发 · 2.5K方图"},"tags":["建筑对称透视","陈旧剥落肌理","悬疑氛围叙事","低饱和复古色"],"palette":["#431D16","#393823","#554A2E","#6F5C3C","#7E6C4F"],"studyNotes":{"whySelected":"在 Bluesky 上收获 1,400 赞与 238 转发的惊艳叙事插画！艺术家「Alariko」用令人过目难忘的怀旧欧式老楼走廊、深红盘旋木梯与一扇被砸开的漆黑门洞，瞬间把人拉进吉卜力混搭《小小梦魇》般的奇幻悬疑梦境。","composition":"压迫感与神秘感拉满的「一点正对称 + 垂直割裂」方形构图：左右对称的浅绿边白瓷砖墙裙与古典拱柱把空间牢牢锁死成狭长通道，中央陡峭的深红色木楼梯一路向右上方攀升拐弯，转角处一只侧翻的青绿铁椅与孤零零的空画框充满荒废谜团；唯一活物——背着小书包的男孩跪在左下漆黑破门前窥视未知深渊，巨大建筑尺度与渺小背影制造出窒息般的探索张力。","colorAndLight":"极为高级沉稳的「陈旧芥末黄（#6F5C3C / #7E6C4F） × 深绯暗红木梯（#431D16） × 复古祖母绿腰线」油画色盘：全画没有一丝刺眼艳色，所有色调仿佛被岁月蒙上一层薄薄微尘；顶部高处一束安静冷白顶光斜照下楼道，而最吸睛的门洞内侧却是一片深不见底的死黑残骸，光亮安全与未知黑暗的对比把悬念感推至巅峰。","brushAndStyle":"宛如欧洲独立漫画与传统蛋彩画交融的质感：细腻利落的褐色钢笔勾线界定每一块地板花砖、楼梯扶手柱与瓷砖缝隙，墙面大面积加入自然剥落的漆皮斑块、水渍暗痕与散落废纸屑；厚实平涂里夹杂粗粝干刷磨损，让老房子仿佛真能闻到陈年木头的霉味与回声。","practiceTip":"1. 练一张「用空旷老房间讲故事」的速写：放入 2–3 个不寻常的生活细节（如侧翻的椅子、空画框、半开的破门），无需交代怪物也能把神秘感拉满。\n2. 给复古建筑配色试试「暗赭黄墙面 + 深红木质 + 祖母绿镶边」的经典电影三色组合，年代感立竿见影。"}},{"id":"bsky-koyorinbskysocia-3n5lbm4zxsk2p","category":"unique_style","rankInCategory":5,"scope":"broadening","title":"SEKIGUCHI GENETICS // THIEF //","artist":{"name":"koyorin","handle":"@koyorin.bsky.social","profileUrl":"https://bsky.app/profile/koyorin.bsky.social"},"platform":"Bluesky","sourceUrl":"https://bsky.app/profile/koyorin.bsky.social/post/3n5lbm4zxsk2p","publishedAt":"2026-12-26","image":{"localPath":"assets/15_bsky-koyorinbskysocia-3n5lbm4zxsk2p.jpg","width":1024,"height":1325,"mimeType":"image/jpeg","driveFileId":"1MMzOoEiSmrWRPg3aO8XwB9skbdCYJ24_","driveUrl":"https://lh3.googleusercontent.com/d/1MMzOoEiSmrWRPg3aO8XwB9skbdCYJ24_=s0","driveThumbUrl":"https://lh3.googleusercontent.com/d/1MMzOoEiSmrWRPg3aO8XwB9skbdCYJ24_=w1200","driveFallbackUrl":"https://drive.google.com/thumbnail?id=1MMzOoEiSmrWRPg3aO8XwB9skbdCYJ24_\u0026sz=w2400","driveViewUrl":"https://drive.google.com/file/d/1MMzOoEiSmrWRPg3aO8XwB9skbdCYJ24_/view"},"metrics":{"likes":4441,"bookmarks":1075,"views":0,"comments":23,"highlightBadge":"Bluesky 4,441 赞 · 1,075 转发 · 23 评论"},"tags":["潮酷赛博人设","半透明义体结构","紫青流行撞色","平面杂志排版"],"palette":["#9CA1AC","#AE98EC","#B8BECA","#8CF7D2","#C7EEEE"],"studyNotes":{"whySelected":"以 4,441 点赞、1,075 转发与 23 条热评引爆 Bluesky 社区！知名概念插画师「koyorin」为《Marathon》宇宙创作的「SEKIGUCHI GENETICS // THIEF」角色概念图，把冷艳赛博美学、半透明机械义体与先锋平面排版玩到出神入化，绝对是本期最具潮流辨识度的角色设计佳作。","composition":"锋利干练的「侧面回眸 S 型 + 垂直文字切分」时尚刊物构图：左侧一整条薄荷绿竖排英文大字「Sekiguchi Genetics」像海报钢柱般切割边缘，右方角色侧身扭转形成利落 S 曲线，紫色手套指尖轻拈一柄薄荷青战术短刃直指左上角，凌厉侧目牢牢钩住镜头；背后层叠的像素方格、片假名文字与机械剪影进一步强化了科幻品牌广告般的先锋版式。","colorAndLight":"极具未来实验室气质的「薰衣草浅紫（#AE98EC） × 荧光薄荷青（#8CF7D2） × 哑光冷白」潮流撞色：低明度黑皮带与亮红圆环在冷调粉紫青海洋中精准起到「视觉标点」作用；没有传统厚重光影建模，纯靠干净清爽的平涂色块与极其细微的浅灰转折就把白夹克与透明青绿义体区分得清清楚楚。","brushAndStyle":"硬派美日混合矢量感墨线加极克制的「故障色差偏移（Chromatic Shift）」：衣褶转折棱角分明、粗细富有节奏弹性，高光利落干净；最大亮点在于胸腹与大腿外层「半透明薄荷青外壳 + 内部精密电路骨骼线描」的材质设计，以及边缘淡淡的紫红青重影错位，酷感直接拉满。","practiceTip":"1. 练习给科幻/机能风角色设计一处「半透明外壳 + 内部机械线条」局部结构（如手臂护甲、透明背包或小腿外壳），科技高级感瞬间跃升。\n2. 用「纯色浅紫/薄荷绿底 + 竖排巨幅衬线标题 + 轻微像素块装饰」包装一张已有立绘，体验一把商业概念海报排版。"}}],"shareLinks":{"webBaseUrl":"https://rolotopkang.github.io/wei-art-library","issueWebUrl":"https://rolotopkang.github.io/wei-art-library/issues/2026-12-27/","singleFileDriveId":"1k4QsDmhhhiOZvk0GnSDswbt1qMxQzid9","singleFileDriveUrl":"https://drive.google.com/uc?export=download\u0026id=1k4QsDmhhhiOZvk0GnSDswbt1qMxQzid9","singleFileDriveViewUrl":"https://drive.google.com/file/d/1k4QsDmhhhiOZvk0GnSDswbt1qMxQzid9/view","zipDriveId":"1LLmc4rwXgMllcFqydVPxQmytZCh09JRp","zipDriveUrl":"https://drive.google.com/uc?export=download\u0026id=1LLmc4rwXgMllcFqydVPxQmytZCh09JRp","zipDriveViewUrl":"https://drive.google.com/file/d/1LLmc4rwXgMllcFqydVPxQmytZCh09JRp/view","driveFolderUrl":"https://drive.google.com/drive/folders/1gxgQewYMcXbHgW3L7vS53-BvBxxXaDBi","issueDriveFolderUrl":"https://drive.google.com/drive/folders/1WJjA4pPFx7bwfuRrawuu-Rb9U_l4-LqK"}};
+window.__ISSUE_META__ = {"mode":"web","isStandaloneBundle":false,"isWebMode":true,"bundleType":"web","hubRelativePath":"../../index.html","shareBundles":{"singleFile":{"filename":"唯的美术灵感日报_2026-12-27.html","relativePath":"分享包体/唯的美术灵感日报_2026-12-27.html","portablePath":"分享包体/唯的美术灵感日报_2026-12-27.html","sizeBytes":10708293,"sizeLabel":"10.21 MB","driveFileId":"1k4QsDmhhhiOZvk0GnSDswbt1qMxQzid9","driveUrl":"https://drive.google.com/uc?export=download\u0026id=1k4QsDmhhhiOZvk0GnSDswbt1qMxQzid9","driveViewUrl":"https://drive.google.com/file/d/1k4QsDmhhhiOZvk0GnSDswbt1qMxQzid9/view"},"zipArchive":{"filename":"唯的美术灵感日报_2026-12-27_完整原图包.zip","relativePath":"分享包体/唯的美术灵感日报_2026-12-27_完整原图包.zip","portablePath":"分享包体/唯的美术灵感日报_2026-12-27_完整原图包.zip","sizeBytes":109934414,"sizeLabel":"104.84 MB","driveFileId":"1LLmc4rwXgMllcFqydVPxQmytZCh09JRp","driveUrl":"https://drive.google.com/uc?export=download\u0026id=1LLmc4rwXgMllcFqydVPxQmytZCh09JRp","driveViewUrl":"https://drive.google.com/file/d/1LLmc4rwXgMllcFqydVPxQmytZCh09JRp/view"}},"shareLinks":{"webBaseUrl":"https://rolotopkang.github.io/wei-art-library","issueWebUrl":"https://rolotopkang.github.io/wei-art-library/issues/2026-12-27/","singleFileDriveId":"1k4QsDmhhhiOZvk0GnSDswbt1qMxQzid9","singleFileDriveUrl":"https://drive.google.com/uc?export=download\u0026id=1k4QsDmhhhiOZvk0GnSDswbt1qMxQzid9","singleFileDriveViewUrl":"https://drive.google.com/file/d/1k4QsDmhhhiOZvk0GnSDswbt1qMxQzid9/view","zipDriveId":"1LLmc4rwXgMllcFqydVPxQmytZCh09JRp","zipDriveUrl":"https://drive.google.com/uc?export=download\u0026id=1LLmc4rwXgMllcFqydVPxQmytZCh09JRp","zipDriveViewUrl":"https://drive.google.com/file/d/1LLmc4rwXgMllcFqydVPxQmytZCh09JRp/view","driveFolderUrl":"https://drive.google.com/drive/folders/1gxgQewYMcXbHgW3L7vS53-BvBxxXaDBi","issueDriveFolderUrl":"https://drive.google.com/drive/folders/1WJjA4pPFx7bwfuRrawuu-Rb9U_l4-LqK"},"suggestedSingleFileName":"唯的美术灵感日报_2026-12-27.html"};
+</script>
+<script>
+(function () {
+  'use strict';
+
+  const ISSUE = window.__ISSUE_DATA__ || { artworks: [], categories: [] };
+  const META = window.__ISSUE_META__ || { mode: 'local', isStandaloneBundle: false };
+  const ARTWORKS = Array.isArray(ISSUE.artworks) ? ISSUE.artworks : [];
+  const CATEGORIES = Array.isArray(ISSUE.categories) ? ISSUE.categories : [];
+  const CAT_MAP = new Map(CATEGORIES.map((c) => [c.id, c]));
+
+  const STORAGE_THEME = 'wei_art_theme';
+  const STORAGE_FAVS = 'wei_art_favorites_v1';
+  const STORAGE_NOTES = 'wei_art_notes_v1';
+
+  const state = {
+    category: 'all',
+    broadeningOnly: false,
+    favoritesOnly: false,
+    search: '',
+    viewMode: 'sections',
+    favorites: loadJson(STORAGE_FAVS, {}),
+    notes: loadJson(STORAGE_NOTES, {}),
+    filtered: [...ARTWORKS],
+    lightboxIndex: -1,
+    zoom: 1,
+    panX: 0,
+    panY: 0,
+    gridType: 'none',
+    grayscale: false,
+    flipH: false,
+    lbOriginal: false,
+    origLoadToken: 0,
+    lastOpener: null
+  };
+
+  function loadJson(key, fallback) {
+    try {
+      const raw = localStorage.getItem(key);
+      return raw ? JSON.parse(raw) : fallback;
+    } catch (_) {
+      return fallback;
+    }
+  }
+
+  function saveJson(key, value) {
+    try {
+      localStorage.setItem(key, JSON.stringify(value));
+    } catch (_) {}
+  }
+
+  function esc(val) {
+    return String(val ?? '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function safeExternalUrl(url) {
+    if (!url || typeof url !== 'string') return '';
+    const trimmed = url.trim();
+    const low = trimmed.toLowerCase();
+    if (low.startsWith('https://') || low.startsWith('http://')) return trimmed;
+    return '';
+  }
+
+  function encodeRelativePath(relPath) {
+    if (!relPath) return '';
+    if (/^(data:|https?:|blob:)/i.test(relPath)) return relPath;
+    return relPath.replace(/\\/g, '/').split('/').map((seg) => {
+      if (seg === '.' || seg === '..') return seg;
+      return encodeURIComponent(seg);
+    }).join('/');
+  }
+
+  function getDriveImageUrls(img) {
+    if (!img) return {};
+    const id = img.driveFileId || '';
+    return {
+      driveUrl: img.driveUrl || (id ? 'https://lh3.googleusercontent.com/d/' + encodeURIComponent(id) + '=s0' : ''),
+      driveThumbUrl: img.driveThumbUrl || (id ? 'https://lh3.googleusercontent.com/d/' + encodeURIComponent(id) + '=w1200' : ''),
+      driveFallbackUrl: img.driveFallbackUrl || (id ? 'https://drive.google.com/thumbnail?id=' + encodeURIComponent(id) + '&sz=w2400' : ''),
+      driveViewUrl: img.driveViewUrl || (id ? 'https://drive.google.com/file/d/' + encodeURIComponent(id) + '/view' : '')
+    };
+  }
+
+  function resolveImageSrc(art, opts) {
+    const forLightbox = Boolean(opts && opts.forLightbox);
+    const preferOriginal = Boolean(opts && opts.original);
+    if (!art || !art.image) return '';
+    if (META.mode === 'single-file') {
+      return art.image.dataUri || encodeRelativePath(art.image.localPath || '');
+    }
+    if (META.mode === 'web') {
+      const d = getDriveImageUrls(art.image);
+      if (forLightbox && preferOriginal) {
+        return d.driveUrl || d.driveFallbackUrl || d.driveThumbUrl || encodeRelativePath(art.image.localPath || '');
+      }
+      return d.driveThumbUrl || d.driveUrl || d.driveFallbackUrl || encodeRelativePath(art.image.localPath || '');
+    }
+    if (art.image.dataUri) return art.image.dataUri;
+    return encodeRelativePath(art.image.localPath || '');
+  }
+
+  function resolveImageFallbackSrc(art, opts) {
+    if (!art || !art.image || META.mode !== 'web') return '';
+    const d = getDriveImageUrls(art.image);
+    const primary = resolveImageSrc(art, opts);
+    if (d.driveFallbackUrl && d.driveFallbackUrl !== primary) return d.driveFallbackUrl;
+    if (d.driveUrl && d.driveUrl !== primary) return d.driveUrl;
+    return '';
+  }
+
+  function formatNumber(n) {
+    if (typeof n !== 'number' || Number.isNaN(n)) return null;
+    if (n >= 10000) return (n / 10000).toFixed(n >= 100000 ? 1 : 2).replace(/\.0+$/, '') + '万';
+    if (n >= 1000) return (n / 1000).toFixed(1).replace(/\.0$/, '') + 'k';
+    return String(n);
+  }
+
+  function primaryMetricText(art) {
+    const m = art.metrics || {};
+    if (m.highlightBadge) return m.highlightBadge;
+    if (art.category === 'discussion' && m.comments) return formatNumber(m.comments) + ' 讨论';
+    if (m.bookmarks) return formatNumber(m.bookmarks) + ' 收藏';
+    if (m.likes) return formatNumber(m.likes) + ' 赞';
+    if (m.views) return formatNumber(m.views) + ' 浏览';
+    return art.platform || '';
+  }
+
+  let toastTimer = null;
+  function showToast(msg) {
+    const el = document.getElementById('toast');
+    if (!el) return;
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove('show'), 2400);
+  }
+
+  async function copyText(text, successMsg) {
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(text);
+        showToast(successMsg);
+        return true;
+      }
+    } catch (_) {}
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast(successMsg);
+      return true;
+    } catch (_) {
+      showToast('复制失败，请手动选中复制');
+      return false;
+    }
+  }
+
+  /* ---- Theme Management ---- */
+  function applyTheme(theme) {
+    const normalized = theme === 'light' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', normalized);
+    try { localStorage.setItem(STORAGE_THEME, normalized); } catch (_) {}
+
+    const iconEl = document.getElementById('theme-icon');
+    const labelEl = document.getElementById('theme-label');
+    if (normalized === 'dark') {
+      iconEl.innerHTML = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>';
+      labelEl.textContent = '纸张模式';
+    } else {
+      iconEl.innerHTML = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>';
+      labelEl.textContent = '暗室画廊';
+    }
+  }
+
+  /* ---- Masthead & Topbar Init ---- */
+  function initHeader() {
+    const vol = String(ISSUE.issueNumber ?? 1).padStart(2, '0');
+    document.getElementById('topbar-title').textContent = ISSUE.title || '唯的美术灵感日报';
+    document.getElementById('topbar-meta').textContent = 'Vol.' + vol + ' · ' + (ISSUE.issueDate || '');
+    document.getElementById('hero-kicker').textContent = 'ISSUE VOL.' + vol + ' · ' + (ISSUE.issueDate || '') + ' · DAILY ART DIGEST';
+    document.getElementById('hero-title').textContent = ISSUE.title || '唯的美术灵感日报';
+    document.getElementById('hero-subtitle').textContent = ISSUE.subtitle || '每日精选高讨论度、高人气值与独特风格画作，陪你系统拉片与积累审美。';
+    document.getElementById('hero-summary').textContent = ISSUE.curatorSummary || '';
+
+    const animeCount = ARTWORKS.filter((a) => a.scope !== 'broadening').length;
+    const broadCount = ARTWORKS.filter((a) => a.scope === 'broadening').length;
+    document.getElementById('hero-count-pill').textContent =
+      ARTWORKS.length + ' 幅 · 二次元 ' + animeCount + ' / 拓展 ' + broadCount;
+
+    const slot = document.getElementById('hub-or-bundle-slot');
+    if (!META.isStandaloneBundle && META.hubRelativePath) {
+      slot.innerHTML =
+        '<a class="hub-back-link" href="' + esc(META.hubRelativePath) + '">' +
+        '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>' +
+        '<span>总览库</span></a>';
+    } else if (META.bundleType === 'single-file') {
+      slot.innerHTML = '<span class="bundle-pill">独立单文件离线版</span>';
+    } else {
+      slot.innerHTML = '<span class="bundle-pill">完整原图离线版</span>';
+    }
+
+    document.getElementById('footer-edition').textContent =
+      (ISSUE.title || '唯的美术灵感日报') + ' · Vol.' + vol + ' · ' + (ISSUE.issueDate || '') +
+      (META.isStandaloneBundle ? ' · 独立分享包' : (META.mode === 'web' ? ' · 在线画廊版' : ' · 馆藏画册版'));
+  }
+
+  /* ---- Category Tabs ---- */
+  function renderCategoryTabs() {
+    const container = document.getElementById('category-tabs');
+    const items = [
+      { id: 'all', name: '全部作品', count: ARTWORKS.length },
+      ...CATEGORIES.map((c) => ({
+        id: c.id,
+        name: c.name,
+        count: ARTWORKS.filter((a) => a.category === c.id).length
+      }))
+    ];
+
+    container.innerHTML = items.map((item) => {
+      const active = state.category === item.id;
+      return '<button class="filter-tab" type="button" role="tab" data-cat="' + esc(item.id) + '" aria-selected="' + active + '">' +
+        '<span>' + esc(item.name) + '</span>' +
+        '<span class="tab-count">' + item.count + '</span>' +
+        '</button>';
+    }).join('');
+  }
+
+  function updateFavCounter() {
+    const count = ARTWORKS.filter((a) => state.favorites[a.id]).length;
+    const badge = document.getElementById('fav-count-badge');
+    if (badge) badge.textContent = String(count);
+  }
+
+  /* ---- Filtering Logic ---- */
+  function computeFiltered() {
+    const q = state.search.trim().toLowerCase();
+    return ARTWORKS.filter((art) => {
+      if (state.category !== 'all' && art.category !== state.category) return false;
+      if (state.broadeningOnly && art.scope !== 'broadening') return false;
+      if (state.favoritesOnly && !state.favorites[art.id]) return false;
+      if (q) {
+        const notes = art.studyNotes || {};
+        const haystack = [
+          art.title,
+          art.artist && art.artist.name,
+          art.artist && art.artist.handle,
+          art.platform,
+          (art.tags || []).join(' '),
+          notes.whySelected,
+          notes.composition,
+          notes.colorAndLight,
+          notes.brushAndStyle,
+          notes.practiceTip,
+          state.notes[art.id] || ''
+        ].join(' ').toLowerCase();
+        if (!haystack.includes(q)) return false;
+      }
+      return true;
+    });
+  }
+
+  function getColumnCount() {
+    const w = window.innerWidth;
+    if (w >= 1120) return 3;
+    if (w >= 680) return 2;
+    return 1;
+  }
+
+  function buildCardHtml(art, indexInFiltered) {
+    const cat = CAT_MAP.get(art.category);
+    const catName = cat ? cat.name : art.category;
+    const isFav = Boolean(state.favorites[art.id]);
+    const hasNote = Boolean((state.notes[art.id] || '').trim());
+    const imgSrc = resolveImageSrc(art, { forLightbox: false });
+    const imgFallback = resolveImageFallbackSrc(art, { forLightbox: false });
+    const w = (art.image && art.image.width) || 1200;
+    const h = (art.image && art.image.height) || 1500;
+    const palette = Array.isArray(art.palette) ? art.palette.slice(0, 5) : [];
+    const tags = Array.isArray(art.tags) ? art.tags.slice(0, 3) : [];
+    const rankStr = '#' + String(art.rankInCategory || (indexInFiltered + 1)).padStart(2, '0');
+    const scopeLabel = art.scope === 'broadening' ? '拓展视野' : '二次元';
+    const scopeClass = art.scope === 'broadening' ? 'pill-broadening' : 'pill-anime';
+    const whySnippet = (art.studyNotes && art.studyNotes.whySelected) || '';
+
+    const swatchesHtml = palette.map((hex) =>
+      '<button type="button" class="palette-cell" data-copy-hex="' + esc(hex) + '" style="background:' + esc(hex) + ';" title="点击复制色值 ' + esc(hex) + '" aria-label="复制颜色 ' + esc(hex) + '"></button>'
+    ).join('');
+
+    const tagsHtml = tags.map((t) => '<span class="art-tag">' + esc(t) + '</span>').join('');
+
+    return (
+      '<article class="art-card" data-open-id="' + esc(art.id) + '" tabindex="0" role="button" aria-label="打开拉片灯箱查看：' + esc(art.title) + '">' +
+        '<div class="art-frame" style="aspect-ratio:' + w + '/' + h + ';">' +
+          '<img src="' + esc(imgSrc) + '"' + (imgFallback ? ' data-fallback-src="' + esc(imgFallback) + '"' : '') + ' referrerpolicy="no-referrer" alt="' + esc(art.title + ' — ' + ((art.artist && art.artist.name) || '')) + '" width="' + w + '" height="' + h + '" loading="lazy" decoding="async">' +
+          '<div class="art-overlay-top">' +
+            '<span class="rank-stamp">' + esc(rankStr) + '</span>' +
+            '<button type="button" class="card-fav-btn" data-fav-id="' + esc(art.id) + '" aria-pressed="' + isFav + '" aria-label="' + (isFav ? '取消收藏' : '收藏该作品') + '">' +
+              '<svg viewBox="0 0 24 24" fill="' + (isFav ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+                '<path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>' +
+              '</svg>' +
+            '</button>' +
+          '</div>' +
+          '<span class="art-study-cue" aria-hidden="true">' +
+            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>' +
+            '拉片研究' +
+          '</span>' +
+        '</div>' +
+        '<div class="art-body">' +
+          '<div class="art-meta-badges">' +
+            '<span class="pill pill-cat">' + esc(catName) + '</span>' +
+            '<span class="pill ' + scopeClass + '">' + scopeLabel + '</span>' +
+            '<span class="pill pill-platform">' + esc(art.platform || '') + '</span>' +
+            (hasNote ? '<span class="pill pill-note-dot">已记笔记</span>' : '') +
+          '</div>' +
+          '<h3 class="art-title">' + esc(art.title) + '</h3>' +
+          '<div class="art-artist-row">' +
+            '<span class="art-artist-name">' + esc((art.artist && art.artist.name) || '佚名画师') + '</span>' +
+            '<span class="art-metric-chip">' + esc(primaryMetricText(art)) + '</span>' +
+          '</div>' +
+          (palette.length ? '<div class="palette-strip" aria-label="主色调色板">' + swatchesHtml + '</div>' : '') +
+          (tags.length ? '<div class="art-tags">' + tagsHtml + '</div>' : '') +
+          (whySnippet ? '<p class="art-snippet">' + esc(whySnippet) + '</p>' : '') +
+        '</div>' +
+      '</article>'
+    );
+  }
+
+  function buildBalancedMasonryHtml(list) {
+    const cols = getColumnCount();
+    const buckets = Array.from({ length: cols }, () => ({ estHeight: 0, html: [] }));
+
+    list.forEach((art, idx) => {
+      const w = (art.image && art.image.width) || 1200;
+      const h = (art.image && art.image.height) || 1500;
+      const aspectRatioHeight = Math.max(0.45, Math.min(2.2, h / Math.max(1, w)));
+      let shortest = 0;
+      for (let i = 1; i < cols; i++) {
+        if (buckets[i].estHeight < buckets[shortest].estHeight) shortest = i;
+      }
+      buckets[shortest].html.push(buildCardHtml(art, idx));
+      // Image normalized height + approx card body height (~0.52 column-width units)
+      buckets[shortest].estHeight += aspectRatioHeight + 0.52;
+    });
+
+    return '<div class="masonry-grid">' +
+      buckets.map((b) => '<div class="masonry-column">' + b.html.join('') + '</div>').join('') +
+      '</div>';
+  }
+
+  function renderStatusBar() {
+    const statusEl = document.getElementById('result-status');
+    statusEl.textContent = '当前展示 ' + state.filtered.length + ' / ' + ARTWORKS.length + ' 幅作品';
+
+    const chips = [];
+    if (state.category !== 'all') {
+      const cat = CAT_MAP.get(state.category);
+      chips.push({ label: '方向：' + (cat ? cat.name : state.category), key: 'category' });
+    }
+    if (state.broadeningOnly) chips.push({ label: '仅看拓展视野', key: 'broadening' });
+    if (state.favoritesOnly) chips.push({ label: '仅看收藏夹', key: 'favorites' });
+    if (state.search.trim()) chips.push({ label: '搜索：' + state.search.trim(), key: 'search' });
+
+    const wrap = document.getElementById('active-filter-chips');
+    if (!chips.length) {
+      wrap.innerHTML = '';
+      return;
+    }
+
+    wrap.innerHTML = chips.map((c) =>
+      '<span class="active-chip">' + esc(c.label) +
+      '<button type="button" data-clear-filter="' + c.key + '" aria-label="清除 ' + esc(c.label) + '">×</button></span>'
+    ).join('') + '<button type="button" class="toggle-pill" data-clear-filter="all">重置筛选</button>';
+  }
+
+  function renderGallery() {
+    state.filtered = computeFiltered();
+    renderStatusBar();
+    updateFavCounter();
+
+    const root = document.getElementById('gallery-root');
+    if (state.filtered.length === 0) {
+      root.innerHTML =
+        '<div class="empty-state">' +
+          '<h3>当前筛选条件下暂无画作</h3>' +
+          '<p>尝试切换方向标签、清除关键词或关闭“仅看收藏”筛选。</p>' +
+          '<button type="button" class="btn btn-primary" data-clear-filter="all">显示全部 ' + ARTWORKS.length + ' 幅作品</button>' +
+        '</div>';
+      return;
+    }
+
+    const useSectionView = state.viewMode === 'sections';
+    if (!useSectionView) {
+      root.innerHTML = '<section class="chapter-block">' + buildBalancedMasonryHtml(state.filtered) + '</section>';
+      return;
+    }
+
+    const visibleCategories = state.category === 'all'
+      ? CATEGORIES
+      : CATEGORIES.filter((c) => c.id === state.category);
+
+    const htmlParts = [];
+    visibleCategories.forEach((cat, idx) => {
+      const list = state.filtered.filter((a) => a.category === cat.id);
+      if (list.length === 0) return;
+      const chapterNum = String(idx + 1).padStart(2, '0');
+      htmlParts.push(
+        '<section class="chapter-block" aria-labelledby="chapter-' + esc(cat.id) + '">' +
+          '<div class="chapter-header">' +
+            '<div class="chapter-title-wrap">' +
+              '<span class="chapter-index">TRACK ' + chapterNum + '</span>' +
+              '<h2 class="chapter-name" id="chapter-' + esc(cat.id) + '">' + esc(cat.name) + '</h2>' +
+              '<span class="chapter-en">' + esc(cat.enName || '') + '</span>' +
+            '</div>' +
+            '<p class="chapter-desc">' + esc(cat.description || '') + '</p>' +
+          '</div>' +
+          buildBalancedMasonryHtml(list) +
+        '</section>'
+      );
+    });
+
+    root.innerHTML = htmlParts.join('');
+  }
+
+  /* ---- Composition Overlay SVG Builder ---- */
+  function buildGridSvg(type) {
+    if (type === 'none') return '';
+
+    // Dual-stroke helper (dark halo + bright hairline) ensures crisp visibility on light & dark art
+    function line(x1, y1, x2, y2, dash) {
+      const d = dash ? ' stroke-dasharray="' + dash + '"' : '';
+      return '<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="rgba(0,0,0,0.68)" stroke-width="2.2" vector-effect="non-scaling-stroke"' + d + '/>' +
+             '<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="rgba(255,248,232,0.94)" stroke-width="1.0" vector-effect="non-scaling-stroke"' + d + '/>';
+    }
+    function dot(cx, cy) {
+      return '<circle cx="' + cx + '" cy="' + cy + '" r="1.45" fill="rgba(217,107,67,0.95)" stroke="rgba(255,255,255,0.95)" stroke-width="1.2" vector-effect="non-scaling-stroke"/>';
+    }
+
+    if (type === 'thirds') {
+      const a = '33.333', b = '66.666';
+      return [
+        line(a, 0, a, 100), line(b, 0, b, 100),
+        line(0, a, 100, a), line(0, b, 100, b),
+        dot(a, a), dot(b, a), dot(a, b), dot(b, b)
+      ].join('');
+    }
+    if (type === 'baroque') {
+      return [
+        line(0, 100, 100, 0),
+        line(0, 0, 100, 100),
+        line(0, 0, 50, 100, '6 5'),
+        line(100, 100, 50, 0, '6 5'),
+        line(100, 0, 50, 100, '6 5'),
+        line(0, 100, 50, 0, '6 5'),
+        dot(50, 50)
+      ].join('');
+    }
+    if (type === 'golden') {
+      const p1 = '38.197', p2 = '61.803';
+      return [
+        line(p1, 0, p1, 100), line(p2, 0, p2, 100),
+        line(0, p1, 100, p1), line(0, p2, 100, p2),
+        dot(p1, p1), dot(p2, p1), dot(p1, p2), dot(p2, p2),
+        '<path d="M 0 100 Q 0 0 61.803 0 Q 100 0 100 38.197 Q 100 61.803 76.4 61.803 Q 61.803 61.803 61.803 47.2" fill="none" stroke="rgba(0,0,0,0.60)" stroke-width="2.6" vector-effect="non-scaling-stroke"/>',
+        '<path d="M 0 100 Q 0 0 61.803 0 Q 100 0 100 38.197 Q 100 61.803 76.4 61.803 Q 61.803 61.803 61.803 47.2" fill="none" stroke="rgba(235,112,68,0.94)" stroke-width="1.4" vector-effect="non-scaling-stroke"/>'
+      ].join('');
+    }
+    if (type === 'crosshair') {
+      return [
+        line(50, 0, 50, 100),
+        line(0, 50, 100, 50),
+        line(50, 0, 100, 50, '6 5'),
+        line(100, 50, 50, 100, '6 5'),
+        line(50, 100, 0, 50, '6 5'),
+        line(0, 50, 50, 0, '6 5'),
+        dot(50, 50)
+      ].join('');
+    }
+    return '';
+  }
+
+  /* ---- Lightbox Studio Controls ---- */
+  function applyCanvasTransform() {
+    const layer = document.getElementById('lb-transform-layer');
+    const flipScale = state.flipH ? -1 : 1;
+    layer.style.transform =
+      'translate(' + state.panX.toFixed(1) + 'px, ' + state.panY.toFixed(1) + 'px) scale(' + (state.zoom * flipScale).toFixed(3) + ', ' + state.zoom.toFixed(3) + ')';
+    document.getElementById('lb-zoom-reset').textContent = Math.round(state.zoom * 100) + '%';
+  }
+
+  function resetCanvasView() {
+    state.zoom = 1;
+    state.panX = 0;
+    state.panY = 0;
+    applyCanvasTransform();
+  }
+
+  function syncToolbarControls() {
+    const wrap = document.getElementById('lb-artwork-wrap');
+    wrap.classList.toggle('grayscale', state.grayscale);
+
+    const grayBtn = document.getElementById('lb-grayscale');
+    grayBtn.setAttribute('aria-pressed', String(state.grayscale));
+
+    const flipBtn = document.getElementById('lb-flip');
+    flipBtn.setAttribute('aria-pressed', String(state.flipH));
+
+    const origBtn = document.getElementById('lb-original');
+    if (origBtn) {
+      if (META.mode === 'web') {
+        origBtn.style.display = '';
+        origBtn.setAttribute('aria-pressed', String(state.lbOriginal));
+        origBtn.classList.toggle('active', state.lbOriginal);
+      } else {
+        origBtn.style.display = 'none';
+      }
+    }
+
+    document.querySelectorAll('#lb-grid-group [data-grid]').forEach((btn) => {
+      btn.setAttribute('aria-pressed', String(btn.getAttribute('data-grid') === state.gridType));
+    });
+
+    document.getElementById('lb-grid-overlay').innerHTML = buildGridSvg(state.gridType);
+    applyCanvasTransform();
+  }
+
+  function getArtDimText(art) {
+    return (art && art.image && art.image.width && art.image.height)
+      ? (art.image.width + ' × ' + art.image.height + ' px')
+      : '';
+  }
+
+  function updateLightboxResBadge(art, qualityState) {
+    const badge = document.getElementById('lb-res-badge');
+    if (!badge || !art) return;
+    const dimText = getArtDimText(art);
+    if (META.mode !== 'web') {
+      badge.className = 'pill pill-res';
+      badge.textContent = dimText ? (META.mode === 'single-file' ? dimText : (dimText + ' · 原图')) : '';
+      return;
+    }
+    if (qualityState === 'original') {
+      badge.className = 'pill pill-res';
+      badge.textContent = dimText ? (dimText + ' · 原画') : '无损原画';
+      badge.title = '当前为无损原画，点击切回快速版';
+    } else if (qualityState === 'loading') {
+      badge.className = 'pill pill-res-fast';
+      badge.textContent = dimText ? ('正在加载原画 · ' + dimText) : '正在加载原画…';
+      badge.title = '正在后台加载无损原画，点击取消并切回快速版';
+    } else {
+      badge.className = 'pill pill-res-fast';
+      badge.textContent = dimText ? ('快速版 · 原图 ' + dimText) : '快速版';
+      badge.title = '当前为快速预览版，点击切换无损原画';
+    }
+  }
+
+  function hideLightboxLoadingPill() {
+    const loadPill = document.getElementById('lb-loading-pill');
+    const wrapEl = document.getElementById('lb-artwork-wrap');
+    if (loadPill) loadPill.classList.remove('visible');
+    if (wrapEl) wrapEl.classList.remove('loading');
+  }
+
+  function applyLightboxImageQuality(art, opts) {
+    if (!art) return;
+    const resetToFastFirst = Boolean(opts && opts.resetToFastFirst);
+    const imgEl = document.getElementById('lb-image');
+    const loadPill = document.getElementById('lb-loading-pill');
+    const loadText = document.getElementById('lb-loading-text');
+    const dimText = getArtDimText(art);
+    const token = ++state.origLoadToken;
+
+    if (META.mode !== 'web') {
+      hideLightboxLoadingPill();
+      imgEl.dataset.fallbackApplied = '';
+      delete imgEl.dataset.fallbackSrc;
+      imgEl.src = resolveImageSrc(art, { forLightbox: true });
+      updateLightboxResBadge(art, 'original');
+      return;
+    }
+
+    const fastSrc = resolveImageSrc(art, { forLightbox: true, original: false });
+    const origSrc = resolveImageSrc(art, { forLightbox: true, original: true });
+    const fastFallback = resolveImageFallbackSrc(art, { forLightbox: true, original: false });
+    const origFallback = resolveImageFallbackSrc(art, { forLightbox: true, original: true });
+
+    // Fast mode (default OFF): instant cached =w1200 image, cancel any pending original preload
+    if (!state.lbOriginal) {
+      hideLightboxLoadingPill();
+      imgEl.dataset.fallbackApplied = '';
+      if (fastFallback) imgEl.dataset.fallbackSrc = fastFallback;
+      else delete imgEl.dataset.fallbackSrc;
+      if (imgEl.src !== fastSrc) imgEl.src = fastSrc;
+      updateLightboxResBadge(art, 'fast');
+      return;
+    }
+
+    // Original mode ON: show cached fast version immediately on slide switch so canvas is never blank
+    if (resetToFastFirst && fastSrc && imgEl.src !== origSrc) {
+      imgEl.dataset.fallbackApplied = '';
+      if (fastFallback) imgEl.dataset.fallbackSrc = fastFallback;
+      else delete imgEl.dataset.fallbackSrc;
+      if (imgEl.src !== fastSrc) imgEl.src = fastSrc;
+    }
+
+    // Already displaying exact original
+    if (imgEl.src === origSrc && imgEl.complete && imgEl.naturalWidth > 0) {
+      hideLightboxLoadingPill();
+      updateLightboxResBadge(art, 'original');
+      return;
+    }
+
+    // Seamless zero-flash background preload of lossless =s0 original
+    if (loadText) loadText.textContent = dimText ? ('正在加载原画 ' + dimText + '…') : '正在加载原画…';
+    if (loadPill) loadPill.classList.add('visible');
+    updateLightboxResBadge(art, 'loading');
+
+    const swapInOriginal = (loadedUrl) => {
+      if (token !== state.origLoadToken) return;
+      const curArt = state.filtered[state.lightboxIndex];
+      if (!curArt || curArt.id !== art.id || !state.lbOriginal) return;
+      imgEl.dataset.fallbackApplied = '';
+      if (origFallback && origFallback !== loadedUrl) imgEl.dataset.fallbackSrc = origFallback;
+      else delete imgEl.dataset.fallbackSrc;
+      imgEl.src = loadedUrl;
+      hideLightboxLoadingPill();
+      updateLightboxResBadge(art, 'original');
+    };
+
+    const preloader = new Image();
+    preloader.referrerPolicy = 'no-referrer';
+    preloader.onload = () => swapInOriginal(origSrc);
+    preloader.onerror = () => {
+      if (token !== state.origLoadToken) return;
+      if (origFallback && origFallback !== origSrc) {
+        const fbLoader = new Image();
+        fbLoader.referrerPolicy = 'no-referrer';
+        fbLoader.onload = () => swapInOriginal(origFallback);
+        fbLoader.onerror = () => {
+          if (token !== state.origLoadToken) return;
+          hideLightboxLoadingPill();
+          updateLightboxResBadge(art, 'fast');
+          showToast('原画加载失败，已保持快速预览版');
+        };
+        fbLoader.src = origFallback;
+      } else {
+        hideLightboxLoadingPill();
+        updateLightboxResBadge(art, 'fast');
+        showToast('原画加载失败，已保持快速预览版');
+      }
+    };
+    preloader.src = origSrc;
+  }
+
+  function toggleLightboxOriginal() {
+    if (META.mode !== 'web') return;
+    state.lbOriginal = !state.lbOriginal;
+    syncToolbarControls();
+    const art = state.filtered[state.lightboxIndex];
+    if (art) {
+      applyLightboxImageQuality(art, { resetToFastFirst: false });
+    }
+  }
+
+  function renderLightboxContent() {
+    const art = state.filtered[state.lightboxIndex];
+    if (!art) return;
+
+    const imgEl = document.getElementById('lb-image');
+    const dimText = getArtDimText(art);
+    imgEl.alt = art.title + ' — ' + ((art.artist && art.artist.name) || '');
+
+    document.getElementById('lb-counter').textContent =
+      String(state.lightboxIndex + 1).padStart(2, '0') + ' / ' + String(state.filtered.length).padStart(2, '0');
+
+    const isFav = Boolean(state.favorites[art.id]);
+    const favBtn = document.getElementById('lb-fav-btn');
+    favBtn.setAttribute('aria-pressed', String(isFav));
+    favBtn.classList.toggle('btn-primary', isFav);
+    document.getElementById('lb-fav-text').textContent = isFav ? '已收藏' : '收藏';
+
+    const cat = CAT_MAP.get(art.category);
+    const catName = cat ? cat.name : art.category;
+    const scopeLabel = art.scope === 'broadening' ? '拓展视野' : '二次元';
+    const scopeClass = art.scope === 'broadening' ? 'pill-broadening' : 'pill-anime';
+    const m = art.metrics || {};
+    const metricEntries = [
+      { label: '点赞', val: formatNumber(m.likes) },
+      { label: '收藏', val: formatNumber(m.bookmarks) },
+      { label: '浏览', val: formatNumber(m.views) },
+      { label: '评论/讨论', val: formatNumber(m.comments) }
+    ].filter((x) => x.val !== null);
+
+    const palette = Array.isArray(art.palette) ? art.palette.slice(0, 5) : [];
+    const notes = art.studyNotes || {};
+    const resBadgeHtml = META.mode === 'web'
+      ? '<button type="button" id="lb-res-badge" class="pill pill-res-fast" data-toggle-original="1"></button>'
+      : (dimText ? '<span id="lb-res-badge" class="pill pill-res">' + esc(META.mode === 'single-file' ? dimText : (dimText + ' · 原图')) + '</span>' : '');
+
+    const artistUrl = safeExternalUrl(art.artist && art.artist.profileUrl);
+    const sourceUrl = safeExternalUrl(art.sourceUrl);
+    const savedPersonalNote = state.notes[art.id] || '';
+
+    const studyItems = [
+      { key: 'whySelected', label: '入选理由', icon: '<path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/>', cls: '' },
+      { key: 'composition', label: '构图与镜头拆解', icon: '<rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/><line x1="15" y1="3" x2="15" y2="21"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/>', cls: '' },
+      { key: 'colorAndLight', label: '色彩与光影关系', icon: '<circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>', cls: '' },
+      { key: 'brushAndStyle', label: '笔触、线条与风格语言', icon: '<path d="M18.37 2.63L14 7l-1.59-1.59a2 2 0 0 0-2.82 0L8 7l9 9 1.59-1.59a2 2 0 0 0 0-2.82L17 10l4.37-4.37a2.12 2.12 0 1 0-3-3z"/><path d="M9 8c-2 3-4 3.5-7 4l8 10c2-1 6-5 6-7"/>', cls: '' },
+      { key: 'practiceTip', label: '临摹与专项练习建议', icon: '<path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>', cls: 'practice' }
+    ].filter((item) => notes[item.key]);
+
+    const scroll = document.getElementById('lb-info-scroll');
+    scroll.scrollTop = 0;
+    scroll.innerHTML =
+      '<div>' +
+        '<div class="art-meta-badges" style="margin-bottom:8px;">' +
+          '<span class="pill pill-cat">' + esc(catName) + ' · No.' + String(art.rankInCategory || 1).padStart(2, '0') + '</span>' +
+          '<span class="pill ' + scopeClass + '">' + scopeLabel + '</span>' +
+          '<span class="pill pill-platform">' + esc(art.platform || '') + '</span>' +
+          resBadgeHtml +
+        '</div>' +
+        '<h2 id="lb-title" class="lb-title">' + esc(art.title) + '</h2>' +
+      '</div>' +
+
+      '<div class="lb-artist-card">' +
+        '<div class="lb-artist-meta">' +
+          '<div class="lb-artist-main">' + esc((art.artist && art.artist.name) || '佚名画师') + '</div>' +
+          '<div class="lb-artist-sub">' + esc([(art.artist && art.artist.handle) || '', art.publishedAt || '', dimText].filter(Boolean).join(' · ')) + '</div>' +
+        '</div>' +
+        (artistUrl ? '<a class="btn" href="' + esc(artistUrl) + '" target="_blank" rel="noopener noreferrer" style="min-height:30px;padding:0 10px;font-size:0.76rem;text-decoration:none;">画师主页</a>' : '') +
+      '</div>' +
+
+      (m.highlightBadge ? '<div class="lb-highlight-banner">' + esc(m.highlightBadge) + '</div>' : '') +
+
+      (metricEntries.length
+        ? '<div class="lb-metrics-grid">' +
+            metricEntries.map((me) =>
+              '<div class="lb-metric-box"><div class="lb-metric-val">' + esc(me.val) + '</div><div class="lb-metric-lbl">' + esc(me.label) + '</div></div>'
+            ).join('') +
+          '</div>'
+        : '') +
+
+      (palette.length
+        ? '<div>' +
+            '<h3 class="lb-section-heading"><span>主色调色板 · COLOR PALETTE</span><span>点击复制色值</span></h3>' +
+            '<div class="lb-swatches">' +
+              palette.map((hex) =>
+                '<button type="button" class="lb-swatch-btn" data-copy-hex="' + esc(hex) + '" aria-label="复制色值 ' + esc(hex) + '">' +
+                  '<span class="lb-swatch-color" style="background:' + esc(hex) + ';"></span>' +
+                  '<span class="lb-swatch-hex">' + esc(hex.toUpperCase()) + '</span>' +
+                '</button>'
+              ).join('') +
+            '</div>' +
+          '</div>'
+        : '') +
+
+      '<div>' +
+        '<h3 class="lb-section-heading"><span>美术生拉片拆解 · ART STUDY NOTES</span></h3>' +
+        '<div class="study-cards">' +
+          studyItems.map((si) =>
+            '<div class="study-card ' + si.cls + '">' +
+              '<div class="study-card-title">' +
+                '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + si.icon + '</svg>' +
+                '<span>' + si.label + '</span>' +
+              '</div>' +
+              '<p class="study-card-body">' + esc(notes[si.key]) + '</p>' +
+            '</div>'
+          ).join('') +
+        '</div>' +
+      '</div>' +
+
+      (Array.isArray(art.tags) && art.tags.length
+        ? '<div>' +
+            '<h3 class="lb-section-heading"><span>风格与技法标签 · TAGS</span></h3>' +
+            '<div class="lb-tags-wrap">' +
+              art.tags.map((tag) => '<button type="button" class="lb-tag-btn" data-filter-tag="' + esc(tag) + '">#' + esc(tag) + '</button>').join('') +
+            '</div>' +
+          '</div>'
+        : '') +
+
+      '<div>' +
+        '<label class="note-box-label" for="lb-personal-note">' +
+          '<span>我的拉片笔记</span>' +
+          '<span id="lb-note-saved" class="note-saved-hint">' + (savedPersonalNote ? '已保存至本机' : '输入自动保存') + '</span>' +
+        '</label>' +
+        '<textarea id="lb-personal-note" class="personal-note-input" placeholder="记下你观察到的透视规律、配色思路、笔刷质感或临摹打卡计划…">' + esc(savedPersonalNote) + '</textarea>' +
+      '</div>';
+
+    const driveInfo = getDriveImageUrls(art.image);
+    const driveOriginalUrl = safeExternalUrl(driveInfo.driveViewUrl || (META.mode === 'web' ? driveInfo.driveUrl : ''));
+    const footer = document.getElementById('lb-links-footer');
+    footer.innerHTML =
+      (sourceUrl
+        ? '<a class="btn btn-primary" href="' + esc(sourceUrl) + '" target="_blank" rel="noopener noreferrer">前往原帖查看 ↗</a>'
+        : '<span class="btn" style="opacity:0.55;pointer-events:none;">暂无原帖链接</span>') +
+      (artistUrl
+        ? '<a class="btn" href="' + esc(artistUrl) + '" target="_blank" rel="noopener noreferrer">画师主页 ↗</a>'
+        : '') +
+      (driveOriginalUrl
+        ? '<a class="btn" href="' + esc(driveOriginalUrl) + '" target="_blank" rel="noopener noreferrer">打开 Drive 原图 ↗</a>'
+        : '');
+
+    const noteEl = document.getElementById('lb-personal-note');
+    noteEl.addEventListener('input', () => {
+      const val = noteEl.value;
+      if (val.trim()) state.notes[art.id] = val;
+      else delete state.notes[art.id];
+      saveJson(STORAGE_NOTES, state.notes);
+      document.getElementById('lb-note-saved').textContent = '已自动保存 · ' + new Date().toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit' });
+    });
+
+    resetCanvasView();
+    syncToolbarControls();
+    applyLightboxImageQuality(art, { resetToFastFirst: true });
+  }
+
+  function openLightboxById(artId, openerEl) {
+    const idx = state.filtered.findIndex((a) => a.id === artId);
+    if (idx < 0) return;
+    state.lightboxIndex = idx;
+    state.lastOpener = openerEl || document.activeElement;
+    const modal = document.getElementById('lightbox');
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('modal-open');
+    renderLightboxContent();
+    document.getElementById('lb-close').focus();
+  }
+
+  function closeLightbox() {
+    const modal = document.getElementById('lightbox');
+    if (!modal.classList.contains('open')) return;
+    state.origLoadToken++;
+    hideLightboxLoadingPill();
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('modal-open');
+    state.lightboxIndex = -1;
+    renderGallery();
+    if (state.lastOpener && typeof state.lastOpener.focus === 'function') {
+      state.lastOpener.focus();
+    }
+  }
+
+  function stepLightbox(delta) {
+    if (state.lightboxIndex < 0 || state.filtered.length === 0) return;
+    state.lightboxIndex = (state.lightboxIndex + delta + state.filtered.length) % state.filtered.length;
+    renderLightboxContent();
+  }
+
+  /* ---- Share Modal ---- */
+  function buildShareSummaryText() {
+    const vol = String(ISSUE.issueNumber ?? 1).padStart(2, '0');
+    const lines = [
+      '【' + (ISSUE.title || '唯的美术灵感日报') + ' · Vol.' + vol + ' | ' + (ISSUE.issueDate || '') + '】',
+      ISSUE.subtitle ? ISSUE.subtitle : '',
+      '',
+      '本期共精选 ' + ARTWORKS.length + ' 幅人类手绘佳作：'
+    ];
+
+    CATEGORIES.forEach((cat) => {
+      const topItems = ARTWORKS.filter((a) => a.category === cat.id).slice(0, 3);
+      if (topItems.length) {
+        const names = topItems.map((a) => '《' + a.title + '》(' + ((a.artist && a.artist.name) || '') + ')').join('、');
+        lines.push('· ' + cat.name + '：' + names + ' 等 5 幅');
+      }
+    });
+
+    const links = META.shareLinks || ISSUE.shareLinks || {};
+    const liveIssueUrl = META.mode === 'web'
+      ? (safeExternalUrl(links.issueWebUrl) || (window.location && /^https?:/i.test(window.location.href) ? window.location.href : ''))
+      : safeExternalUrl(links.issueWebUrl);
+    const liveBaseUrl = safeExternalUrl(links.webBaseUrl);
+
+    lines.push('');
+    if (liveIssueUrl) {
+      lines.push('在线直阅（免下载）：' + liveIssueUrl);
+      if (liveBaseUrl) lines.push('全部历史期刊总览：' + (liveBaseUrl.endsWith('/') ? liveBaseUrl : liveBaseUrl + '/'));
+    } else {
+      lines.push('打开附带的 HTML 文件即可在浏览器离线浏览全画幅作品、构图辅助线灯箱与拉片学习笔记（无需解压，无需代理）。');
+    }
+    return lines.filter((l, i) => l !== '' || i > 1).join('\n');
+  }
+
+  function downloadStandaloneCopy() {
+    // Capture clean document HTML without active modal/lightbox open states
+    const clone = document.documentElement.cloneNode(true);
+    const lb = clone.querySelector('#lightbox');
+    if (lb) { lb.classList.remove('open'); lb.setAttribute('aria-hidden', 'true'); }
+    const sm = clone.querySelector('#share-modal');
+    if (sm) { sm.classList.remove('open'); sm.setAttribute('aria-hidden', 'true'); }
+    const body = clone.querySelector('body');
+    if (body) body.classList.remove('modal-open');
+    const gallery = clone.querySelector('#gallery-root');
+    if (gallery) gallery.innerHTML = '';
+
+    const htmlString = '<!DOCTYPE html>\n' + clone.outerHTML;
+    const blob = new Blob([htmlString], { type: 'text/html;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = META.suggestedSingleFileName || ('唯的美术灵感日报_' + (ISSUE.issueDate || 'share') + '.html');
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(() => URL.revokeObjectURL(url), 1500);
+    showToast('已开始另存单文件离线副本');
+  }
+
+  function openShareModal(openerEl) {
+    state.lastOpener = openerEl || document.activeElement;
+    const vol = String(ISSUE.issueNumber ?? 1).padStart(2, '0');
+    document.getElementById('share-modal-subtitle').textContent =
+      'Vol.' + vol + ' · ' + (ISSUE.issueDate || '') + ' · 共 ' + ARTWORKS.length + ' 幅作品';
+
+    const body = document.getElementById('share-modal-body');
+    const summaryText = buildShareSummaryText();
+    const parts = [];
+
+    if (META.isStandaloneBundle) {
+      if (META.bundleType === 'single-file') {
+        parts.push(
+          '<div class="share-card featured">' +
+            '<div class="share-card-top">' +
+              '<span class="share-card-title">独立单文件版（当前页面）</span>' +
+              '<span class="pill pill-broadening">零依赖 · 可直接转发</span>' +
+            '</div>' +
+            '<p class="share-card-desc">本文件已完整内嵌全部 ' + ARTWORKS.length + ' 幅精选画作、调色板、构图辅助线灯箱与拉片笔记。你可以直接将此 HTML 文件转发到微信/QQ 或保存于云盘，好友双击即可离线打开。</p>' +
+            '<div class="share-card-actions">' +
+              '<button type="button" class="btn btn-primary" id="btn-save-standalone">另存为单文件副本</button>' +
+            '</div>' +
+          '</div>'
+        );
+      } else {
+        parts.push(
+          '<div class="share-card featured">' +
+            '<div class="share-card-top">' +
+              '<span class="share-card-title">完整原图离线版</span>' +
+              '<span class="pill pill-broadening">无损原图目录</span>' +
+            '</div>' +
+            '<p class="share-card-desc">当前页面正在读取同目录下的无损原图 assets/ 文件夹。如需转分享给好友，请连同整个解压文件夹或原始 .zip 压缩包一并发送。</p>' +
+          '</div>'
+        );
+      }
+    } else if (META.mode === 'web') {
+      const links = META.shareLinks || ISSUE.shareLinks || {};
+      const sb = META.shareBundles || {};
+      const issueWebUrl = safeExternalUrl(links.issueWebUrl) || (window.location && /^https?:/i.test(window.location.href) ? window.location.href : 'https://rolotopkang.github.io/wei-art-library/');
+      const rawBaseUrl = safeExternalUrl(links.webBaseUrl) || 'https://rolotopkang.github.io/wei-art-library';
+      const webBaseUrl = rawBaseUrl.endsWith('/') ? rawBaseUrl : (rawBaseUrl + '/');
+
+      parts.push(
+        '<div class="share-card featured">' +
+          '<div class="share-card-top">' +
+            '<span class="share-card-title">方式一：分享在线画廊网址（推荐）</span>' +
+            '<span class="pill pill-broadening">点开即看 · 免下载</span>' +
+          '</div>' +
+          '<p class="share-card-desc">直接把链接发给好友，手机或电脑打开浏览器即可流畅查阅本期全部高清画作、构图辅助线灯箱与美术生拉片笔记。</p>' +
+          '<div class="share-file-meta">' + esc(issueWebUrl) + '</div>' +
+          '<div class="share-card-actions">' +
+            '<button type="button" class="btn btn-primary" data-copy-url="' + esc(issueWebUrl) + '" data-copy-msg="已复制本期在线网页链接">复制在线网页链接</button>' +
+            '<button type="button" class="btn" data-copy-url="' + esc(webBaseUrl) + '" data-copy-msg="已复制灵感库总览网址">复制总库网址</button>' +
+          '</div>' +
+        '</div>'
+      );
+
+      const singleDriveHref = safeExternalUrl(links.singleFileDriveViewUrl || links.singleFileDriveUrl);
+      const zipDriveHref = safeExternalUrl(links.zipDriveViewUrl || links.zipDriveUrl);
+      const driveFolderHref = safeExternalUrl(links.driveFolderUrl);
+
+      if (singleDriveHref || zipDriveHref || driveFolderHref) {
+        const singleName = (sb.singleFile && sb.singleFile.filename) || ('唯的美术灵感日报_' + (ISSUE.issueDate || '') + '.html');
+        const zipName = (sb.zipArchive && sb.zipArchive.filename) || ('唯的美术灵感日报_' + (ISSUE.issueDate || '') + '_完整原图包.zip');
+        const actionLinks = [];
+        if (singleDriveHref) {
+          actionLinks.push(
+            '<a class="btn btn-primary" href="' + esc(singleDriveHref) + '" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">下载单文件版' + (sb.singleFile && sb.singleFile.sizeLabel ? ' (' + esc(sb.singleFile.sizeLabel) + ')' : '') + ' ↗</a>'
+          );
+        }
+        if (zipDriveHref) {
+          actionLinks.push(
+            '<a class="btn" href="' + esc(zipDriveHref) + '" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">下载完整原图包 ZIP' + (sb.zipArchive && sb.zipArchive.sizeLabel ? ' (' + esc(sb.zipArchive.sizeLabel) + ')' : '') + ' ↗</a>'
+          );
+        }
+        if (driveFolderHref) {
+          actionLinks.push(
+            '<a class="btn" href="' + esc(driveFolderHref) + '" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">Google Drive 馆藏 ↗</a>'
+          );
+        }
+
+        parts.push(
+          '<div class="share-card">' +
+            '<div class="share-card-top">' +
+              '<span class="share-card-title">方式二：离线包体下载（Google Drive）</span>' +
+              '<span class="pill pill-cat">离线转发 / 高清原图存档</span>' +
+            '</div>' +
+            '<p class="share-card-desc">需要无网转发给微信/QQ 好友或导入绘画软件高清临摹？可从 Google Drive 获取 <code>' + esc(singleName) + '</code>（单文件离线版）或 <code>' + esc(zipName) + '</code>（无损原图包）。</p>' +
+            '<div class="share-card-actions">' + actionLinks.join('') + '</div>' +
+          '</div>'
+        );
+      }
+    } else {
+      const sb = META.shareBundles || {};
+      if (sb.singleFile) {
+        const singleDisplayPath = sb.singleFile.portablePath || sb.singleFile.filename;
+        parts.push(
+          '<div class="share-card featured">' +
+            '<div class="share-card-top">' +
+              '<span class="share-card-title">方式一：独立单文件版（推荐微信/QQ直发）</span>' +
+              '<span class="pill pill-broadening">' + esc(sb.singleFile.sizeLabel) + '</span>' +
+            '</div>' +
+            '<p class="share-card-desc">15 幅精选作品已优化压缩并 Base64 内嵌于单个 HTML 文件，位于灵感库（Google Drive 云盘或本地目录）的 <code>分享包体/</code> 中。发给朋友后双击即看，无需解压、无需代理。</p>' +
+            '<div class="share-file-meta">' + esc(singleDisplayPath) + '</div>' +
+            '<div class="share-card-actions">' +
+              '<a class="btn btn-primary" href="' + esc(encodeRelativePath(sb.singleFile.relativePath)) + '" target="_blank" style="text-decoration:none;">打开单文件版</a>' +
+              '<button type="button" class="btn" data-copy-path="' + esc(sb.singleFile.filename) + '">复制文件名</button>' +
+            '</div>' +
+          '</div>'
+        );
+      }
+      if (sb.zipArchive) {
+        const zipDisplayPath = sb.zipArchive.portablePath || sb.zipArchive.filename;
+        parts.push(
+          '<div class="share-card">' +
+            '<div class="share-card-top">' +
+              '<span class="share-card-title">方式二：完整原图收藏包（.zip）</span>' +
+              '<span class="pill pill-cat">' + esc(sb.zipArchive.sizeLabel) + '</span>' +
+            '</div>' +
+            '<p class="share-card-desc">包含独立离线网页 + 15 张未压缩高清原图素材目录 + 打开说明，位于灵感库 <code>分享包体/</code> 中，适合云盘存档或导入绘画软件参考临摹。</p>' +
+            '<div class="share-file-meta">' + esc(zipDisplayPath) + '</div>' +
+            '<div class="share-card-actions">' +
+              '<a class="btn" href="' + esc(encodeRelativePath(sb.zipArchive.relativePath)) + '" download="' + esc(sb.zipArchive.filename) + '" style="text-decoration:none;">获取原图 ZIP 包</a>' +
+              '<button type="button" class="btn" data-copy-path="' + esc(sb.zipArchive.filename) + '">复制文件名</button>' +
+            '</div>' +
+          '</div>'
+        );
+      }
+    }
+
+    parts.push(
+      '<div class="share-card">' +
+        '<div class="share-card-top">' +
+          '<span class="share-card-title">微信 / QQ 分享导语</span>' +
+          '<button type="button" class="btn btn-primary" id="btn-copy-summary">复制分享导语</button>' +
+        '</div>' +
+        '<label class="sr-only" for="share-summary-textarea">微信/QQ分享导语内容</label>' +
+        '<textarea id="share-summary-textarea" class="share-summary-box">' + esc(summaryText) + '</textarea>' +
+      '</div>'
+    );
+
+    body.innerHTML = parts.join('');
+
+    const saveBtn = document.getElementById('btn-save-standalone');
+    if (saveBtn) saveBtn.addEventListener('click', downloadStandaloneCopy);
+
+    const copySummaryBtn = document.getElementById('btn-copy-summary');
+    if (copySummaryBtn) {
+      copySummaryBtn.addEventListener('click', () => {
+        const val = document.getElementById('share-summary-textarea').value;
+        copyText(val, '已复制微信/QQ 分享导语');
+      });
+    }
+
+    body.querySelectorAll('[data-copy-path]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        copyText(btn.getAttribute('data-copy-path'), '已复制分享包文件名，可在云盘或本地分享包体目录快速定位');
+      });
+    });
+
+    body.querySelectorAll('[data-copy-url]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        copyText(btn.getAttribute('data-copy-url'), btn.getAttribute('data-copy-msg') || '已复制网址链接');
+      });
+    });
+
+    const modal = document.getElementById('share-modal');
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('modal-open');
+    document.getElementById('share-close-btn').focus();
+  }
+
+  function closeShareModal() {
+    const modal = document.getElementById('share-modal');
+    if (!modal.classList.contains('open')) return;
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('modal-open');
+    if (state.lastOpener && typeof state.lastOpener.focus === 'function') {
+      state.lastOpener.focus();
+    }
+  }
+
+  /* ---- Toggle Favorite Helper ---- */
+  function toggleFavorite(artId) {
+    if (state.favorites[artId]) {
+      delete state.favorites[artId];
+      showToast('已移出收藏夹');
+    } else {
+      state.favorites[artId] = true;
+      showToast('已加入收藏夹');
+    }
+    saveJson(STORAGE_FAVS, state.favorites);
+    updateFavCounter();
+
+    document.querySelectorAll('[data-fav-id="' + CSS.escape(artId) + '"]').forEach((btn) => {
+      const pressed = Boolean(state.favorites[artId]);
+      btn.setAttribute('aria-pressed', String(pressed));
+      btn.setAttribute('aria-label', pressed ? '取消收藏' : '收藏该作品');
+      const path = btn.querySelector('svg');
+      if (path) path.setAttribute('fill', pressed ? 'currentColor' : 'none');
+    });
+
+    if (state.lightboxIndex >= 0 && state.filtered[state.lightboxIndex] && state.filtered[state.lightboxIndex].id === artId) {
+      const isFav = Boolean(state.favorites[artId]);
+      const lbBtn = document.getElementById('lb-fav-btn');
+      lbBtn.setAttribute('aria-pressed', String(isFav));
+      lbBtn.classList.toggle('btn-primary', isFav);
+      document.getElementById('lb-fav-text').textContent = isFav ? '已收藏' : '收藏';
+    }
+
+    if (state.favoritesOnly && state.lightboxIndex < 0) {
+      renderGallery();
+    }
+  }
+
+  /* ---- Event Wiring ---- */
+  function bindEvents() {
+    // One-shot automatic Drive fallback for images (error events do not bubble -> capture phase)
+    document.addEventListener('error', (e) => {
+      const target = e.target;
+      if (!target || target.tagName !== 'IMG') return;
+      const fallback = target.dataset && target.dataset.fallbackSrc;
+      if (fallback && target.dataset.fallbackApplied !== '1' && target.src !== fallback) {
+        target.dataset.fallbackApplied = '1';
+        target.src = fallback;
+      }
+    }, true);
+
+    document.getElementById('theme-toggle').addEventListener('click', () => {
+      const curr = document.documentElement.getAttribute('data-theme');
+      applyTheme(curr === 'dark' ? 'light' : 'dark');
+    });
+
+    document.getElementById('share-open-btn').addEventListener('click', (e) => {
+      openShareModal(e.currentTarget);
+    });
+    document.getElementById('share-close-btn').addEventListener('click', closeShareModal);
+    document.getElementById('share-modal').addEventListener('click', (e) => {
+      if (e.target === e.currentTarget) closeShareModal();
+    });
+
+    // Category tabs
+    document.getElementById('category-tabs').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-cat]');
+      if (!btn) return;
+      state.category = btn.getAttribute('data-cat');
+      renderCategoryTabs();
+      renderGallery();
+    });
+
+    // Toggle pills
+    const broadBtn = document.getElementById('toggle-broadening');
+    broadBtn.addEventListener('click', () => {
+      state.broadeningOnly = !state.broadeningOnly;
+      broadBtn.setAttribute('aria-pressed', String(state.broadeningOnly));
+      renderGallery();
+    });
+
+    const favBtn = document.getElementById('toggle-favorites');
+    favBtn.addEventListener('click', () => {
+      state.favoritesOnly = !state.favoritesOnly;
+      favBtn.setAttribute('aria-pressed', String(state.favoritesOnly));
+      renderGallery();
+    });
+
+    // View mode switcher
+    const secBtn = document.getElementById('view-sections');
+    const gridBtn = document.getElementById('view-grid');
+    secBtn.addEventListener('click', () => {
+      state.viewMode = 'sections';
+      secBtn.setAttribute('aria-pressed', 'true');
+      gridBtn.setAttribute('aria-pressed', 'false');
+      renderGallery();
+    });
+    gridBtn.addEventListener('click', () => {
+      state.viewMode = 'grid';
+      gridBtn.setAttribute('aria-pressed', 'true');
+      secBtn.setAttribute('aria-pressed', 'false');
+      renderGallery();
+    });
+
+    // Search
+    const searchInput = document.getElementById('search-input');
+    const searchClear = document.getElementById('search-clear');
+    let searchTimer = null;
+    searchInput.addEventListener('input', () => {
+      searchClear.classList.toggle('visible', searchInput.value.length > 0);
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(() => {
+        state.search = searchInput.value;
+        renderGallery();
+      }, 120);
+    });
+    searchClear.addEventListener('click', () => {
+      searchInput.value = '';
+      searchClear.classList.remove('visible');
+      state.search = '';
+      renderGallery();
+      searchInput.focus();
+    });
+
+    // Clear active filter chips & gallery interactions
+    document.getElementById('main-content').addEventListener('click', (e) => {
+      const clearBtn = e.target.closest('[data-clear-filter]');
+      if (clearBtn) {
+        const key = clearBtn.getAttribute('data-clear-filter');
+        if (key === 'all' || key === 'category') { state.category = 'all'; renderCategoryTabs(); }
+        if (key === 'all' || key === 'broadening') { state.broadeningOnly = false; broadBtn.setAttribute('aria-pressed', 'false'); }
+        if (key === 'all' || key === 'favorites') { state.favoritesOnly = false; favBtn.setAttribute('aria-pressed', 'false'); }
+        if (key === 'all' || key === 'search') { state.search = ''; searchInput.value = ''; searchClear.classList.remove('visible'); }
+        renderGallery();
+        return;
+      }
+
+      const hexBtn = e.target.closest('[data-copy-hex]');
+      if (hexBtn) {
+        e.stopPropagation();
+        const hex = hexBtn.getAttribute('data-copy-hex');
+        copyText(hex, '已复制色值 ' + hex.toUpperCase());
+        return;
+      }
+
+      const cardFav = e.target.closest('[data-fav-id]');
+      if (cardFav) {
+        e.stopPropagation();
+        toggleFavorite(cardFav.getAttribute('data-fav-id'));
+        return;
+      }
+
+      const card = e.target.closest('[data-open-id]');
+      if (card) {
+        openLightboxById(card.getAttribute('data-open-id'), card);
+      }
+    });
+
+    document.getElementById('gallery-root').addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        const card = e.target.closest('[data-open-id]');
+        if (card && e.target === card) {
+          e.preventDefault();
+          openLightboxById(card.getAttribute('data-open-id'), card);
+        }
+      }
+    });
+
+    // Lightbox actions
+    document.getElementById('lb-close').addEventListener('click', closeLightbox);
+    document.getElementById('lb-prev').addEventListener('click', () => stepLightbox(-1));
+    document.getElementById('lb-next').addEventListener('click', () => stepLightbox(1));
+    document.getElementById('lb-fav-btn').addEventListener('click', () => {
+      const art = state.filtered[state.lightboxIndex];
+      if (art) toggleFavorite(art.id);
+    });
+    document.getElementById('lightbox').addEventListener('click', (e) => {
+      if (e.target === e.currentTarget) closeLightbox();
+    });
+
+    document.getElementById('lb-info-scroll').addEventListener('click', (e) => {
+      const origBadge = e.target.closest('[data-toggle-original]');
+      if (origBadge) {
+        toggleLightboxOriginal();
+        return;
+      }
+      const hexBtn = e.target.closest('[data-copy-hex]');
+      if (hexBtn) {
+        const hex = hexBtn.getAttribute('data-copy-hex');
+        copyText(hex, '已复制色值 ' + hex.toUpperCase());
+        return;
+      }
+      const tagBtn = e.target.closest('[data-filter-tag]');
+      if (tagBtn) {
+        const tag = tagBtn.getAttribute('data-filter-tag');
+        closeLightbox();
+        state.search = tag;
+        searchInput.value = tag;
+        searchClear.classList.add('visible');
+        renderGallery();
+      }
+    });
+
+    // Lightbox canvas zoom / pan / study tools
+    document.getElementById('lb-zoom-in').addEventListener('click', () => {
+      state.zoom = Math.min(5, +(state.zoom + 0.35).toFixed(2));
+      applyCanvasTransform();
+    });
+    document.getElementById('lb-zoom-out').addEventListener('click', () => {
+      state.zoom = Math.max(0.5, +(state.zoom - 0.35).toFixed(2));
+      if (state.zoom <= 1) { state.panX = 0; state.panY = 0; }
+      applyCanvasTransform();
+    });
+    document.getElementById('lb-zoom-reset').addEventListener('click', resetCanvasView);
+
+    document.getElementById('lb-grid-group').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-grid]');
+      if (!btn) return;
+      state.gridType = btn.getAttribute('data-grid');
+      syncToolbarControls();
+    });
+    document.getElementById('lb-grayscale').addEventListener('click', () => {
+      state.grayscale = !state.grayscale;
+      syncToolbarControls();
+    });
+    document.getElementById('lb-flip').addEventListener('click', () => {
+      state.flipH = !state.flipH;
+      syncToolbarControls();
+    });
+    const origBtn = document.getElementById('lb-original');
+    if (origBtn) {
+      origBtn.addEventListener('click', toggleLightboxOriginal);
+    }
+
+    const stage = document.getElementById('lb-stage');
+    stage.addEventListener('wheel', (e) => {
+      e.preventDefault();
+      const delta = e.deltaY < 0 ? 0.2 : -0.2;
+      state.zoom = Math.max(0.5, Math.min(5, +(state.zoom + delta).toFixed(2)));
+      if (state.zoom <= 1) { state.panX = 0; state.panY = 0; }
+      applyCanvasTransform();
+    }, { passive: false });
+
+    stage.addEventListener('dblclick', (e) => {
+      if (e.target.closest('button')) return;
+      if (state.zoom > 1.05) {
+        resetCanvasView();
+      } else {
+        state.zoom = 2.1;
+        applyCanvasTransform();
+      }
+    });
+
+    let dragging = false;
+    let startX = 0;
+    let startY = 0;
+    let origPanX = 0;
+    let origPanY = 0;
+    stage.addEventListener('pointerdown', (e) => {
+      if (e.button !== 0 || e.target.closest('button')) return;
+      dragging = true;
+      startX = e.clientX;
+      startY = e.clientY;
+      origPanX = state.panX;
+      origPanY = state.panY;
+      stage.classList.add('dragging');
+      stage.setPointerCapture(e.pointerId);
+    });
+    stage.addEventListener('pointermove', (e) => {
+      if (!dragging) return;
+      state.panX = origPanX + (e.clientX - startX);
+      state.panY = origPanY + (e.clientY - startY);
+      applyCanvasTransform();
+    });
+    const endDrag = () => {
+      if (!dragging) return;
+      dragging = false;
+      stage.classList.remove('dragging');
+    };
+    stage.addEventListener('pointerup', endDrag);
+    stage.addEventListener('pointercancel', endDrag);
+
+    // Keyboard shortcuts
+    const GRID_ORDER = ['none', 'thirds', 'baroque', 'golden', 'crosshair'];
+    document.addEventListener('keydown', (e) => {
+      const tag = (e.target && e.target.tagName) || '';
+      const isTyping = tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT';
+
+      if (e.key === 'Escape') {
+        if (document.getElementById('share-modal').classList.contains('open')) {
+          closeShareModal();
+        } else if (document.getElementById('lightbox').classList.contains('open')) {
+          closeLightbox();
+        }
+        return;
+      }
+
+      if (isTyping || !document.getElementById('lightbox').classList.contains('open')) return;
+
+      if (e.key === 'ArrowLeft') { e.preventDefault(); stepLightbox(-1); }
+      else if (e.key === 'ArrowRight') { e.preventDefault(); stepLightbox(1); }
+      else if (e.key === '+' || e.key === '=') { state.zoom = Math.min(5, +(state.zoom + 0.35).toFixed(2)); applyCanvasTransform(); }
+      else if (e.key === '-') { state.zoom = Math.max(0.5, +(state.zoom - 0.35).toFixed(2)); applyCanvasTransform(); }
+      else if (e.key === '0') { resetCanvasView(); }
+      else if (e.key === 'g' || e.key === 'G') {
+        const idx = (GRID_ORDER.indexOf(state.gridType) + 1) % GRID_ORDER.length;
+        state.gridType = GRID_ORDER[idx];
+        syncToolbarControls();
+      } else if (e.key === 'v' || e.key === 'V') {
+        state.grayscale = !state.grayscale;
+        syncToolbarControls();
+      } else if (e.key === 'h' || e.key === 'H') {
+        state.flipH = !state.flipH;
+        syncToolbarControls();
+      } else if (e.key === 'o' || e.key === 'O') {
+        toggleLightboxOriginal();
+      }
+    });
+
+    // Responsive masonry re-layout on breakpoint crossing
+    let lastCols = getColumnCount();
+    let resizeTimer = null;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => {
+        const nextCols = getColumnCount();
+        if (nextCols !== lastCols) {
+          lastCols = nextCols;
+          renderGallery();
+        }
+      }, 140);
+    });
+  }
+
+  /* ---- Boot ---- */
+  applyTheme((() => {
+    try { return localStorage.getItem(STORAGE_THEME) || 'dark'; } catch (_) { return 'dark'; }
+  })());
+  initHeader();
+  renderCategoryTabs();
+  renderGallery();
+  bindEvents();
+})();
+</script>
+</body>
+</html>
